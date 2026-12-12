@@ -19,9 +19,6 @@ excerpt: "题图为 MIT 的 Simmons University。版权声明 wiki/public domain
 
 这是 Stat Arb 给自学量化的人开的一份清单。他的博客有 9000 多名付费用户。清单是 pdf 格式，74 页，内容非常全面。
 
-
-[【下载链接】](https://blog.quantide.cn/assets/ebooks/RoadmapUltimateEdition.pdf)
-
 Stat Arb这个名字来自 Statistical Arbitrage（统计套利），真实身份其实正在摸鱼的业内人士。不过这不重要，关键看他给的资源好不好。
 
 我拿到的这个清单是 2024~2025 版，刚刚发布半个月。之前他每年都有发布这样一个清单，并且一直在根据情况变化，及时修订。内容非常全面，不同职业规划目标的读者，都能从中受益。

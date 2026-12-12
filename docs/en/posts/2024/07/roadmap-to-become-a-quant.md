@@ -17,8 +17,6 @@ This building belongs to Simmons University, an affiliate of MIT, donated by tai
 
 This is a self-study quant roadmap curated by **Stat Arb**. His blog boasts over 9,000 paying subscribers. The roadmap is available as a 74-page PDF and is remarkably comprehensive.
 
-[**Download Link**](https://blog.quantide.cn/assets/ebooks/RoadmapUltimateEdition.pdf)
-
 "Stat Arb" derives from **Statistical Arbitrage**. His true identity is an industry insider currently taking it easy, but that’s secondary; what matters is the quality of the resources he provides.
 
 I obtained the 2024–2025 edition, released just two weeks ago. He has published similar roadmaps annually, consistently updating them to reflect market changes. The content is so thorough that readers with different career objectives can all benefit.
