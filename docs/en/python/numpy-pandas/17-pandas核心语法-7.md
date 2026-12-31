@@ -7,7 +7,7 @@ excerpt: "Master Pandas Styler for Excel-like conditional formatting and leverag
 lang: en
 translation_of: articles/python/numpy-pandas/17-pandas核心语法-7
 auto_translated: true
-source_sha: 6bd87a95d2d4739bc4ffcbd44e2a57c3c9c6afca
+source_sha: 972cf6e5b0cf4fe1f0a61c6fbcec7112da538edd
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/mybook/women-sweatshirt-indoor.jpg"
 ---
 

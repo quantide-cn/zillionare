@@ -7,7 +7,7 @@ excerpt: "Master Pandas Series operations including reindexing, dropping items, 
 lang: en
 translation_of: articles/python/numpy-pandas/12-pandas核心语法-2
 auto_translated: true
-source_sha: bcf29e049743d7b2b648d074781723f95d26a714
+source_sha: e67906009d053f50002dda5ef963ac5d74757944
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/mybook/book-with-hand.jpg"
 ---
 

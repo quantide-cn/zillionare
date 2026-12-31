@@ -7,7 +7,7 @@ excerpt: "Skills Marketplace lets quants integrate A-share context from Tushare 
 lang: en
 translation_of: posts/uncategory/量化人也该开始装skills了
 auto_translated: true
-source_sha: 1830a25b1caae627c98673d097b3633779aae777
+source_sha: 9ca09cfb90baf84b21c6068497d9fd232e1a2e98
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/03/skillsmp.png"
 ---
 

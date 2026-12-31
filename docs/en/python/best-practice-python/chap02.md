@@ -7,7 +7,7 @@ excerpt: "Choosing the right OS and IDE is critical for quantitative developers.
 lang: en
 translation_of: articles/python/best-practice-python/chap02
 auto_translated: true
-source_sha: bedba943f5c363c7a768a831348b1f47f26804a1
+source_sha: 110704b55c9b899440aa33fcf6679935fa875fec
 ---
 
 While all roads lead to Rome, some are smoother and faster, and some developers even live in Rome. For programmers, the better your development environment, the closer you are to Rome. Therefore, our journey begins here.

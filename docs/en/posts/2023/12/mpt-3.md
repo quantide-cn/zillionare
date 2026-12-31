@@ -7,7 +7,7 @@ excerpt: "This article explores convex optimization using SciPy to solve for min
 lang: en
 translation_of: articles/investment/策略研究/mpt-3
 auto_translated: true
-source_sha: 1518ea6d0113f8b0fc53eb07b1b18dcabe90173a
+source_sha: 4cbe8eb141fa4c76409145ba2644458a71848dbe
 ---
 
 Finding the minimum volatility for a given return, or the maximum Sharpe ratio for a given volatility, represents a common class of optimization problems, defined as:

@@ -7,7 +7,7 @@ excerpt: "Comprehensive course outline covering NumPy and Pandas fundamentals, h
 lang: en
 translation_of: articles/course/numpy-pandas/syllabus
 auto_translated: true
-source_sha: 402dc59355508251b64dc41b30d38582f630d9c2
+source_sha: f9feafd4cb96bc1fce2ad566fd0635ba3d706938
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261009154236-cover-course-numpy-pandas-syllabus.md.jpg"
 ---
 

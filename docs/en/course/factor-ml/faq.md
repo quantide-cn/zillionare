@@ -7,7 +7,7 @@ excerpt: "Common questions about the factor machine learning course: enrollment,
 lang: en
 translation_of: articles/course/factor-ml/faq
 auto_translated: true
-source_sha: 0167ade9df62f9d3179f43f0084461975fecca7e
+source_sha: e172d62e32a2d548bc296483b4e48091dc045f19
 ---
 
 ## Enrollment and Learning Environment

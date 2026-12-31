@@ -7,7 +7,7 @@ excerpt: "Master NumPy type conversion, Python interoperability, and static typi
 lang: en
 translation_of: articles/python/numpy-pandas/04-numpy核心语法-3
 auto_translated: true
-source_sha: 5eab0aab484ad421beb9cb9bb53ebb2f5f8d77b3
+source_sha: 84d20dfeb21121c178bcf69cfb55cceb2b3a86b8
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/mybook/girl-on-sofa.jpg"
 ---
 

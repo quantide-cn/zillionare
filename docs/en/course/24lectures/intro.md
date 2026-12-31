@@ -7,7 +7,7 @@ excerpt: "A comprehensive quantitative trading course for students, developers, 
 lang: en
 translation_of: articles/course/24lectures/intro
 auto_translated: true
-source_sha: e9486c5f2a6a09c01c17024fdb90989da0883062
+source_sha: 11fd239084e4adaa8e034c7a8ad2d53dbd7647d8
 ---
 
 ## 1. Introduction

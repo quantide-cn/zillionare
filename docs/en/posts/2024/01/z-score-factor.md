@@ -8,7 +8,7 @@ excerpt: "Z-score flags statistically stretched prices by measuring distance fro
 lang: en
 translation_of: posts/factor-strategy/z-score-factor
 auto_translated: true
-source_sha: c7973e4adda3169f86a4583deee2be2c309227cc
+source_sha: 390792280d80f136ec4e44dc3c334a3fd7ce1c2c
 ---
 
 

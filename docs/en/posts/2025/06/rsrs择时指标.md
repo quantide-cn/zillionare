@@ -7,7 +7,7 @@ excerpt: "This article replicates the RSRS timing factor, analyzing its construc
 lang: en
 translation_of: posts/papers/rsrs择时指标
 auto_translated: true
-source_sha: d6b73474773686afd80da8002c5c5f79dc89238f
+source_sha: c492dd76efa7f27cbbb6343e126b6ef3c6d7f738
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2025/05/20250514202750.png"
 ---
 

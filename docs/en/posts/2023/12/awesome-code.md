@@ -7,7 +7,7 @@ excerpt: "From a zero-line project with 50k stars to Quake's fast inverse square
 lang: en
 translation_of: posts/python/awesome-code
 auto_translated: true
-source_sha: 1859d8e45bcb1ddf128f8f97882a24d0a4117f7b
+source_sha: 6e9adf451113cdcae4fbf8e3c2c3395301e314ff
 ---
 
 Since indexing in C/Java/Python starts at zero, our roundup also starts with a project that has no lines of code at all.

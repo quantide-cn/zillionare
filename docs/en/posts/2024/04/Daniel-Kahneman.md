@@ -7,7 +7,7 @@ excerpt: "Daniel Kahneman, founder of behavioral economics, died on March 27. Hi
 lang: en
 translation_of: posts/career-figure/Daniel-Kahneman
 auto_translated: true
-source_sha: 2435edabb50e7dcc0419102b977474b01455e33d
+source_sha: 4c615e0ad8265cb60db8af9f4ce717c3c95dcf19
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/04/Hebrew.jpg"
 ---
 

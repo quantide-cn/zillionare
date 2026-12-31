@@ -7,7 +7,7 @@ excerpt: "The story of the Amsterdam Stock Exchange reveals how the Dutch East I
 lang: en
 translation_of: articles/investment/量化杂谈/voc
 auto_translated: true
-source_sha: e9c3623cb7f402e52bda1f65b59778dc133130ec
+source_sha: 1485a5662a67e863c7012b3acd4b4f65518c27c7
 ---
 
 By the Huangpu River, near the Waibaidu Bridge, stands a British Neoclassical building over a century old. Once the famous Puxing Hotel, it is now known as the site of the first stock exchange in New China and has become a popular tourist attraction as the China Securities Museum.

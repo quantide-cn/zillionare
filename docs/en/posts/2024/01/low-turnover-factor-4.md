@@ -7,7 +7,7 @@ excerpt: "Unlike return analysis and factor alpha, Information Analysis is unaff
 lang: en
 translation_of: posts/factor-strategy/low-turnover-factor-4
 auto_translated: true
-source_sha: 0eb3a13dc63e13902eca3975780b9aee0c73529b
+source_sha: 7f5946aa41a9fb9b990a9f9f834bb530e80c3f23
 ---
 
 In previous notes, both return analysis and factor alpha were affected by trading costs. Information Analysis, by contrast, is immune to that effect, and its core tool is the Information Coefficient (IC).

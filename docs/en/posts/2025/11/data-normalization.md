@@ -7,7 +7,7 @@ excerpt: "This case study exposes the \"look-ahead bias\" in data standardizatio
 lang: en
 translation_of: posts/algo/data-normalization
 auto_translated: true
-source_sha: 3bf839aef590520d4df3ff8dec3cc60bacea3c3a
+source_sha: 6840a5c73985f3d478a8e36a678050ee461c04e9
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main//images/2025/11/dmytro-yarish-yNTrQwvYjno-unsplash.jpg"
 ---
 

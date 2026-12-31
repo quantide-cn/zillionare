@@ -7,7 +7,7 @@ excerpt: "Scaling and normalization are critical in quantitative trading, not ju
 lang: en
 translation_of: articles/python/visualize/how-to-scale
 auto_translated: true
-source_sha: 5536fc46908850a9b37fbef5510f8ced438fbfa2
+source_sha: 878481d3235667e0dc01587a4a32ecef848311a5
 ---
 
 Scaling and normalization are inevitable challenges in machine learning. In quantitative trading, we frequently encounter similar issues, regardless of whether machine learning is employed.

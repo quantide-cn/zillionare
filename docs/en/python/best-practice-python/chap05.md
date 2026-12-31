@@ -7,7 +7,7 @@ excerpt: "This chapter explores Python project management using Poetry, semantic
 lang: en
 translation_of: articles/python/best-practice-python/chap05
 auto_translated: true
-source_sha: 2b38c41b919bf7b4b84ec86801274e11b7cbc6ba
+source_sha: 8c89e0e7dcc80ede4c8655df865355879e10f473
 ---
 
 In the previous chapter, we used `ppw` to generate a standardized Python project. For beginners, the sudden influx of unfamiliar concepts and terminology can be overwhelming. However, without starting from the basics, readers might struggle to understand why `ppw` applies these technologies and what specific problems it solves.

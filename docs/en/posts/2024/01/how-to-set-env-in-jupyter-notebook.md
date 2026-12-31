@@ -8,7 +8,7 @@ excerpt: "Jupyter Notebook doesn't inherit host environment variables by default
 lang: en
 translation_of: posts/python/how-to-set-env-in-jupyter-notebook
 auto_translated: true
-source_sha: bc3d15b1c649374093f557395d69f0ac60aac93a
+source_sha: fea5d93495849d673f22c6ebc4dd468bbd18db1f
 ---
 
 We often use Jupyter Notebook to share code and present analysis results. Sometimes that code needs usernames and passwords — sharing those along with the notebook would be a serious problem. The right approach is to keep secrets in environment variables and read them from code. By default, however, Jupyter Notebook cannot see the host's environment variables.

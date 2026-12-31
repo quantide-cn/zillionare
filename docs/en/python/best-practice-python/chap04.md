@@ -7,7 +7,7 @@ excerpt: "Learn standard Python project layout, from README to CI. Use Python Pr
 lang: en
 translation_of: articles/python/best-practice-python/chap04
 auto_translated: true
-source_sha: a6589ee2a4407a6b605c90d403ac18e3ce3746a6
+source_sha: 3f944c336677d8cfa054c53c5bc923b29f8317d5
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261009154503-cover-python-best-practice-python-chap04.md.jpg"
 ---
 

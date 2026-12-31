@@ -7,7 +7,7 @@ excerpt: "Learn to use OpenBB for free global market data. This guide covers CLI
 lang: en
 translation_of: posts/tools/all-about-openbb-as-a-newhand
 auto_translated: true
-source_sha: e42bb6fa5ab03ae3189ceeb795993ae6e437bfab
+source_sha: d6a556555a6e9c61c6484bf08221b4a40c769dc9
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/08/unsplash-claudio.jpg"
 ---
 

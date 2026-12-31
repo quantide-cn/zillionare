@@ -7,7 +7,7 @@ excerpt: "This article benchmarks string vs. int64 stock code encoding in ClickH
 lang: en
 translation_of: posts/tools/21天驯化AI打工仔/5_通用的数据交换格式SQEP与symbol编码的性能测试
 auto_translated: true
-source_sha: 51671ec593099843769779c2cc64b790550879b1
+source_sha: 2c4d3d848ab4223c2f9c4f658ffb8e50024d2c97
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2025/05/20250514202750.png"
 ---
 

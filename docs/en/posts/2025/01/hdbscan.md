@@ -7,7 +7,7 @@ excerpt: "Leverage HDBSCAN clustering to reduce pairs trading backtests by 99x. 
 lang: en
 translation_of: posts/algo/hdbscan
 auto_translated: true
-source_sha: 7f5f4c6218c4ff9588a5e7e8164bace38c5c981f
+source_sha: 2bbd94dfc3c0e0bb85143e866178602775aae072
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2025/01/quantfan-by-ai.jpg"
 ---
 

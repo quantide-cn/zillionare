@@ -7,7 +7,7 @@ excerpt: "This article validates HDBSCAN clustering for stock selection by const
 lang: en
 translation_of: posts/algo/HDBSCAN_1
 auto_translated: true
-source_sha: cc6f33b4453a2801656340cf34044df969aed4fa
+source_sha: 1926587b87efe0773f7af8b647fe43ccc9d36104
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2025/01/quantfan-by-ai.jpg"
 ---
 

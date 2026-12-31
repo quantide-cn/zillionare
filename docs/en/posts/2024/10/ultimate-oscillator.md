@@ -7,7 +7,7 @@ excerpt: "Explore Larry Williams’ Ultimate Oscillator, a multi-timeframe techn
 lang: en
 translation_of: posts/factor-strategy/ultimate-oscillator
 auto_translated: true
-source_sha: 0f1854f3d5e169e1b956e13abe9e8077bbdbdd6e
+source_sha: 00d0333d5cf418417be5ca67e0de5566dc50c5d9
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/10/larry-willimans-card.jpg"
 ---
 

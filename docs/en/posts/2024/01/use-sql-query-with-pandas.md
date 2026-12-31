@@ -7,7 +7,7 @@ excerpt: "If you know SQL, pandas filtering can feel verbose. Learn how DuckDB l
 lang: en
 translation_of: posts/python/use-sql-query-with-pandas
 auto_translated: true
-source_sha: 4522deee82567a3d29a42d895e859a39e0a0e289
+source_sha: 8c5d8c9ffce08118924d028ebb8ad9ea98f8f3d1
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/01/panda.jpg"
 ---
 

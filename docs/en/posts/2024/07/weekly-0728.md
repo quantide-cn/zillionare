@@ -7,7 +7,7 @@ excerpt: "Regulators may hike HFT fees 10x; Paris Olympics spark new A-share the
 lang: en
 translation_of: posts/uncategory/weekly-0728
 auto_translated: true
-source_sha: a7a9a7e0f592c31b676adb736afeda85ec158a2b
+source_sha: dcf92d6b36af790721e796ccafb3a622efca8186
 ---
 
 ## This Week's Highlights

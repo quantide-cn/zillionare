@@ -7,7 +7,7 @@ excerpt: "A comprehensive syllabus for quantitative investing, covering data sou
 lang: en
 translation_of: articles/course/24lectures/syllabus
 auto_translated: true
-source_sha: 4c71e5bbb2a9ab30cfd8c060299f5b6c517c2d3e
+source_sha: 7dced95ff68276fbfefe4be2a124cb2ad79df062
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261009154146-cover-course-24lectures-syllabus.md.jpg"
 ---
 

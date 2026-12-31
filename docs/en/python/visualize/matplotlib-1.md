@@ -7,7 +7,7 @@ excerpt: "Learn advanced matplotlib layout techniques using GridSpec to create c
 lang: en
 translation_of: articles/python/visualize/matplotlib-1
 auto_translated: true
-source_sha: f4a1ce0e8869123d0ef9cfdf5f59303505ff35d5
+source_sha: d2aed968d0a480826dde8738522e071a68c5c749
 ---
 
 This note introduces layout concepts in Matplotlib.

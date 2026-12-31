@@ -7,7 +7,7 @@ excerpt: "A comprehensive 40,000-word course with 7,000+ lines of code covering 
 lang: en
 translation_of: articles/course/24lectures/detail
 auto_translated: true
-source_sha: 6f41efaab2e66b42edd9fbb391684a0b92504f9a
+source_sha: a6054192546529ddb3545dc260168219a3a4aa1a
 ---
 
 This course comprises 40,000 words and over 7,000 lines of code (excluding bonus strategy code provided as a bonus). In one sentence: it covers the entire quantitative trading workflow, enabling you to transition from learning to live trading immediately upon completion.

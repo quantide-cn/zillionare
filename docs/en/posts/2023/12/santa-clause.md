@@ -7,7 +7,7 @@ excerpt: "The Santa Claus Rally refers to the stock market's tendency to rise ov
 lang: en
 translation_of: posts/factor-strategy/santa-clause
 auto_translated: true
-source_sha: d6cb1521e8b951bb9f90c41629225785cbe39a73
+source_sha: 80790564966a1afe5cf7f441d24d01a7db6ad668
 ---
 
 <!-- ![R50](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/12/santa-claus.png) -->

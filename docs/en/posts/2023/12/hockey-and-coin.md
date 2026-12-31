@@ -7,7 +7,7 @@ excerpt: "The Teams and Coins factor comes from Yale's Tobias Moskowitz and his 
 lang: en
 translation_of: posts/factor-strategy/hockey-and-coin
 auto_translated: true
-source_sha: 4586ad2bbc0f5f6b1086b65b9cff71a3101c45a1
+source_sha: 5e65571c0d633f3ec3e67e2fc584a1a3b816eaad
 ---
 
 ![R50](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/12/tobias-moskowitz.png)

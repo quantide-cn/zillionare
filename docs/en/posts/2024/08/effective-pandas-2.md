@@ -7,7 +7,7 @@ excerpt: "Learn to leverage Pandas MultiIndex for efficient factor analysis and 
 lang: en
 translation_of: posts/tools/effective-pandas-2
 auto_translated: true
-source_sha: 32b916e2dd2ca9b37b8a1a7aeacb94f06f951c35
+source_sha: 0426a0f117e1c475d407fdd2a15b93d42c8cd11d
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/university/priceton-1.jpg"
 ---
 

@@ -7,7 +7,7 @@ excerpt: "Discover six essential color palette tools for web designers, from Ado
 lang: en
 translation_of: posts/resources/a-palette-of-colorful-websites
 auto_translated: true
-source_sha: f4bc50864cb3de220635cb3bd107c83c1ffc254a
+source_sha: c5e523b59639dfd3ad81b7bae4150faf466bbcda
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/07/colors.jpg"
 ---
 

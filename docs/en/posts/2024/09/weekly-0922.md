@@ -7,7 +7,7 @@ excerpt: "This week, China’s economic working group met, regulators cracked do
 lang: en
 translation_of: posts/uncategory/weekly-0922
 auto_translated: true
-source_sha: 512ced1c3b3fc5a318b865923252f12b625f23e8
+source_sha: dd41ffa731ad983cddd5cdcf7a6724557d028301
 cover: "stamp_width: 60%"
 ---
 

@@ -7,7 +7,7 @@ excerpt: "GPT rates Quantinsti’s $934 LLM Trading course low (4/10) for using 
 lang: en
 translation_of: posts/uncategory/quantide的课程怎么样
 auto_translated: true
-source_sha: a1ca245408cbdbc0d8f81a3f15c820409ac92c23
+source_sha: 2160ac7f3f312ba1ec0f09a0a3c903e8dea36202
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/07/dom-fou-YRMWVcdyhmI-unsplash.jpg"
 ---
 

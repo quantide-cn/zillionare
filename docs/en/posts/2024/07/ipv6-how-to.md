@@ -7,7 +7,7 @@ excerpt: "With a 256GB, 192-core teaching cluster stuck behind residential broad
 lang: en
 translation_of: posts/uncategory/ipv6-how-to
 auto_translated: true
-source_sha: 181eef53730215e1968085216d127f1a7b235d6f
+source_sha: af6baf3b011c7a570d892c75729ba18a2f81aacf
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/mybook/by-swimming-pool.jpg"
 ---
 

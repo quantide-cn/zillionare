@@ -7,7 +7,7 @@ excerpt: "A hands-on 2026 review of Hermes Agent vs OpenClaw. From installation 
 lang: en
 translation_of: posts/tools/hermes
 auto_translated: true
-source_sha: 0a171bd58c4ca760914f3a8e3b2e1b9807dc26a1
+source_sha: abfbc18dec5cb3e26c83c1dad6fd1df6bfc5043a
 ---
 
 After using OpenClaw extensively, I was eager to try Hermes Agent. After a day of use, I can conclude that it’s hard to compare OpenClaw and Hermes, as both are iterating rapidly, with significant improvements emerging every day or two.

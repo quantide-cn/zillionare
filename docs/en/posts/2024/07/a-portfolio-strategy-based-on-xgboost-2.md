@@ -7,7 +7,7 @@ excerpt: "XGBoost needs twice-differentiable objectives, so MAPE can only evalua
 lang: en
 translation_of: posts/factor-strategy/a-portfolio-strategy-based-on-xgboost-2
 auto_translated: true
-source_sha: 88c0aa80c937f2af218338e162ae10f20f944eff
+source_sha: 053e11a6ce66ca88f3152c954939209b198a6f18
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/university/ucl-wilkins-building.jpg"
 ---
 

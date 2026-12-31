@@ -7,7 +7,7 @@ excerpt: "Type ZGPA to instantly find Ping An Insurance (中国平安) — a sta
 lang: en
 translation_of: posts/python/pypinyin
 auto_translated: true
-source_sha: e103aa9828d6adeefd9ee3786230e5f7cc1d315e
+source_sha: ca50f9c2cdaf8b81b865829dfc834db6ac6aee8c
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/03/pypinyin.png"
 ---
 

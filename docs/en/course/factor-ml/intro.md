@@ -7,7 +7,7 @@ excerpt: "A comprehensive guide for quant researchers to master factor analysis,
 lang: en
 translation_of: articles/course/factor-ml/intro
 auto_translated: true
-source_sha: 5120b665a7fad7cb4a18cd26eb98e6391f5b6251
+source_sha: 3cc79f71ebb3c765444ab2973ea5b92f836ca436
 ---
 
 # Introduction to Factor Analysis and Machine Learning Strategies

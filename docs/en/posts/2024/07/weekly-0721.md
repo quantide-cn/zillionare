@@ -7,7 +7,7 @@ excerpt: "Shanghai Stock Exchange launches total return index; private funds den
 lang: en
 translation_of: posts/uncategory/weekly-0721
 auto_translated: true
-source_sha: ba3722b900d5c4a7d6a941a0752e593acc2530fc
+source_sha: de62f5bec1105bcfdcd165d2afd19c35309f1f44
 ---
 
 ## This Week’s Highlights

@@ -7,7 +7,7 @@ excerpt: "Astral’s UV and Pydantic 2.0 redefine Python engineering for 2026. U
 lang: en
 translation_of: posts/tools/2026十大量化技术/uv-pydantic
 auto_translated: true
-source_sha: cfbf011c1638319e83fdff81ead8d96bb1d45f86
+source_sha: b0dab03d4978c9f33a65ce41560454c4961657fc
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2025/12/20251224163832.png"
 ---
 

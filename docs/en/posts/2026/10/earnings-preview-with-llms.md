@@ -7,7 +7,7 @@ excerpt: "Optiver and UChicago test AI systems predicting stock reactions to ear
 lang: en
 translation_of: posts/tools/earnings-preview-with-llms
 auto_translated: true
-source_sha: 9f0b9906ca10e91be44164516d1cd7f61bd11f1e
+source_sha: ef7d779b00adc0bca0ea72c4e1681255e1ac7e50
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261001095444-earnings-preview-with-llms.jpg"
 ---
 

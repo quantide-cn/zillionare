@@ -7,7 +7,7 @@ excerpt: "This article demonstrates how to efficiently fetch dividend yield data
 lang: en
 translation_of: posts/tools/moonshot/moonshot-is-all-you-need-3
 auto_translated: true
-source_sha: b106750fbdbd91daef24fbb5b9abd580a0be83b0
+source_sha: 3952d416f37b40978a0202a7ad2587d1eaa12234
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/slidev/square/food/2.jpg"
 ---
 

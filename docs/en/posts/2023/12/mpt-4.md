@@ -7,7 +7,7 @@ excerpt: "This guide introduces PyPortfolioOpt for asset allocation, covering me
 lang: en
 translation_of: articles/investment/策略研究/mpt-4
 auto_translated: true
-source_sha: 7608ef4fa2fba71dcb846fea85f2d7cdd5fe996e
+source_sha: cb5471da27084f283355bdd983cc2dd41b592523
 ---
 
 # Portfolio Theory and Practice (4) - The PyPortfolioOpt Library

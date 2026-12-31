@@ -7,7 +7,7 @@ excerpt: "AxData pairs pluggable multi-source access with local Parquet/DuckDB t
 lang: en
 translation_of: posts/tools/axdata-review
 auto_translated: true
-source_sha: 509796be99114008e198a2a15e6bc6a391c5f55c
+source_sha: 424753efd7072f5c4d21fef39d67cb5a1a3ef76b
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/11/20261111101854-axdata-review.jpg"
 ---
 

@@ -7,7 +7,7 @@ excerpt: "Tsinghua’s Kronos uses binary spherical quantization to treat K-line
 lang: en
 translation_of: posts/papers/kronos
 auto_translated: true
-source_sha: 783739fb989829af00e0cc3ce6f2f7faee0625f4
+source_sha: 9bd6927381db4422f657531e219bb1a5afc2fa44
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/01/20260112184713.png"
 ---
 

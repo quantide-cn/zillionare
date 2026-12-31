@@ -7,7 +7,7 @@ excerpt: "This article demonstrates building a decision tree classifier for quan
 lang: en
 translation_of: posts/factor-strategy/decision-tree-made-easy
 auto_translated: true
-source_sha: 76f85e096f51d735253d3f587ca6c98c88319d8f
+source_sha: 291d31d03e4f68644b46fc6faf668c3b5f071603
 cover: "stamp_width: 60%"
 ---
 

@@ -7,7 +7,7 @@ excerpt: "A no-code workflow for using AI to spot mispriced options through vola
 lang: en
 translation_of: posts/factor-strategy/mispriced-option
 auto_translated: true
-source_sha: 0417e533ca8588648957c8517334fcab8d30040c
+source_sha: 914a13ea1bbcb5c9563d6000e229a1b6cf5bd1bb
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/slidev/landscape/bakery/17.jpg"
 ---
 

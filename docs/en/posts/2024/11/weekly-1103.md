@@ -7,7 +7,7 @@ excerpt: "Nvidia and Sherwin-Williams join Dow Jones; manufacturing PMI rebounds
 lang: en
 translation_of: posts/uncategory/weekly-1103
 auto_translated: true
-source_sha: ed0bbdcf961d57bb71baae5093a81deb9c14a082
+source_sha: f6ba4d7c6d998a5f11099609397144f7941c0cec
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/10/fft.jpg"
 ---
 

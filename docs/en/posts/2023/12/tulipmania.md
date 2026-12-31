@@ -7,7 +7,7 @@ excerpt: "Tracing the 17th-century Dutch tulip bubble to the invention of option
 lang: en
 translation_of: articles/investment/量化杂谈/tulipmania
 auto_translated: true
-source_sha: 4718e11096afcb0425ce4d146e34668bba5aa5c1
+source_sha: f67b2826202733bc81a89fd0a9f5ea0647a5aa73
 ---
 
 # How the Tulip Frenzy Launched the Earliest Options Trading

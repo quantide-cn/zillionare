@@ -7,7 +7,7 @@ excerpt: "A guide for finance and econometrics master’s students on selecting 
 lang: en
 translation_of: posts/career-figure/how-to-determine-research-topic
 auto_translated: true
-source_sha: 185fcf6146e9628dc078793535c8bb2166de1a09
+source_sha: 38e0edebf52f4c92f2e563214fd54d076fe59d35
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/university/north-chapel.jpg"
 ---
 

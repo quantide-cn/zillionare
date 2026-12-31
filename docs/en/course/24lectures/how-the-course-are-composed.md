@@ -7,7 +7,7 @@ excerpt: "A comprehensive quantitative trading curriculum covering data acquisit
 lang: en
 translation_of: articles/course/24lectures/how-the-course-are-composed
 auto_translated: true
-source_sha: 5fdd8f807310ccd7aaa286449d34c20ecfc24f76
+source_sha: cc64ea445243b8d9b027d417b2cb29d9b08a3bfb
 ---
 
 ## 01 Course Overview

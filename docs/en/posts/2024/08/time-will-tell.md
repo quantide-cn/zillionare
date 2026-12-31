@@ -7,7 +7,7 @@ excerpt: "Research confirms that early earnings announcements signal positive ne
 lang: en
 translation_of: posts/factor-strategy/time-will-tell
 auto_translated: true
-source_sha: 2c11686967f6a6778a036f9232077b88cb9d9b25
+source_sha: ab131a46137c8d18df475a2649f696742572e658
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/university/purdue-engfountain.jpg"
 ---
 

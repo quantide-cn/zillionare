@@ -7,7 +7,7 @@ excerpt: "Monte Carlo simulation generates thousands of random asset allocations
 lang: en
 translation_of: articles/investment/策略研究/mpt-2
 auto_translated: true
-source_sha: 5f9276214d7f013c4efe5ac03ddb7a6ab4663cc8
+source_sha: 62d228b3ccbed9e6f1bb4ad2895398f25c0438b6
 ---
 
 Monte Carlo simulation involves randomly generating a vast number of asset allocation schemes, calculating the resulting volatility and Sharpe ratio for each, and then identifying the allocation scheme that corresponds to the optimal Sharpe ratio.

@@ -7,7 +7,7 @@ excerpt: "A Korean developer's open-source AI trading system achieves 12.97% ret
 lang: en
 translation_of: posts/tools/prism-insight
 auto_translated: true
-source_sha: d15ad7578041875672eaccd4eaf2ee744fd8ff66
+source_sha: bafc30acb75d2ae27d64c6b4814fd3d99327c71a
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261026005742-prism-insight.jpg"
 ---
 

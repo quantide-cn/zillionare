@@ -7,7 +7,7 @@ excerpt: "This article applies Fast Fourier Transform to decompose stock price t
 lang: en
 translation_of: posts/algo/fft
 auto_translated: true
-source_sha: 170d368b8e319376038c62a5ede0ed191b47bb49
+source_sha: 41498307c0312277c3bd594ec57808003e9770af
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/08/may-the-force-be-with-you.jpg"
 ---
 

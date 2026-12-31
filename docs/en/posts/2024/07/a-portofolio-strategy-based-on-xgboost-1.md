@@ -7,7 +7,7 @@ excerpt: "We review an XGBoost-based portfolio framework from a PhD thesis, expl
 lang: en
 translation_of: posts/factor-strategy/a-portofolio-strategy-based-on-xgboost-1
 auto_translated: true
-source_sha: 861d2ea5fdaf3a1ba72de49347cc804a8ca9e376
+source_sha: 3f6a3472edf1c336abe7a6caff0cfe43a443bb84
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/university/university-college-london-library.jpg"
 ---
 

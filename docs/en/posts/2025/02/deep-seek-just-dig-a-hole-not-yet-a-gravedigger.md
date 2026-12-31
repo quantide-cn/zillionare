@@ -7,7 +7,7 @@ excerpt: "This case study benchmarks factor data retrieval using pandas, Polars,
 lang: en
 translation_of: posts/uncategory/deep-seek-just-dig-a-hole-not-yet-a-gravedigger
 auto_translated: true
-source_sha: e058aea204d35952809ca5e2a78c05061e7e2e24
+source_sha: fc197d4915042e06392d8d083169251ea0467910
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2025/02/IMG_20250204_110950.jpg"
 ---
 

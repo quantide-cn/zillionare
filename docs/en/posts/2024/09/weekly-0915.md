@@ -7,7 +7,7 @@ excerpt: "Major indices hit 5-year lows as Fed and PBOC decisions loom. This wee
 lang: en
 translation_of: posts/uncategory/weekly-0915
 auto_translated: true
-source_sha: f6a6dba29aa16c23bdcb31835b7afed67b75f138
+source_sha: f1c6230784af6bb75e5639cd53bdd03b49317e17
 cover: "stamp_width: 60%"
 ---
 

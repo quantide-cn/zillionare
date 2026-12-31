@@ -7,7 +7,7 @@ excerpt: "Master Numpy and Pandas, the essential native language for quantitativ
 lang: en
 translation_of: articles/python/numpy-pandas/01-introduction
 auto_translated: true
-source_sha: 7e34ae46fdecf53b65e08061b5573b63829ab400
+source_sha: 58d3eb553aa539bd9f2604d982251f8c3e091108
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2025/03/moon-and-sixpence.jpg"
 ---
 

@@ -7,7 +7,7 @@ excerpt: "Decision trees transform hard-coded logic into data-driven models. Thi
 lang: en
 translation_of: posts/algo/how-gradient-boost-learned-from-regression
 auto_translated: true
-source_sha: 14d9081e722ac0a3786e034e6f2527141babb8d8
+source_sha: 8a32189da8c4999f4ec9454977fed0bf4f97553c
 cover: "stamp_width: 60%"
 ---
 

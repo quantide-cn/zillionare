@@ -7,7 +7,7 @@ excerpt: "Step-by-step guide to installing the East Money quant interface, confi
 lang: en
 translation_of: articles/products/gm-adaptor-installation
 auto_translated: true
-source_sha: 96a98abcd4c9f15889758586ab4bb4cce80c67d2
+source_sha: 1b77c59622184b7caabc419eeab2aa2681107f49
 ---
 
 [Table of Contents]

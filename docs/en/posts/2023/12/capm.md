@@ -7,7 +7,7 @@ excerpt: "Learn the Capital Asset Pricing Model (CAPM) and its core components: 
 lang: en
 translation_of: articles/investment/策略研究/capm
 auto_translated: true
-source_sha: f8608d19edacee34e133b8462ff720fbf4461214
+source_sha: 2f1abbcc24536a21cc61533afdfac6e5e0dc1302
 ---
 
 The Capital Asset Pricing Model (CAPM) describes the relationship between an asset’s expected return and its systematic market risk. Proposed by William Sharpe and others in the 1960s, CAPM earned Sharpe the 1990 Nobel Memorial Prize in Economic Sciences. It is widely regarded as one of the seven foundational theories in economics.

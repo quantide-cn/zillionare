@@ -7,7 +7,7 @@ excerpt: "The Sharpe ratio is no verdict on a strategy: it ignores where returns
 lang: en
 translation_of: posts/2026/11/is-sharpe-ratio-the-higher-the-better
 auto_translated: true
-source_sha: dc9c4db9b22a6fa5b24e368bcc3132f6acc7c337
+source_sha: 5b38e1fe639c38b2771709291eb5df9eb762319e
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/11/20261118090937-is-sharpe-ratio-the-higher-the-better.jpg"
 ---
 

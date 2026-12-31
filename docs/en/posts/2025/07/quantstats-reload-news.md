@@ -7,7 +7,7 @@ excerpt: "We revived Quantstats after an 8-month hiatus, fixing critical Python 
 lang: en
 translation_of: posts/tools/quantstats-reload-news
 auto_translated: true
-source_sha: fd66dcb8eeaa50f903e3e53cd660219780bc6c68
+source_sha: 69c0d5c592c2d6aa2bfb8777d932498bd1644d5a
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2025/07/kamil-pietrzak-AlA8S9tALAs-unsplash.jpg"
 ---
 

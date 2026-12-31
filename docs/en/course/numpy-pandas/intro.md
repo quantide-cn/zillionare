@@ -7,7 +7,7 @@ excerpt: "Master Numpy and Pandas through real-world quantitative finance scenar
 lang: en
 translation_of: articles/course/numpy-pandas/intro
 auto_translated: true
-source_sha: b8bf09b26980c5dab46b91d063a611c772e0f45d
+source_sha: 2f666ebf74a2ee4366d743a8730fca79e4f15bef
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261009154221-cover-course-numpy-pandas-intro.md.jpg"
 ---
 

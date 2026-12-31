@@ -7,7 +7,7 @@ excerpt: "HSBC and IBM demonstrate a quantum-powered algorithmic trading system,
 lang: en
 translation_of: posts/uncategory/quantumn-computing-break-through
 auto_translated: true
-source_sha: 3cbda5d04c6e0b1867be6c56083e77810fbbe14b
+source_sha: ad28e3e6cc6368c42603cdbf9d8baeb9a1a34cd2
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2025/09/quantum.jpeg"
 ---
 

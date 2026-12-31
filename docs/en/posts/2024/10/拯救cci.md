@@ -7,7 +7,7 @@ excerpt: "Raw CCI signals fail factor testing due to bimodal distribution. Purif
 lang: en
 translation_of: posts/factor-strategy/拯救cci
 auto_translated: true
-source_sha: 1adaaf096caf08e87fedee557511f3e13309da36
+source_sha: d3bccc8cb884bdcdc3a507f01405758015c4d825
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/10/quantide-research-env.gif"
 ---
 

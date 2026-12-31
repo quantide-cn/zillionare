@@ -7,7 +7,7 @@ excerpt: "AlphaSuite offers a lightweight, open-source quantitative framework fo
 lang: en
 translation_of: posts/tools/alphasuite
 auto_translated: true
-source_sha: 17f5bd3a3fa220f619843d55a765eb86c6393e7e
+source_sha: 74253b497f174f0b4b4d597c076284ac374e1ec4
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/slidev/square/food/16.jpg"
 ---
 

@@ -7,7 +7,7 @@ excerpt: "What does 'alpha seeking' really mean? This review of WorldQuant's Fin
 lang: en
 translation_of: posts/resources/book-intro-finding-alphas-a-quantitative-approach
 auto_translated: true
-source_sha: 882bf91b12d1f0b7a3bcdc7a8c9a05664048241b
+source_sha: 0eb0648442bb9cf1ae877f60fc2effc6ecdc90e0
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/01/kitty-in-basket.jpg"
 ---
 

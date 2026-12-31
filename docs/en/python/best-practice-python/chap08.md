@@ -7,7 +7,7 @@ excerpt: "Master Git workflows, branching strategies, and CLI tools to prevent d
 lang: en
 translation_of: articles/python/best-practice-python/chap08
 auto_translated: true
-source_sha: 4be4c75afb4dce2887843f9ce257a9c912536356
+source_sha: 585427457189813408acba02f4e8edc78574f9f3
 ---
 
 ## 1. The Importance of Version Control

@@ -7,7 +7,7 @@ excerpt: "Learn to accelerate quantitative factor computation by replacing Pytho
 lang: en
 translation_of: articles/python/numpy-pandas/09-numpy应用案例-2
 auto_translated: true
-source_sha: 06dff4aefd6b714f8b791f4e5a7258ee353bfda6
+source_sha: 4210f15e4466bcdf17266deec8f999aa0561f5b3
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/mybook/iphone-6.jpg"
 ---
 

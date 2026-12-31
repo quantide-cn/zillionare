@@ -7,7 +7,7 @@ excerpt: "Learn to set up QMT/XtQuant: install the source package in a Conda ven
 lang: en
 translation_of: posts/tools/work-with-xtquant
 auto_translated: true
-source_sha: a31ae3b4c6331bcb1cb2eab27b8ad7588685650a
+source_sha: 5f4f8612c20b32f1b3c81ec22962070e5b5ec70e
 ---
 
 !!! tip Key Takeaways

@@ -7,7 +7,7 @@ excerpt: "Learn how to hot-backup DuckDB without stopping services using checkpo
 lang: en
 translation_of: posts/tools/augment-daily-dose
 auto_translated: true
-source_sha: ad2ca0f911a5b591f0415be4262444e08334619e
+source_sha: 40d50b34d740053b2cf9556de07eb1b1dc765903
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/gallery/banner/IMG_20250510_112543.jpg"
 ---
 

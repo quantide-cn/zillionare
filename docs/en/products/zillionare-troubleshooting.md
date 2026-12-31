@@ -7,7 +7,7 @@ excerpt: "Resolve the \"failed to build unclosed bar\" error in Omega logs. This
 lang: en
 translation_of: articles/products/zillionare-troubleshooting
 auto_translated: true
-source_sha: 6fe200e87e3e1d32f270a7d02c34691cfb784c65
+source_sha: 725c87a4c5aa2bd5474b9328e008d95fe1ae2a72
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261009154342-cover-products-zillionare-troubleshooting.md.jpg"
 ---
 

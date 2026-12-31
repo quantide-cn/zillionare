@@ -7,7 +7,7 @@ excerpt: "Analysis of 747 quant roles in Q3 2026 reveals Python (53%) and C++ as
 lang: en
 translation_of: posts/career-figure/2026q3-quant-jobs-report
 auto_translated: true
-source_sha: e72723c5a2a04ebd47267e835547d02407bf5b0c
+source_sha: f2627557019328e3447cd24327cdbd7effbbe8cf
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261005050021-2026q3-quant-jobs-report.jpg"
 ---
 

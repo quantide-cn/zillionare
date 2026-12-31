@@ -7,7 +7,7 @@ excerpt: "A developer details using Augment’s Agent Auto mode to debug a compl
 lang: en
 translation_of: posts/tools/how-to-develop-complex-project-using-augment
 auto_translated: true
-source_sha: 00eb2c39f816822f40bade41bf5175c614b22749
+source_sha: a483e5ffa23d3a9a086e197d1cb831672a8f951e
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2025/04/20250423201107.png"
 ---
 

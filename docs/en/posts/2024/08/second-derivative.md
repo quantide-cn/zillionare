@@ -7,7 +7,7 @@ excerpt: "We introduce a second-derivative momentum factor that achieves 61.5% a
 lang: en
 translation_of: posts/factor-strategy/second-derivative
 auto_translated: true
-source_sha: 26ba76fbaf9b5a5d26118d667f9bf0569ceb6f1c
+source_sha: 0f8c346e4117712954a57a254bc79f082cab6402
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/08/psl.jpg"
 ---
 

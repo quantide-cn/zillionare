@@ -7,7 +7,7 @@ excerpt: "Comprehensive syllabus for factor investing and machine learning strat
 lang: en
 translation_of: articles/course/factor-ml/syllabus
 auto_translated: true
-source_sha: 3b4e55e34c06cfa303ef72f207c8e1964f81e151
+source_sha: 9875b4373a4952bb29f0da8b134a63316e3c46ed
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261009154203-cover-course-factor-ml-syllabus.md.jpg"
 ---
 

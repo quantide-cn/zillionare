@@ -7,7 +7,7 @@ excerpt: "Explore how AI transforms quant workflows: from Grok-curated news and 
 lang: en
 translation_of: posts/tools/AI-tools/how-else-can-quant-professionals-use-ai-besides-programming
 auto_translated: true
-source_sha: f39575a812f36455e3f96db95a588d0814a234e6
+source_sha: dcc70d7de348161d2be0dc81a1a8fd6f9160c052
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2025/08/brooke-lark-8beTH4VkhLI-unsplash.jpg"
 ---
 

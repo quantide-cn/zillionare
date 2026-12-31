@@ -7,7 +7,7 @@ excerpt: "Learn to detect consecutive events like limit-ups or N-day rallies in 
 lang: en
 translation_of: posts/tools/effective-numpy-1
 auto_translated: true
-source_sha: 494e66409c3bfe937a72e2dc6ab0b49b863d1d0e
+source_sha: 00d1da89e4ef46bc497a5b3ec318f6f627303c9d
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261009154415-cover-posts-2024-08-effective-numpy-1.md.jpg"
 ---
 

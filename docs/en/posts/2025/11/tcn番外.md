@@ -8,7 +8,7 @@ excerpt: "This article explores why deep learning models like TCN and XGBoost of
 lang: en
 translation_of: posts/algo/tcn/tcn番外
 auto_translated: true
-source_sha: ddb029295e1d6e140d665680a4bf76b8a48ae071
+source_sha: 4defdeefb46172206b99924f97e511afbe3bd962
 ---
 
 After mastering the core principles of Temporal Convolutional Networks (TCN) and applying them to historical data backtests, many researchers achieve remarkably beautiful results: high accuracy on validation sets and smooth simulated portfolio return curves.

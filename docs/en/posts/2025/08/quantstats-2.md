@@ -7,7 +7,7 @@ excerpt: "QuantStats’ compsum and expected_return functions clarify why geomet
 lang: en
 translation_of: posts/tools/quantstats-2
 auto_translated: true
-source_sha: 056d7f8b45134830f8459542770e3b79fed4a247
+source_sha: 93efb5030b9d4a26c684246b9f9056c1ffcaeaa2
 ---
 
 Assume we have built an investment strategy and obtained its daily historical **backtest** return data using a backtesting tool. The next core step is to comprehensively evaluate the strategy, including its effectiveness, risk level, and **return** performance. **QuantStats** is designed precisely for this purpose.

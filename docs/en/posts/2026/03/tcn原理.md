@@ -7,7 +7,7 @@ excerpt: "TCN replaces black-box RNNs with transparent causal and dilated convol
 lang: en
 translation_of: posts/algo/tcn/tcn原理
 auto_translated: true
-source_sha: e6a9df3c225533e9e1dcc42db338dd950ce1725a
+source_sha: f1f7e39c8b16e8b5edc643b4a558e652d3ca2fb4
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/03/80af4f7078e7361111b6e583ab206b88.jpg"
 ---
 

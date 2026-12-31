@@ -7,7 +7,7 @@ excerpt: "Explore AI coding assistants like Copilot, Python type annotations, an
 lang: en
 translation_of: articles/python/best-practice-python/chap06
 auto_translated: true
-source_sha: 3ef8baac34b32d1f0e6dd9a942b57b406a382b93
+source_sha: 5907da25cee1a3eb1a4f980ac0a88c2c88cfe6ff
 ---
 
 ## 1. AI-Empowered Code Writing

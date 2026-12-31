@@ -7,7 +7,7 @@ excerpt: "Local market-data storage avoids quota limits and network latency that
 lang: en
 translation_of: posts/tools/hdf5
 auto_translated: true
-source_sha: 8c417c444ed1fde4ace89c22d249aff5066ffaee
+source_sha: bec96aa1c2116524195a4389c2ba4875913b85fa
 ---
 
 ![R50](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/12/hdf5-book.jpg)

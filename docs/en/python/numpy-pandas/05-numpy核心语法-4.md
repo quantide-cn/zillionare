@@ -7,7 +7,7 @@ excerpt: "Master NumPy’s random modules for generating price series and balanc
 lang: en
 translation_of: articles/python/numpy-pandas/05-numpy核心语法-4
 auto_translated: true
-source_sha: 76ed5f631e75bdcd75a13b37679487f0d881176c
+source_sha: 089ea481b0b708eb4ea44e9391a26cb776f1dde6
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/mybook/man-wearing-tank-top.jpg"
 ---
 

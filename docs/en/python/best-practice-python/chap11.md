@@ -7,7 +7,7 @@ excerpt: "A comprehensive guide to Python application distribution, covering lib
 lang: en
 translation_of: articles/python/best-practice-python/chap11
 auto_translated: true
-source_sha: 528f01514a5b6904ed41e816f556012f2c8d3440
+source_sha: 0f68ed68c875d9a01b65060b090ce9b37248a944
 ---
 
 Our exploration is nearing the end of the Python development pipeline. The final stop focuses on how to package and distribute applications.

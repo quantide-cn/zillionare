@@ -7,7 +7,7 @@ excerpt: "This article details an algorithmic approach to detecting technical tr
 lang: en
 translation_of: posts/algo/flag-pattern-detection
 auto_translated: true
-source_sha: e4215eceb9edebe9f3f85ce79c4bd3dd406f9540
+source_sha: 5f0cd34e8376e5861153b08e5f658971e2544b4c
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2025/02/daniel-thomas.jpg"
 ---
 

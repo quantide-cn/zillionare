@@ -7,7 +7,7 @@ excerpt: "The CrowdStrike faulty update caused a global Windows outage hitting a
 lang: en
 translation_of: posts/uncategory/crowed-strike-postmoterm
 auto_translated: true
-source_sha: cad39c583979d4f5ed1c02a6fe03213173dc7e43
+source_sha: 4e2b30e90963939a3488815b428386ad360eddbb
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/07/bsod.jpg"
 ---
 

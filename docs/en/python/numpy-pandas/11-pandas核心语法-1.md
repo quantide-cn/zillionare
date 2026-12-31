@@ -7,7 +7,7 @@ excerpt: "Pandas is foundational in quantitative trading, powering data pipeline
 lang: en
 translation_of: articles/python/numpy-pandas/11-pandas核心语法-1
 auto_translated: true
-source_sha: 5fc41af0db9503ad434713c5695fd3dfdd07469c
+source_sha: f25d239b5684dacacb9944d5040d50c58f402cf2
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/mybook/girl-reading.png"
 ---
 

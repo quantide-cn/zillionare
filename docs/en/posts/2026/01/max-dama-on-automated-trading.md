@@ -7,7 +7,7 @@ excerpt: "Max Dama’s journey from surfer to Headlands Technologies core member
 lang: en
 translation_of: posts/career-figure/max-dama-on-automated-trading
 auto_translated: true
-source_sha: 4ae8932ea73a6bb3609023fb8ae50d0dbb52fc33
+source_sha: 04c40aafc31ad9a9103bcbf4d692019462517d82
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/01/20260114202111.png"
 ---
 

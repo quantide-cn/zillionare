@@ -7,7 +7,7 @@ excerpt: "Fung and Hsieh's 7-factor model extends beyond market, size, value and
 lang: en
 translation_of: posts/factor-strategy/7-factor-model
 auto_translated: true
-source_sha: aaaeb56a925054361d457cd002de10b22281a9ce
+source_sha: 9dcb2c081108824685088d22a1f8444291761f63
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/03/duke.jpg"
 ---
 

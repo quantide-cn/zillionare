@@ -7,7 +7,7 @@ excerpt: "Kolmogorov’s 1933 axioms transformed probability from intuitive gamb
 lang: en
 translation_of: posts/algo/pdf-is-all-you-need-2
 auto_translated: true
-source_sha: 1f53b162ad077eccb40cf9293657959f78972176
+source_sha: 77ef9f0c474e7ff6f46142e8548dd4aece107c5c
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2025/07/haley-phelps-S-llxYh3GzI-unsplash.jpg"
 ---
 

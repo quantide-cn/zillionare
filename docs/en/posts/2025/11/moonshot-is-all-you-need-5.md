@@ -7,7 +7,7 @@ excerpt: "This final article completes a dividend strategy using the Moonshot ba
 lang: en
 translation_of: posts/tools/moonshot/moonshot-is-all-you-need-5
 auto_translated: true
-source_sha: 0d08aee14056aea3a072c8d05cf1c6dda35d6bf2
+source_sha: dafd7ef8f303dc49716c346da760cb903698ffb3
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/gallery/4x3/IMG_20251007_193043.jpg"
 ---
 

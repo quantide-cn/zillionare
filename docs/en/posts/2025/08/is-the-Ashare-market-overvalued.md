@@ -7,7 +7,7 @@ excerpt: "Market volatility triggers system overflows. We analyze PE trends to a
 lang: en
 translation_of: posts/factor-strategy/is-the-Ashare-market-overvalued
 auto_translated: true
-source_sha: ee5a5a1bf0f3a48e7e6d2bba5616ca4f1a51ebb8
+source_sha: 30b4c3a8759c55bc8a28876df6aff4221a3923e3
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2025/08/title.jpg"
 ---
 

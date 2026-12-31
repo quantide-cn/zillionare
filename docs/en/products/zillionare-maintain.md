@@ -7,7 +7,7 @@ excerpt: "Learn how Zillionare handles data synchronization, from initial warm-u
 lang: en
 translation_of: articles/products/zillionare-maintain
 auto_translated: true
-source_sha: c9cceee5361471675c842d5c0351e7175e171460
+source_sha: 9942c543e8c0b516d211216535070de55e738525
 ---
 
 ## Market Data Synchronization Principles

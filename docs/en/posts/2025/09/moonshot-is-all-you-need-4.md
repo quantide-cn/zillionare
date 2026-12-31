@@ -7,7 +7,7 @@ excerpt: "This article details the implementation of a dividend screening strate
 lang: en
 translation_of: posts/tools/moonshot/moonshot-is-all-you-need-4
 auto_translated: true
-source_sha: 5e191c8d47aa293c8784eaeed4c200afb3a06fc4
+source_sha: e293868a9f888b303d2816a1c404b85d6334a97a
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/slidev/landscape/bakery/4.jpg"
 ---
 

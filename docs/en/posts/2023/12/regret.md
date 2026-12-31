@@ -7,7 +7,7 @@ excerpt: "Built on regret-aversion theory, this intraday order-flow factor ident
 lang: en
 translation_of: posts/factor-strategy/regret
 auto_translated: true
-source_sha: 8a38d1a4c813d987551482398269aeb7f2cb38cf
+source_sha: b885fc5981da455327f9427ab81869bbde5fb8ec
 ---
 
 If a stock drops right after you buy it, would you rush to sell the next day? Conversely, if it rallies right after you sell, would you chase it back?

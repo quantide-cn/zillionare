@@ -7,7 +7,7 @@ excerpt: "Deppon's delisting left just 0.8% on the table while some mergers leav
 lang: en
 translation_of: posts/2026/11/event-driven-strategy-research-guide
 auto_translated: true
-source_sha: 7aa31f6778f2b8d8869a1bc222c7e976c57f20c7
+source_sha: f3e0d8a71780c310041341b3cf95746586018fb2
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/11/20261125073405-event-driven-strategy-research-guide.jpg"
 ---
 

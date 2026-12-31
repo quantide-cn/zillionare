@@ -7,7 +7,7 @@ excerpt: "Where do new factors and strategies come from? This note traces the le
 lang: en
 translation_of: posts/factor-strategy/pressure-of-prices-intger
 auto_translated: true
-source_sha: 2a418823f245dc57376ec0d32299b486a69755c6
+source_sha: 69110fac0fe2bdcb68aad5a1b0e69628f0de9480
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/01/pressure-of-price-integer-cat.jpg"
 ---
 

@@ -7,7 +7,7 @@ excerpt: "Master NumPy’s Masked Array for robust data handling and ufuncs for 
 lang: en
 translation_of: articles/python/numpy-pandas/07-numpy核心语法-6
 auto_translated: true
-source_sha: d902971e26e48068a67afeab5a102dbf5b03fab6
+source_sha: 659a4d06d8243bf073b3c8aef2a59e1d122b4042
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/mybook/poster-on-wall.jpg"
 ---
 

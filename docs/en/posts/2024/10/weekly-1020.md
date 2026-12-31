@@ -7,7 +7,7 @@ excerpt: "Huaxing Quant reduces hedge positions to zero; China’s CPI and GDP d
 lang: en
 translation_of: posts/uncategory/weekly-1020
 auto_translated: true
-source_sha: 633168caa2fe7bd8874b8773876548566323ceb4
+source_sha: fb36a64c3ce0e50d26573a5b74c8df02d73f296d
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/university/toronto.webp"
 ---
 

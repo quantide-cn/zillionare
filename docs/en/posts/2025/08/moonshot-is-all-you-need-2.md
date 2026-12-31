@@ -7,7 +7,7 @@ excerpt: "Learn to efficiently fetch, adjust, and cache monthly stock data using
 lang: en
 translation_of: posts/tools/moonshot/moonshot-is-all-you-need-2
 auto_translated: true
-source_sha: 7c38d842265d14f1aab05ae2046a622cfdc671ed
+source_sha: b47842990c947620bfecfcb54136648535bda9c6
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/slidev/square/food/4.jpg"
 ---
 

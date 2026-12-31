@@ -7,7 +7,7 @@ excerpt: "Step-by-step guide to deploying Zillionare 2.0 via Docker for quantita
 lang: en
 translation_of: articles/products/zillionare_installation
 auto_translated: true
-source_sha: 72eef05ce0f1698a045b7d04406e64a8905d3cc8
+source_sha: cd7f1470b4cd4686fd0b18d6dd72c49558a4f552
 ---
 
 <style>

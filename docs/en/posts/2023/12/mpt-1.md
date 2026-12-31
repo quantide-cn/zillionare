@@ -7,7 +7,7 @@ excerpt: "Modern Portfolio Theory (MPT) by Markowitz uses math to optimize risk-
 lang: en
 translation_of: articles/investment/策略研究/mpt-1
 auto_translated: true
-source_sha: 7c2d41b7a1538470cbfaca28c7cc351c4dd8cde1
+source_sha: fa3abd26d953a66032d14180b31bc84bf09c1308
 ---
 
 Modern Portfolio Theory (MPT), proposed by Markowitz in 1952, is one of the seven foundational theories of modern finance. It uses mathematical terminology to describe concepts such as diversification and risk management, providing investors with a toolkit for constructing diversified portfolios. Specifically, assuming an investor holds multiple assets, optimization can identify the portfolio with the minimum risk for a given expected return.

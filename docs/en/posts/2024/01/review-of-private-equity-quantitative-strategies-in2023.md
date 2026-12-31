@@ -7,7 +7,7 @@ excerpt: "After reviewing roadshows from a dozen private funds, we summarize the
 lang: en
 translation_of: posts/factor-strategy/review-of-private-equity-quantitative-strategies-in2023
 auto_translated: true
-source_sha: d9332a86296946d2f2919dad10594fd63cdfe1b7
+source_sha: 098d94d1ce169cb06a4c997ed4c5b99597f6162a
 ---
 
 After reviewing roadshow decks from over a dozen private funds, here is our take on the most effective strategies of 2023!

@@ -7,7 +7,7 @@ excerpt: "This guide maps xtquant's 5,000+ sectors, shows how to list constituen
 lang: en
 translation_of: posts/tools/qmt-get-sector
 auto_translated: true
-source_sha: 552e00c49bff2824b00d419a5d4d01c0d56ae4cf
+source_sha: 52d53f151c2530dc05c110dc541586af86bb5383
 ---
 
 ![R50](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/12/sector-cloud.jpg?4)

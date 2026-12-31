@@ -7,7 +7,7 @@ excerpt: "A curated list of seven top-tier academic journals essential for quant
 lang: en
 translation_of: posts/resources/top-journals-in-quantitative-finance
 auto_translated: true
-source_sha: b9ee11bc444984dfd15549f3e884e601464a4b41
+source_sha: a079a4437c1eb76f572ceb6c2503d81ce7882a1e
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/07/books-cover.jpg"
 ---
 

@@ -7,7 +7,7 @@ excerpt: "This guide details LOF fund arbitrage mechanics, the T+2 execution wor
 lang: en
 translation_of: posts/factor-strategy/lof套利怎么做
 auto_translated: true
-source_sha: 8c36a557d734db92447946bd0b718054629e4644
+source_sha: ff876d47e3af450f1e12a3a0e08ffaddfc6e65dc
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/01/cover.jpg"
 ---
 

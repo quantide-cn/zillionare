@@ -7,7 +7,7 @@ excerpt: "Monte Carlo simulation is often dismissed as brute-force computing, ye
 lang: en
 translation_of: posts/algo/monte-carlo
 auto_translated: true
-source_sha: fb0c3136463e29131e1b5062cd84c0d503a0572f
+source_sha: 6f713ff95cc61a6bce9ae92e87dc0cd523ef74c6
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/course/factor-ml/fa-platinum.png"
 ---
 

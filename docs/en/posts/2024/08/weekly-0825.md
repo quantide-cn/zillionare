@@ -7,7 +7,7 @@ excerpt: "Fed Chair Powell signals rate cut timing is right. JPMorgan shifts >HK
 lang: en
 translation_of: posts/uncategory/weekly-0825
 auto_translated: true
-source_sha: 14d9dc9c5e5e7035f877b61b6cd3455aa6dcedc8
+source_sha: fcd422962799fe0c9f32455b2a08d23fc3f4f606
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/08/kenneth-griffin.jpg"
 ---
 

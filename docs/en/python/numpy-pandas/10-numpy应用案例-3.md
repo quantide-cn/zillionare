@@ -7,7 +7,7 @@ excerpt: "Master Numpy vectorization for quantitative preprocessing. Learn effic
 lang: en
 translation_of: articles/python/numpy-pandas/10-numpy应用案例-3
 auto_translated: true
-source_sha: 22d4452dbaa981be8061581f60078bd76c2725cd
+source_sha: 17238494664fe1f246c0dd547b35e6050a0b79e8
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/mybook/girl-reading.png"
 ---
 

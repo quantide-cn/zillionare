@@ -7,7 +7,7 @@ excerpt: "This 31k-star GitHub project automates stock analysis by transforming 
 lang: en
 translation_of: posts/algo/tcn/ai股票分析
 auto_translated: true
-source_sha: 081c57f90c3e4a19b780c9a027a86d3eb33296e7
+source_sha: bfe2cd82fce04546cdbbb77a84e1b64db4e9256b
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/04/20260423182355505.png"
 ---
 

@@ -7,7 +7,7 @@ excerpt: "Compare Modin, Polars, and Dask as high-performance Pandas alternative
 lang: en
 translation_of: articles/python/numpy-pandas/20-pandas应用案例-3
 auto_translated: true
-source_sha: 8d1fb8b7856e64cd3e1b7798f452936a41e5d9db
+source_sha: de29b16910473e7c9519e09a6ac5aae62525e3a3
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/mybook/men-wearing-tank.jpg"
 ---
 

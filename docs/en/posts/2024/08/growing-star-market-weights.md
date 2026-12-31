@@ -7,7 +7,7 @@ excerpt: "This article analyzes CSI index constituent changes, revealing the gro
 lang: en
 translation_of: posts/factor-strategy/growing-star-market-weights
 auto_translated: true
-source_sha: c98a9c1383bf25614c0e83f7ea9db3c293e2290b
+source_sha: bc98601a9f12808804a1845006e78a029e43d023
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261005065527-download.jpg"
 ---
 

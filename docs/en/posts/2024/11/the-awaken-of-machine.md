@@ -7,7 +7,7 @@ excerpt: "Tracing AI’s 70-year journey from the 1956 Dartmouth workshop to AGI
 lang: en
 translation_of: posts/uncategory/the-awaken-of-machine
 auto_translated: true
-source_sha: 0e620862f619607064031bba0f89296a0536b77d
+source_sha: 6f60c171c75046357c4e6840609320338dd6d14f
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/mybook/by-swimming-pool.jpg"
 ---
 

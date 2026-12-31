@@ -7,7 +7,7 @@ excerpt: "Systematic backtest of Huazheng and Wind ESG scores reveals weak alpha
 lang: en
 translation_of: posts/factor-strategy/ESG策略初探-02
 auto_translated: true
-source_sha: ec583d16dd3341a6fc11b45de8735c31ac37d2f6
+source_sha: c859c3218ee4e5bf4c72cd820a63a6916fb623d4
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/gallery/4x3/IMG_20251007_180707.jpg"
 ---
 

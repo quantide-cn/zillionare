@@ -7,7 +7,7 @@ excerpt: "Building on our labeled tops and bottoms for the CSI 1000, this articl
 lang: en
 translation_of: posts/factor-strategy/ml-predict-peaks-valleys-1
 auto_translated: true
-source_sha: b0f35c918b8b9550f6eb5fa8c02a2286d77877fd
+source_sha: 4fa3fbe319362e7278af88e6b7744ef35a083dce
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/04/cmu.jpg"
 ---
 

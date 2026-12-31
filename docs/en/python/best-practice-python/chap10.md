@@ -7,7 +7,7 @@ excerpt: "A comprehensive guide to building technical documentation in Python, c
 lang: en
 translation_of: articles/python/best-practice-python/chap10
 auto_translated: true
-source_sha: 51192cc35227ffc12bd54e26b85f0358480b37fe
+source_sha: bd949a02719c675cbfcee2ce53d140f784836203
 ---
 
 Every good product deserves a concise, easy-to-read user manual—except for Apple. Apple users intuitively know how to use their products, rendering documentation unnecessary. This is true; almost no Apple products come with user manuals.

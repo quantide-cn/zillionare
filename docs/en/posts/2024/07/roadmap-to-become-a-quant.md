@@ -7,7 +7,7 @@ excerpt: "A comprehensive 75-page roadmap by Stat Arb for aspiring quants, cover
 lang: en
 translation_of: posts/freshman/roadmap-to-become-a-quant
 auto_translated: true
-source_sha: 32cad925f5d31f40017b3092d5efb5dcc8d1b7b6
+source_sha: e520bd28931e7985e1aa8a1ed3eaa322aa4cdea4
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/university/simmons-hall.jpg"
 ---
 

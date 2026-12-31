@@ -7,7 +7,7 @@ excerpt: "A deep dive into why Tushare and East Money (via AkShare) report diffe
 lang: en
 translation_of: posts/algo/昨天应该涨多少？Tushare和东财还没商量好
 auto_translated: true
-source_sha: ee6d461c94359d026c7198e09e410c7ba19035fa
+source_sha: 067a94cd8adf30e1ebb8f18f48efdb4223189c5d
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/slidev/square/food/24.jpg"
 ---
 

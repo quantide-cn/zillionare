@@ -7,7 +7,7 @@ excerpt: "Discover the Max Volume Factor, a novel quantitative strategy leveragi
 lang: en
 translation_of: posts/factor-strategy/max-volume-direction
 auto_translated: true
-source_sha: 8979f23c769a64d0bd80762cf3d2eaea6edee487
+source_sha: 613692b1edb30b353554e7f8a9fdeadc123d4891
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/11/starry-night.jpg"
 ---
 

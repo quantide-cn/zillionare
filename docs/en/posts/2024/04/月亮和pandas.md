@@ -7,7 +7,7 @@ excerpt: "Wes McKinney created pandas at AQR to replace tedious Excel workflows,
 lang: en
 translation_of: posts/career-figure/月亮和pandas
 auto_translated: true
-source_sha: 8b02f6c41190c6fa00102c61bf22db95e32530ec
+source_sha: bd12c1bdd3f448d0f0e1a182dce0170c4288f289
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/04/wes-mckinney-cover.jpg"
 ---
 

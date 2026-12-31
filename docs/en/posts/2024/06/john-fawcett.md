@@ -7,7 +7,7 @@ excerpt: "From Harvard materials science to $70M exit to founding Quantopian, Jo
 lang: en
 translation_of: posts/career-figure/john-fawcett
 auto_translated: true
-source_sha: 7a379e07740fb91956db9aac662a258d889e8d57
+source_sha: 4d9685d4713dd87eec902dbd593020b2ffa95afc
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/06/john-fawcett.jpg"
 ---
 

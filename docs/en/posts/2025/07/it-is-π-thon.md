@@ -7,7 +7,7 @@ excerpt: "Python 3.14 beta3 introduces free threading, ending the GIL era. This 
 lang: en
 translation_of: posts/python/it-is-π-thon
 auto_translated: true
-source_sha: de3de7fbccfffd550e9e0b5ef9d5571068fe7e43
+source_sha: caabe0deb9ce436014af8c73d18bc172b33d58e6
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/meme/π-thon.png"
 ---
 

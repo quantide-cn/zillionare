@@ -7,7 +7,7 @@ excerpt: "Learn single-factor analysis with Alphalens using a low-turnover facto
 lang: en
 translation_of: posts/factor-strategy/low-turnover-factor
 auto_translated: true
-source_sha: fb6af527883a0f9a0c5119dd6d8c4473d9186d1d
+source_sha: 9d2c8eacd685ffd03ae33d983ff47b04559569e6
 ---
 
 ![R50](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/01/alphalens.jpg?2)

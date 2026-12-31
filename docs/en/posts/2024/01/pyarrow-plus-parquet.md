@@ -7,7 +7,7 @@ excerpt: "HDF5 handles daily bars with ease, but tick and Level-2 data quickly r
 lang: en
 translation_of: posts/tools/pyarrow-plus-parquet
 auto_translated: true
-source_sha: 36debc8a2151623489358046be364d2c7994c2f7
+source_sha: 5d263aad63e091a028d9794d0a04606298b7ea94
 ---
 
 ![R50](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/01/apache-arrow.jpg)

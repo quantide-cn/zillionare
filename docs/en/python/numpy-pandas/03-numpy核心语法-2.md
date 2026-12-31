@@ -7,7 +7,7 @@ excerpt: "Learn to handle heterogeneous tabular data in Numpy using structured a
 lang: en
 translation_of: articles/python/numpy-pandas/03-numpy核心语法-2
 auto_translated: true
-source_sha: 28e62a3294b93141a1073ad8ff43214dac9011fa
+source_sha: 8faa0464b51cb19c7fff20c7f4159e0b4ba2e2f5
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2025/02/fortune-favors-the-bold.jpg"
 ---
 

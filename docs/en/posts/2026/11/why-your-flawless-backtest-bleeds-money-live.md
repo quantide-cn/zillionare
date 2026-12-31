@@ -7,7 +7,7 @@ excerpt: "A 65% annualized backtest can halve in live trading. Most beginners fa
 lang: en
 translation_of: posts/2026/11/why-your-flawless-backtest-bleeds-money-live
 auto_translated: true
-source_sha: 5a9cf3768370eb07f560424300ec1312a4a45a3c
+source_sha: 62cedb45b56db0e2d1a209432c7484d0a7b50b87
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/11/20261116095318-why-your-flawless-backtest-bleeds-money-.jpg"
 ---
 

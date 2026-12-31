@@ -7,7 +7,7 @@ excerpt: "Leverage John Ehlers’ DSP principles to detect Elliott waves and dou
 lang: en
 translation_of: posts/factor-strategy/first-level-derivation
 auto_translated: true
-source_sha: ae45f9a167b2710c70a0e399c333403310003956
+source_sha: c549fdb68b5d638ad6c28173d5cc4e62fe3be818
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/10/John-Ehlers.png"
 ---
 

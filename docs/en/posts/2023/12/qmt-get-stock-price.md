@@ -7,7 +7,7 @@ excerpt: "XtQuant is QMT's standalone SDK for free market data and trading. This
 lang: en
 translation_of: posts/tools/qmt-get-stock-price
 auto_translated: true
-source_sha: d4f067f31fb30d5f48d4aeb393260f96412ddb16
+source_sha: 4c03acf0caf57df5dab8758b5b52c6226cf0b623
 ---
 
 !!! tip "Key Takeaways"

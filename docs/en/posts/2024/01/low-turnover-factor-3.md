@@ -7,7 +7,7 @@ excerpt: "Alphalens alpha and beta look simple, but hidden weighting assumptions
 lang: en
 translation_of: posts/factor-strategy/low-turnover-factor-3
 auto_translated: true
-source_sha: 96c07ba11f3c20e77394540aefdcfc9dfe1ab342
+source_sha: 65e55abd43fe3a23dcba864c1dcf17d7d4309fc3
 ---
 
 Continuing our walkthrough of Alphalens factor analysis reports. As noted in the previous two posts, running factor analysis with Alphalens is straightforward, but without understanding the mechanics underneath, it is easy to reach plausible-sounding but misleading conclusions.

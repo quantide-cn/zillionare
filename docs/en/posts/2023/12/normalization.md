@@ -7,7 +7,7 @@ excerpt: "Learn the difference between normalization, standardization and regula
 lang: en
 translation_of: posts/algo/normalization
 auto_translated: true
-source_sha: da152376a4c50734260654105b936d7add4b40ee
+source_sha: 5d824b201bf00c845cce2f4ec81fb277bc2172d5
 ---
 
 How should normalization be implemented in a deep-learning-based quant strategy? This article first distinguishes between normalization, standardization, and regularization, then analyzes common mistakes when using min-max, sine, sigmoid and other normalization functions in quant research, explains how to build a good normalization function, and closes with several factor-normalization examples.

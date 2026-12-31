@@ -7,7 +7,7 @@ excerpt: "The Barra Risk Model Handbook is the authoritative 204-page guide to b
 lang: en
 translation_of: posts/resources/barra-risk-model-handbook
 auto_translated: true
-source_sha: fb30547abadf0c7053bbeded74249a7f871cd100
+source_sha: 759bad14f32efd77d009c477a53ef047e6af248d
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/05/barra-risk-model-cover.jpg"
 ---
 

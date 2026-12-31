@@ -7,7 +7,7 @@ excerpt: "Carlo Zarattini's Quantpedia 2023 third-place entry found a 5-minute O
 lang: en
 translation_of: posts/factor-strategy/ORB-strategy
 auto_translated: true
-source_sha: 5ca301dfd1b8d5899f6e5f82dee3550cbc2aa320
+source_sha: 3489b457500f5f612dff2418ed61e34f3ba7635e
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/06/orb.jpg"
 ---
 

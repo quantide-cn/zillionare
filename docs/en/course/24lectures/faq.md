@@ -7,7 +7,7 @@ excerpt: "A 2025 FAQ on our quantitative investing course: 24 chapters, roughly 
 lang: en
 translation_of: articles/course/24lectures/faq
 auto_translated: true
-source_sha: 4bc49182c3309f1eecc5f359a1be2ceb3ad6a19c
+source_sha: a97dce1e0a36aa6eefa2d1f8ab7fbc5db32f4d85
 ---
 
 ## Enrollment and Learning Environment

@@ -7,7 +7,7 @@ excerpt: "Explore advanced Numpy techniques for quant finance: robust median-bas
 lang: en
 translation_of: posts/uncategory/weekly-1013
 auto_translated: true
-source_sha: eed888a43db20dd7e2ce50a34b00848cb475641c
+source_sha: 34173cc10a46666405dbd19a110c5185b18c9548
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/university/toronto.webp"
 ---
 

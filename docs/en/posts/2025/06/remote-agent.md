@@ -7,7 +7,7 @@ excerpt: "Augment's Remote Agent offers isolated, parallel development environme
 lang: en
 translation_of: posts/tools/AI-tools/remote-agent
 auto_translated: true
-source_sha: df67c00f6be0046aff9ee99ff30691d5fa2ec5d2
+source_sha: 6c184ac3c810df7a96639fb71ab06370f44cd79b
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2025/05/remote-poster.png"
 ---
 

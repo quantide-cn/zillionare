@@ -7,7 +7,7 @@ excerpt: "DuckDB 1.0 stabilizes its storage format, ensuring backward compatibil
 lang: en
 translation_of: posts/tools/duckdb-has-released-1.0
 auto_translated: true
-source_sha: c5ffd8c9b704603602ab2d82d0e3b3f55c5ad05b
+source_sha: 86e08674e168b7101100ba2403883a886fda4fd6
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/08/unsplash-duck.jpg"
 ---
 

@@ -7,7 +7,7 @@ excerpt: "Learn to isolate Python dependencies using virtual environments. This 
 lang: en
 translation_of: articles/python/best-practice-python/chap03
 auto_translated: true
-source_sha: b228f56ab35898b82b168d6e1646f377cae3cae2
+source_sha: f98c91f58aa53f9ee2581918f5672fd8258aee6c
 ---
 
 In the previous chapter, we discussed the fundamental steps for building a development environment, such as selecting an operating system and an integrated development environment (IDE). Now that we are ready to start coding, we must specify the Python runtime (or interpreter) to run and debug our programs. This step is particularly critical if you are using VS Code, as it is not designed exclusively for Python development and supports multiple programming languages. Therefore, you must explicitly specify the Python runtime to VS Code so it recognizes your project as a Python-based one.

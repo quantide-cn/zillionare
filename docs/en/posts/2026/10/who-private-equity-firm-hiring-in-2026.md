@@ -7,7 +7,7 @@ excerpt: "Top hedge funds haven't closed doors, but standards have shifted. Cita
 lang: en
 translation_of: posts/career-figure/who-private-equity-firm-hiring-in-2026
 auto_translated: true
-source_sha: 58b462308e4a28d28957850c8749a4d0d51018f1
+source_sha: ecdcce60cb3484f9caaec8813a2348d38a87b4c8
 ---
 
 Over the past few months, students from top global universities in computer science, mathematics, and financial engineering have been gripped by genuine anxiety about job hunting.

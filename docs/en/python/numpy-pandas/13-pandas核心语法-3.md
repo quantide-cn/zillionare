@@ -7,7 +7,7 @@ excerpt: "Master DataFrame creation from diverse sources, master merging strateg
 lang: en
 translation_of: articles/python/numpy-pandas/13-pandas核心语法-3
 auto_translated: true
-source_sha: bd717cfb2c1ae717e1142681a45cbc17f45bc6c5
+source_sha: c3a2af0e648d8c3274c108ea39f73fdf45fe1656
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/mybook/girl-on-sofa.jpg"
 ---
 

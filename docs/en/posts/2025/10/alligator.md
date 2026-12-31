@@ -7,7 +7,7 @@ excerpt: "This article builds an Alligator Indicator strategy integrating AO, fr
 lang: en
 translation_of: posts/factor-strategy/alligator
 auto_translated: true
-source_sha: 7827a57436a563bee00eff6c699e470219d5faf6
+source_sha: 0a34e63cc3fa5aeb218d22c009c81fcfef01f58e
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2025/10/alligator.jpg"
 ---
 

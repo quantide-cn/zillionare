@@ -7,7 +7,7 @@ excerpt: "Reduce memory by 90%+ using category types and compact dtypes. Boost i
 lang: en
 translation_of: articles/python/numpy-pandas/19-pandas应用案例-2
 auto_translated: true
-source_sha: 50f61cd28054196eeb72d1bb2302c603862bebed
+source_sha: 799a3314ad2617bef1e1b75955e0d9c9c23763a8
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/mybook/poster-on-wall.jpg"
 ---
 

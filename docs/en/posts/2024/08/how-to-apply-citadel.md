@@ -7,7 +7,7 @@ excerpt: "Discover the fastest path to a Citadel quantitative research internshi
 lang: en
 translation_of: posts/career-figure/how-to-apply-citadel
 auto_translated: true
-source_sha: 48b2dee6b6e3f8b17b009ac9859ff7d72bf0cc3d
+source_sha: 1d6e78317ee059519a4235eef53049b51761c645
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261005065601-Citadel_Intenship_KenSpeakstoInterns_YT_v2.jpg"
 ---
 

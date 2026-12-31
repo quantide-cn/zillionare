@@ -7,7 +7,7 @@ excerpt: "This article validates a short-term RSI mean reversion strategy, demon
 lang: en
 translation_of: posts/factor-strategy/holy-grail-still-works
 auto_translated: true
-source_sha: cd8c184a4f24d6ce9c861d8734f5f5c348163de3
+source_sha: 2b5ab4d73f063a67a6e716be6a8c7a9517ffaac0
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/07/Indiana-Jones-and-the-Last-Crusade.jpg"
 ---
 

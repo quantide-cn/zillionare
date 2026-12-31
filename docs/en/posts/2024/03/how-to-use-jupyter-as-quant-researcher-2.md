@@ -7,7 +7,7 @@ excerpt: "Explore how quants can use JupySQL inside Jupyter to query databases a
 lang: en
 translation_of: posts/tools/how-to-use-jupyter-as-quant-researcher-2
 auto_translated: true
-source_sha: cdbce901979a05f70f629a86d2ee7eede73e02df
+source_sha: 1dbcdeb06955ed977d4e8324cbb25408776fd87a
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/03/galaxy.jpg"
 ---
 

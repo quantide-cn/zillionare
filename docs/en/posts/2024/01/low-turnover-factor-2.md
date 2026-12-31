@@ -7,7 +7,7 @@ excerpt: "With factor data ready, we run factor analysis in Alphalens. This guid
 lang: en
 translation_of: posts/factor-strategy/low-turnover-factor-2
 auto_translated: true
-source_sha: 0b5794aa5b1b8586cba7b16cd75697620ff23e10
+source_sha: 526f8e515203dcd3ed97ce53defd67f590ca43bd
 ---
 
 ![R33](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/01/kaiyun.jpg)

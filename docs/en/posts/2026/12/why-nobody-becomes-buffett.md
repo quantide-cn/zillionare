@@ -8,7 +8,7 @@ cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/11/20
 lang: en
 translation_of: posts/2026/12/why-nobody-becomes-buffett
 auto_translated: true
-source_sha: 0c7c1923cc47c8d2a5c635e867ecccbff27b1e93
+source_sha: 54c86c34a3b2ef5ca20551a7cb7c7058a549749b
 ---
 
 On December 1, 2026, Warren Buffett passed away at the age of 96.

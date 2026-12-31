@@ -7,7 +7,7 @@ excerpt: "Learn to construct the Net-High-NL (NHNL) factor using anchor effect t
 lang: en
 translation_of: posts/factor-strategy/nh-nl
 auto_translated: true
-source_sha: edb0eebc27849206f53381a7fcf13e1c82148639
+source_sha: 7ea678d36055b8f439910d6dae6c73b228a8467f
 ---
 
 Individual stock highs and lows are hard to gauge due to their high randomness. A chairman might flee, or a stock might encounter sudden positive news (e.g., a competitor’s warehouse catches fire). At individual stock peaks and troughs, **emotion dominates, rationality retreats, and technical indicators become钝ated (blunted)**, entering a state where <red>the current situation is indescribable, and anything is possible</red>.

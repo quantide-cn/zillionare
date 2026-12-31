@@ -7,7 +7,7 @@ excerpt: "Explore why Python dominates quantitative finance and AI. From Mars ro
 lang: en
 translation_of: articles/python/best-practice-python/chap01
 auto_translated: true
-source_sha: 79c51d05adee0223ff1e4aa620f6824c5d98dfea
+source_sha: 11c66ce97f6248f8f3037293eedebaad03497971
 ---
 
 In 2020, the European Space Agency (ESA) planned to send a probe to Mars (see image) to return rock samples to Earth to detect signs of life. Due to fuel constraints, the probe could only carry back 500g of Martian rocks. Consequently, only carefully selected samples would be returned. Scientists were preparing to build an on-site selector, which required visual reconstruction capabilities. To achieve this, they constructed an artificial neural network. For this task, whether building the neural network and multi-CPU cluster or utilizing NVIDIA’s CUDA library via PyCUDA, the development heavily relied on Python.

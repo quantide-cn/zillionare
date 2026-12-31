@@ -7,7 +7,7 @@ excerpt: "Learn how to implement robust CI/CD pipelines using GitHub Actions. Th
 lang: en
 translation_of: articles/python/best-practice-python/chap09
 auto_translated: true
-source_sha: 02bc9c5d3ca9f4a8f2f831b1056a2e5f22508aae
+source_sha: 56491c2386d97419f42373c9d2497fe0e80ec05d
 ---
 
 When a team of developers collaborates on a project, conflicts seem inevitable. In Chapter 8, we introduced branching and the Gitflow workflow model to resolve code conflicts. However, merging code only achieves superficial harmony. Whether code developed by different people works together in synergy can ultimately only be verified through testing.

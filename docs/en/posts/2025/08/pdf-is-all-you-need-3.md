@@ -7,7 +7,7 @@ excerpt: "Visualizing binomial distributions via Galton boards reveals the trans
 lang: en
 translation_of: posts/algo/pdf-is-all-you-need-3
 auto_translated: true
-source_sha: f3a1cce08e3b2f3cfafea6258cf67a6bdda5dad1
+source_sha: 18de458709d627aa50cfaa64b85b86de09192615
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2025/07/haley-phelps-S-llxYh3GzI-unsplash.jpg"
 ---
 

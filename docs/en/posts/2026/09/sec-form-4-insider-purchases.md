@@ -7,7 +7,7 @@ excerpt: "We test whether retail investors can profit from insider buying disclo
 lang: en
 translation_of: posts/factor-strategy/sec-form-4-insider-purchases
 auto_translated: true
-source_sha: 575017e13228ece47b17b27b8b9cf3862561be0e
+source_sha: e35d0fe9fe2d3bb0bcf61fe98dd61c2590a94e0f
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/09/oxford.jpg"
 ---
 

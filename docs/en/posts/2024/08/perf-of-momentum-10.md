@@ -7,7 +7,7 @@ excerpt: "This article backtests a 10-day regression slope momentum factor on Ch
 lang: en
 translation_of: posts/factor-strategy/perf-of-momentum-10
 auto_translated: true
-source_sha: c1e6c84fda105fc87d404ec297c625b421988b99
+source_sha: f0c618bc98139be7f84fc2db1b94ce1562e0bd33
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261005065426-61YULEKe2uL._SL1360_.jpg"
 ---
 

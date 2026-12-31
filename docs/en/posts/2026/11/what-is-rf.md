@@ -7,7 +7,7 @@ excerpt: "In finance, \"risk-free\" means zero variance, not capital preservatio
 lang: en
 translation_of: posts/2026/11/what-is-rf
 auto_translated: true
-source_sha: bdb1e3da77917dde1a465cdd26eb8e466e358aa5
+source_sha: 6c0fe006965e8aa03c99eec7d9e932c43b768375
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/11/20261118093646-what-is-rf.jpg"
 ---
 

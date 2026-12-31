@@ -8,7 +8,7 @@ excerpt: "Genetic algorithms use natural selection to find optimal solutions, tu
 lang: en
 translation_of: posts/factor-strategy/genetic-algorithms
 auto_translated: true
-source_sha: db97bc3ec104e55d5329955e0fe6b28976337ab0
+source_sha: cc021b0a538cbedd9546e2aabed93b67403462bd
 ---
 
 ## What Is a Genetic Algorithm?

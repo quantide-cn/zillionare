@@ -7,7 +7,7 @@ excerpt: "Three foreign HFT giants face customs probes, exposing the hardware ra
 lang: en
 translation_of: posts/uncategory/need-for-speed
 auto_translated: true
-source_sha: 30a2737285ebcc24c1a897fb0eef9e6b8136d0db
+source_sha: ad34930aea5d488075a25c43634115445b122c15
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/slidev/landscape/bakery/11.jpg"
 ---
 

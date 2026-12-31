@@ -7,7 +7,7 @@ excerpt: "Master Citadel’s Datathon for quant roles. Analyze July CPI/PPI, Fed
 lang: en
 translation_of: posts/uncategory/weekly-0811
 auto_translated: true
-source_sha: 47b601a4124452c2603fbd116a0a8506dc2d89c8
+source_sha: 439b27f5ff3447fa50d17f48f65c735f2a860926
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/08/kenneth-griffin.jpg"
 ---
 

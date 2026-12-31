@@ -7,7 +7,7 @@ excerpt: "Master Python unit testing with Pytest, including fixtures, parameteri
 lang: en
 translation_of: articles/python/best-practice-python/chap07
 auto_translated: true
-source_sha: 36673109ac01c824ad4099c5741f394c67a70afa
+source_sha: 6dacaa09c7d84753bbdb5f1c83b3625544165fd4
 ---
 
 !!! quote

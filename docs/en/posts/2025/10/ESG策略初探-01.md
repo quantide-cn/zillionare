@@ -7,7 +7,7 @@ excerpt: "This article explores ESG factor investing, comparing data sources lik
 lang: en
 translation_of: posts/factor-strategy/ESG策略初探-01
 auto_translated: true
-source_sha: 24fc8d66dd74a7230bae47c4e4239d54e7174953
+source_sha: 11fa5e01a9d59bebd331297740c0965c2e6e8045
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/slidev/landscape/bakery/22.jpg"
 ---
 

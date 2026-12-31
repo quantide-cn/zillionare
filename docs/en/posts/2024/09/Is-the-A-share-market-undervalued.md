@@ -7,7 +7,7 @@ excerpt: "Analyzing CSI 300 PE percentiles reveals apparent undervaluation, yet 
 lang: en
 translation_of: posts/factor-strategy/Is-the-A-share-market-undervalued
 auto_translated: true
-source_sha: 1573d70fc51a75d3574035d6639917d3e8d3baf4
+source_sha: 8fbf7078ac712bf6e64b13c4f5e7113c89b081db
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/09/eastmoney-pe-stats.png"
 ---
 

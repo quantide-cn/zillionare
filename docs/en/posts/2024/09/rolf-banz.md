@@ -7,7 +7,7 @@ excerpt: "Rolf Banz discovered the small-cap factor in his PhD thesis. Despite N
 lang: en
 translation_of: posts/career-figure/rolf-banz
 auto_translated: true
-source_sha: d95219b545a748e92bbb259bc4808579e796f9a9
+source_sha: 39aa3a93050ce4c234439667e709b6bee962aaed
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/09/rolf-banz.jpg"
 ---
 

@@ -7,7 +7,7 @@ excerpt: "This week’s QuanTide Weekly covers fiscal policy shifts and market u
 lang: en
 translation_of: posts/uncategory/weekly-1027
 auto_translated: true
-source_sha: 0f4e19b4a666263215de119be0ad0ccb768f1754
+source_sha: 29b16b873c87b891eb9a0a28c6254b43ab16841d
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/university/toronto.webp"
 ---
 

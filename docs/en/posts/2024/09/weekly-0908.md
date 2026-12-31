@@ -7,7 +7,7 @@ excerpt: "PBOC signals room for reserve cuts amid rate constraints. Buffett trim
 lang: en
 translation_of: posts/uncategory/weekly-0908
 auto_translated: true
-source_sha: 197ce50a8f7cc455e7cf0f1db1f29e175826b465
+source_sha: a28b5f7da0107ccd5c71b08078258d0d4b85b60d
 cover: "stamp_width: 60%"
 ---
 

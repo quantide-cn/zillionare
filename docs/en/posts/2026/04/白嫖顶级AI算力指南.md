@@ -7,7 +7,7 @@ excerpt: "Unlock 75M free daily tokens for OpenClaw via OpenRouter and NVIDIA’
 lang: en
 translation_of: posts/resources/白嫖顶级AI算力指南
 auto_translated: true
-source_sha: c2076f86e2ab31daac2e77eabe785d6f3ccc6685
+source_sha: 91f2759983f2d432f265ac12259439354815685b
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/04/coppertist-wu-42w64JPhABA-unsplash.jpg"
 ---
 

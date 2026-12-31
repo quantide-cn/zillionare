@@ -7,7 +7,7 @@ excerpt: "Master Pandas for quantitative finance: logical filtering, groupby, Mu
 lang: en
 translation_of: articles/python/numpy-pandas/14-pandas核心语法-4
 auto_translated: true
-source_sha: 6fd5e5479f3b405e06b59422b6be6bcfa9410061
+source_sha: 265d6e8f44af7ffa0aacb82d234cd7943d713163
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/mybook/girl-hold-book-face.jpg"
 ---
 

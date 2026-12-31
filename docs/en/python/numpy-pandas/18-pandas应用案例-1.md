@@ -7,7 +7,7 @@ excerpt: "Master Pandas techniques for quantitative finance: converting data for
 lang: en
 translation_of: articles/python/numpy-pandas/18-pandas应用案例-1
 auto_translated: true
-source_sha: 0db9fc1af26ce09ab67d169387bb29ecddcea259
+source_sha: f4e479784799206eb3552d9fb73fbefac2a52fde
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/mybook/christmas.jpg"
 ---
 

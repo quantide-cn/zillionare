@@ -7,7 +7,7 @@ excerpt: "Zillionare is a deployable open-source quantitative framework supporti
 lang: en
 translation_of: articles/products/index
 auto_translated: true
-source_sha: 7541ffb3f282acbfe76798df8d348cafb443eedf
+source_sha: 3123b336a68766de4bd7339bf5d054d12bbc8ab7
 ---
 
 ## Zillionare

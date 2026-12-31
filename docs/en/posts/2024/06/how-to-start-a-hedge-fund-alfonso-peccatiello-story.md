@@ -7,7 +7,7 @@ excerpt: "Revelio Labs data shows SQL is required in 25% of finance job postings
 lang: en
 translation_of: posts/career-figure/how-to-start-a-hedge-fund-alfonso-peccatiello-story
 auto_translated: true
-source_sha: a6de51a1525839edd75c2a30519ce5d08ee90d02
+source_sha: 676106990d1a80d216a3bd7f7f6c81690152bf29
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/06/fencing.jpg"
 ---
 

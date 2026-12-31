@@ -7,7 +7,7 @@ excerpt: "Learn advanced matplotlib layout techniques using subgridspec and subp
 lang: en
 translation_of: articles/python/visualize/matplotlib-2
 auto_translated: true
-source_sha: 99ecd6892fcee70feadde03d3e924dca6dd1e61e
+source_sha: 2430272a8c368920a2a21c69e2b40f4c33b45766
 ---
 
 The previous article introduced how to use `GridSpec` for layout. When using `GridSpec`, the goal is typically to create complex layouts, such as irregular grids. In these cases, we usually generate several small grids first and then merge them using `span` to form the irregular structure.

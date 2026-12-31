@@ -7,7 +7,7 @@ excerpt: "Leverage XtQuant to integrate QMT with external frameworks like VS Cod
 lang: en
 translation_of: articles/course/qmt/intro
 auto_translated: true
-source_sha: 2eb06a2317bab9e617032685379cba771e8dc7e2
+source_sha: 0e3153bcb22d1612f3faa10a253c7ef2ef73ee12
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261009154252-cover-course-qmt-intro.md.jpg"
 ---
 

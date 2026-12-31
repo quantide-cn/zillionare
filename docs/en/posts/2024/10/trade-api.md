@@ -7,7 +7,7 @@ excerpt: "A comparative guide to live trading interfaces for China A-shares, eva
 lang: en
 translation_of: posts/tools/trade-api
 auto_translated: true
-source_sha: 8c8186c653fecb668dd10d46a9b5d3915be2816a
+source_sha: 941cc407e09a60aa0cfecb375edf7ae3a18e0b3b
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261009154846-cover-posts-2024-10-trade-api.md.jpg"
 ---
 

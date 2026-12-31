@@ -7,7 +7,7 @@ excerpt: "This article dissects a classic quant interview problem involving rand
 lang: en
 translation_of: posts/algo/pdf-is-all-you-need
 auto_translated: true
-source_sha: 829c5b880ecee4f436c8af083dac317ee41879a9
+source_sha: 4d2b2ae78418e6af1804c37faabbc63f7d32e440
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2025/07/banff-sunshine-village-UoBE_wJ-suk-unsplash.jpg"
 ---
 

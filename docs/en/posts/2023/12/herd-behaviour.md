@@ -7,7 +7,7 @@ excerpt: "China A-shares exhibit strong herd behavior. This note explains how re
 lang: en
 translation_of: posts/factor-strategy/herd-behaviour
 auto_translated: true
-source_sha: e57634fa6d6cd8291c8a88a1dede41af8137550c
+source_sha: 1c2c1ddb410d07d5476c919044f5833999fd0c7a
 ---
 
 ![R50](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/12/structual-modeling-herd-behaviour.png)

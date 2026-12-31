@@ -7,7 +7,7 @@ excerpt: "DuckDB’s RETURNING clause in UPDATE statements can unexpectedly trig
 lang: en
 translation_of: posts/tools/致命的ID-DuckDB中的Returning子句之谜
 auto_translated: true
-source_sha: 567aef420cb0d378a6c9b0987ea8270305f06217
+source_sha: c4ab432c2a002463a251e7738ddbd450f3075f14
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2025/05/20250514210946.png"
 ---
 

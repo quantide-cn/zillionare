@@ -7,7 +7,7 @@ excerpt: "LLM trading fails at alpha but excels at risk control. Three experimen
 lang: en
 translation_of: posts/factor-strategy/llm-csi1000-three-experiments
 auto_translated: true
-source_sha: d47ed4739dd562dd1cc44ca8d2e2dec594ecf17e
+source_sha: e06fa7ea54154104730745bde4736186b284e9aa
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/09/20260920142100-llm-csi1000-three-experiments.jpg"
 ---
 

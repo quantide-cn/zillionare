@@ -7,7 +7,7 @@ excerpt: "This article dissects a Chinese stock proverb about upper shadows, tra
 lang: en
 translation_of: posts/papers/ubl
 auto_translated: true
-source_sha: 6d90025ba52613a218d9cf44861a71149516a219
+source_sha: 1bfd486b8c7c2385922c5b2d60dd9b8edb76caee
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2025/06/dragons.png"
 ---
 

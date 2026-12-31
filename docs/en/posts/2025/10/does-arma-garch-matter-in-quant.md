@@ -7,7 +7,7 @@ excerpt: "ARMA and GARCH models require stationarity, which stock prices lack. T
 lang: en
 translation_of: posts/career-figure/does-arma-garch-matter-in-quant
 auto_translated: true
-source_sha: a70e4f0a7b6b48f5f2605d183146ef38f940b86f
+source_sha: 31c360a8a6dfb29c4222043caa93db66a73981f2
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/slidev/landscape/bakery/10.jpg"
 ---
 

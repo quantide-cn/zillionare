@@ -7,7 +7,7 @@ excerpt: "FastHTML replaces Streamlit’s limitations with HTMX and Starlette, e
 lang: en
 translation_of: posts/tools/2026十大量化技术/fasthtml
 auto_translated: true
-source_sha: 5e15a6f89251df5935be2c63c662a14b0e77acd5
+source_sha: 9c2bc35f7350e1153ddedd0e215790b05cfbd947
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/01/20260110212357.png"
 ---
 

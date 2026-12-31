@@ -7,7 +7,7 @@ excerpt: "This article analyzes China A-shares CSI 1000 index data to determine 
 lang: en
 translation_of: posts/factor-strategy/week-day-factor
 auto_translated: true
-source_sha: e2e7cc56997414c6e77120f60d93c9dcc3680ace
+source_sha: a01f203d3d73ca0881caecacec8bfdadf1b48951
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/university/caltech-Annenberg_center.jpg"
 ---
 

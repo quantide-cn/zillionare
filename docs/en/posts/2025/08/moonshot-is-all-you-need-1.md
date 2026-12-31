@@ -7,7 +7,7 @@ excerpt: "Build a modular, chain-callable backtesting framework from scratch. Th
 lang: en
 translation_of: posts/tools/moonshot/moonshot-is-all-you-need-1
 auto_translated: true
-source_sha: 7a670bea2cdefd52dacf8ea29344c665371970cf
+source_sha: a94fb8a2effe24e41cf005a727ae9d29abbf6c0f
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/slidev/square/food/5.jpg"
 ---
 

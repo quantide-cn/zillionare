@@ -7,7 +7,7 @@ excerpt: "Arbitrage pricing theory (APT) can be put into practice in quantitativ
 lang: en
 translation_of: posts/uncategory/weekly-0929
 auto_translated: true
-source_sha: 4e47cbdfea78163f5f6c61b833e8e9583acab283
+source_sha: fd8bf3630f7bebcae5db9e77e35e3bc32fcb2a52
 cover: "stamp_width: 60%"
 ---
 

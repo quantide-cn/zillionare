@@ -7,7 +7,7 @@ excerpt: "Explore Dash’s core concepts, routing strategies, and authentication
 lang: en
 translation_of: articles/python/visualize/dash
 auto_translated: true
-source_sha: 7efd919f753e2f19e2b001217a9b03ec73f13d3f
+source_sha: fd415c82ce5173ddf22757baf4a79d5130e414f7
 ---
 
 # Dash Web Apps: Core Concepts, Routing, Auth, and Pitfalls

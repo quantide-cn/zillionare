@@ -7,7 +7,7 @@ excerpt: "Still looping with XtQuant's example to compute adjustment factors? Th
 lang: en
 translation_of: posts/python/qmt-how-to-handle-dr-adjust
 auto_translated: true
-source_sha: b92a610b02c5e6b6a89e0490fc524dd8ea1730c4
+source_sha: 46e922601afa99327a0f50820525bbd242482573
 ---
 
 QMT's XtQuant library provides the data you need for quant research. Some of its APIs are designed fairly low-level, so application code usually needs an extra wrapper — adjustment is a good example.

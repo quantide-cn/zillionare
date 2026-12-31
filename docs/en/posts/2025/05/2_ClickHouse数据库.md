@@ -7,7 +7,7 @@ excerpt: "Day 2 of building a quantitative trading system: installing ClickHouse
 lang: en
 translation_of: posts/tools/21天驯化AI打工仔/2_ClickHouse数据库
 auto_translated: true
-source_sha: 27c1f3bcdf93e8b194e60caaf167e9ae3a8fe338
+source_sha: 82daf1dd77929eede3a7b9ec50668c515176abd2
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2025/05/20250514202750.png"
 ---
 

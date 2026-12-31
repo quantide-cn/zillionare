@@ -7,7 +7,7 @@ excerpt: "Validating the stock market adage \"low volume signals low price\" usi
 lang: en
 translation_of: posts/algo/an-enigma-min-range
 auto_translated: true
-source_sha: c6c55bcf0b0f3ef34858660bc6b8db06590a8189
+source_sha: beca3da2380a71b8d218bfd91f7fdb1c275df2ba
 cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/university/toronto.webp"
 ---
 
