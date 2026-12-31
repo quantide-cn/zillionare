@@ -151,3 +151,15 @@ holder_data_verify.parquet
 **/**/*.ipynb
 **/**/.DS_Store
 .omc/project-memory.json
+
+# --- 站点构建产物（mkdocs build 输出，不应入库）---
+/search/
+/site/
+/blog/
+/en/
+/posts/
+/articles/
+/python/
+/_drafts/
+/zillionare/
+/404.html
