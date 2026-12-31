@@ -8,7 +8,7 @@ lang: en
 translation_of: articles/course/qmt/intro
 auto_translated: true
 source_sha: 2eb06a2317bab9e617032685379cba771e8dc7e2
-cover: "https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/10/20261009154252-cover-course-qmt-intro.md.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261009154252-cover-course-qmt-intro.md.jpg"
 ---
 
 QMT, developed by迅投 (Xuntou), is a quantitative trading software procured by brokerages, providing direct interfaces for live quantitative trading. Currently, approximately 50 brokerages have customized and procured QMT. The threshold for enabling quantitative trading permissions ranges from tens of thousands to hundreds of thousands of RMB. Beyond retaining favorable commission rates (as low as 1/10,000, or even zero commission), users also receive free historical and real-time market data, making it a cost-effective solution for live trading access.

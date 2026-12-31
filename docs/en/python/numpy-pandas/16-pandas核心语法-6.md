@@ -8,7 +8,7 @@ lang: en
 translation_of: articles/python/numpy-pandas/16-pandas核心语法-6
 auto_translated: true
 source_sha: 2b2f35db38e1d024008e1e8a822d9e602ea0d355
-cover: "https://gcore.jsdelivr.net/gh/zillionare/images@main/images/hot/mybook/three-books.png"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/mybook/three-books.png"
 ---
 
 “Pandas offers robust datetime handling, enabling seamless conversion from strings to timestamps, timezone adjustments, and formatted output. Additionally, string operations such as replacement, splitting, and filtering are efficiently executed via the `str` accessor.”

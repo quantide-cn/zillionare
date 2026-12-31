@@ -8,7 +8,7 @@ lang: en
 translation_of: articles/course/24lectures/syllabus
 auto_translated: true
 source_sha: 4c71e5bbb2a9ab30cfd8c060299f5b6c517c2d3e
-cover: "https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/10/20261009154146-cover-course-24lectures-syllabus.md.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261009154146-cover-course-24lectures-syllabus.md.jpg"
 ---
 
 <style>

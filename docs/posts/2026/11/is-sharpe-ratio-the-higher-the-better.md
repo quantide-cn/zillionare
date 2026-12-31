@@ -4,7 +4,7 @@ date: "2026-11-18"
 title: "夏普比率越高越好吗？三个致命盲区"
 tags: "[量化通识, 回测与风控]"
 excerpt: "夏普比率不是策略好坏的唯一答案：它无视收益来源、隐藏路径风险，还把暴涨暴跌一视同仁。本文拆解三个盲区，教你用回撤与Calmar比率看清真实风险。"
-cover: "https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/11/20261118090937-is-sharpe-ratio-the-higher-the-better.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/11/20261118090937-is-sharpe-ratio-the-higher-the-better.jpg"
 ---
 
 在量化圈和基金评估里，夏普比率（Sharpe Ratio）几乎是一块免检金牌。很多人看回测报告的第一眼，就是去找那个数字：夏普过 1.5 算及格，过 2.0 算优秀，要是能做到 3.0 以上，简直恨不得立刻砸锅卖铁满仓跟进。
@@ -139,7 +139,7 @@ $$
 
 在这门课里，我们还专门引用过一项覆盖 4000 万条随机收益序列的蒙特卡洛实验，用来回答一个极其扎心的实战问题：**就算你买到了一个真实夏普比率很高的策略，中途到底还会亏多少？**
 
-![75%](https://cdn.jsdelivr.net/gh/zillionare/images@main/images/2023/08/lesson21-draws-as-function-of-sharpe.png)
+![75%](https://cdn.jsdelivr.net/gh/quantide-cn/images@main/images/2023/08/lesson21-draws-as-function-of-sharpe.png)
 
 上面左图展示了不同夏普比率下的“期望最大回撤”与“最坏最大回撤”（以年化波动率的倍数度量），右图则是各夏普水平下最倒霉那条净值曲线的实际走势。
 

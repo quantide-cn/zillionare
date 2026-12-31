@@ -4,7 +4,7 @@ date: "2026-11-25"
 title: "德邦0.8%价差拆解：事件驱动套利定价"
 tags: "[量化通识, 因子策略, 回测与风控, 资讯, 研报与论文]"
 excerpt: "德邦退市留0.8%薄利，并购案却能留10%+厚利差，事件驱动到底赚什么钱？本文用真实案例拆解定价公式：时间价值、税费、失败概率各占多少，并给出可复用的筛选清单。"
-cover: "https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/11/20261125073405-event-driven-strategy-research-guide.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/11/20261125073405-event-driven-strategy-research-guide.jpg"
 ---
 
 2026 年 1 月 13 日晚间，A 股弹出一条重磅公告：**德邦股份（603056.SH）拟主动退市**。京东物流将以 **每股 19.00 元** 的现金选择权，收购其余全部流通股。

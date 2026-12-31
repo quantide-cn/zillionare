@@ -8,7 +8,7 @@ lang: en
 translation_of: posts/tools/axdata-review
 auto_translated: true
 source_sha: 509796be99114008e198a2a15e6bc6a391c5f55c
-cover: "https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/11/20261111101854-axdata-review.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/11/20261111101854-axdata-review.jpg"
 ---
 
 When you start doing quant work on China A-shares, the first roadblock is where to get your data. You've probably already tried AKShare, Pytdx, Tushare, JQData, BaoStock, xtquant, and others. And there's one unavoidable problem:
@@ -29,7 +29,7 @@ From a strategy developer's point of view, the ideal data experience would be a 
 Probably because reconciling different data sources is hard, AxData only puts a very small set of core data into local storage — collected on a schedule and read locally at use time. Most data still goes through remote fetch. So AxData currently runs a dual-track approach to data.
 
 
-![AxData data pipeline](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/11/20261112131455-mermaid-axdata-review.jpg)
+![AxData data pipeline](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/11/20261112131455-mermaid-axdata-review.jpg)
 
 As the diagram shows, AxData delivers excellent engineering order:
 

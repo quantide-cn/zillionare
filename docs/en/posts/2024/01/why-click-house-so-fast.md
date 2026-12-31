@@ -8,7 +8,7 @@ lang: en
 translation_of: posts/tools/why-click-house-so-fast
 auto_translated: true
 source_sha: df72b4a3ae67629493731038cad97b9487ecfaba
-cover: "https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2024/01/query-buillion-rows-in-ms.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/01/query-buillion-rows-in-ms.jpg"
 ---
 
 In our last few notes, we covered personal setups for storing massive market data. We call them personal not because they are slow, but because the data lives locally and only supports single-machine queries.

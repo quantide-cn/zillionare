@@ -23,7 +23,7 @@ excerpt: "因子机器学习课程常见问题：如何学习、课程价格与�
 
 !!! abstract "如何购买？"
     <div style="width:150px; position: relative;float:right">
-        <img src="https://gcore.jsdelivr.net/gh/zillionare/images@main/images/hot/quantfans.png" style="width: 120px; display:inline-block"/>
+        <img src="https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/quantfans.png" style="width: 120px; display:inline-block"/>
         <p style="text-align:center;width:120px"> 宽粉 </p>
     </div>
 
@@ -64,7 +64,7 @@ excerpt: "因子机器学习课程常见问题：如何学习、课程价格与�
 
 !!! tip "可以介绍下老师吗？"
     <div style="width:150px; position: relative;float:right">
-        <img src="https://gcore.jsdelivr.net/gh/zillionare/images@main/images/hot/me.png" style="width: 120px; display:inline-block"/>
+        <img src="https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/me.png" style="width: 120px; display:inline-block"/>
         <p style="text-align:center;width:120px"> Aaron </p>
     </div>
 

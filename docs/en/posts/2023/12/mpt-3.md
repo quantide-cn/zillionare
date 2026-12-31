@@ -12,7 +12,7 @@ source_sha: 1518ea6d0113f8b0fc53eb07b1b18dcabe90173a
 
 Finding the minimum volatility for a given return, or the maximum Sharpe ratio for a given volatility, represents a common class of optimization problems, defined as:
 
-![Mathematical formula for solving optimal portfolios: minimizing volatility under constraints](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2023/12/mpt-optimize-formula.png)
+![Mathematical formula for solving optimal portfolios: minimizing volatility under constraints](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/12/mpt-optimize-formula.png)
 
 We can use the `scipy.optimize` library to solve such problems.
 

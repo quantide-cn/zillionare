@@ -8,7 +8,7 @@ lang: en
 translation_of: posts/2026/11/event-driven-strategy-research-guide
 auto_translated: true
 source_sha: 7aa31f6778f2b8d8869a1bc222c7e976c57f20c7
-cover: "https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/11/20261125073405-event-driven-strategy-research-guide.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/11/20261125073405-event-driven-strategy-research-guide.jpg"
 ---
 
 On the evening of January 13, 2026, a blockbuster announcement hit China A-shares: **Deppon (德邦股份, 603056.SH) plans a voluntary delisting**. JD Logistics would acquire all remaining free-float shares via a cash option at **RMB 19.00 per share**.

@@ -16,7 +16,7 @@ The source of this panic is Silicon Valley. Anthropic, the creator of Claude—t
 
 Mike Krieger, Anthropic’s Chief Product Officer, was blunt, stating that the company is now "hesitant" about hiring fresh graduates, preferring to hire experienced professionals with five or more years of experience.
 
-![](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/10/20261030164312481.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261030164312481.png)
 
 This heavy blow quickly transmitted to Wall Street. Many students preparing to enter the quantitative industry began to panic: if AI giants with massive funding aren't hiring, will quantitative hedge funds—which are notoriously obsessed with efficiency—also close the doors to campus recruitment and internships?
 
@@ -43,7 +43,7 @@ This means the buffer period of the past—"passing interviews by memorizing boi
 
 Seeing AI drastically improve intern efficiency, many people’s first reaction is: if writing code and deriving formulas are handled by AI, does a weak technical foundation not matter anymore? Liberal arts students are reportedly eager to try.
 
-![Meme showing liberal arts students eyeing quant internships after seeing AI can write code and formulas, 16:9](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/10/20261030175000-liberal-arts-quant-meme-16x9.jpg)
+![Meme showing liberal arts students eyeing quant internships after seeing AI can write code and formulas, 16:9](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261030175000-liberal-arts-quant-meme-16x9.jpg)
 
 Evan Anger, Two Sigma’s Head of Talent Acquisition (who previously handled quant recruitment at Citadel), shut down this fantasy in an interview: the company will absolutely not give internship spots to a bunch of pure liberal arts students who don’t understand technology. His focus is: "We are still looking for people who truly understand what’s **under the hood**. If you let AI build something, but you don’t understand how it works yourself, that’s a disaster."
 

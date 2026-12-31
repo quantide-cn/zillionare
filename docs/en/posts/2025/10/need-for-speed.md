@@ -8,7 +8,7 @@ lang: en
 translation_of: posts/uncategory/need-for-speed
 auto_translated: true
 source_sha: 30a2737285ebcc24c1a897fb0eef9e6b8136d0db
-cover: "https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/slidev/landscape/bakery/11.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/slidev/landscape/bakery/11.jpg"
 ---
 
 Recently, three foreign high-frequency trading (HFT) giants were investigated by China Customs. This event has unveiled an open secret in the HFT world: the **Hardware Race**.

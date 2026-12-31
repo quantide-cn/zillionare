@@ -36,17 +36,17 @@ This is a technically rigorous course. The content is structured sequentially, w
 
 ## 2. Course Syllabus and Structure
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2023/10/cheese-course-brochure-1.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/10/cheese-course-brochure-1.png)
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2023/10/cheese-course-brochure-2.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/10/cheese-course-brochure-2.png)
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2023/10/cheese-course-brochure-3.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/10/cheese-course-brochure-3.png)
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2023/10/cheese-course-brochure-4.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/10/cheese-course-brochure-4.png)
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2023/10/cheese-course-brochure-5.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/10/cheese-course-brochure-5.png)
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2023/10/cheese-course-brochure-6.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/10/cheese-course-brochure-6.png)
 
 !!! tip
     For a more detailed course syllabus, see [here](/articles/course/24lectures/syllabus/)
@@ -57,7 +57,7 @@ Quantitative trading is not only a nascent field in China but also, globally, ha
 
 Drawing from our own experience, combined with insights from similar domestic and international courses, peer exchanges, and reviews of mainstream quantitative frameworks, common libraries, and key academic papers, we have summarized the following learning roadmap:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2023/10/cheese-course-roadmap.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/10/cheese-course-roadmap.png)
 
 The bottom layer of this roadmap represents the prerequisites for learning quantitative trading. For Python fundamentals, we recommend a concise English textbook that can be completed quickly and integrates well with our course. Technical tools can be learned hands-on during the course. Mathematical knowledge only needs to meet foundational levels, which we will review throughout the course.
 
@@ -66,7 +66,7 @@ The top layer allows for selective, in-depth study based on your specific goals 
 ## 4. Course Purchase and Registration Process
 
 <div style="width:150px; position: relative;float:right">
-    <img src="https://gcore.jsdelivr.net/gh/zillionare/images@main/images/hot/quantfans.png" style="width: 120px; display:inline-block"/>
+    <img src="https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/quantfans.png" style="width: 120px; display:inline-block"/>
     <p style="text-align:center;width:120px"> QuantFans </p>
 </div>
 <div>
@@ -80,4 +80,4 @@ The top layer allows for selective, in-depth study based on your specific goals 
 
 The course experimental environment is shown below:
 
- ![66%](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/hot/course/academy.jpg)
+ ![66%](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/course/academy.jpg)

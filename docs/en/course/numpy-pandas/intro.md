@@ -8,7 +8,7 @@ lang: en
 translation_of: articles/course/numpy-pandas/intro
 auto_translated: true
 source_sha: b8bf09b26980c5dab46b91d063a611c772e0f45d
-cover: "https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/10/20261009154221-cover-course-numpy-pandas-intro.md.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261009154221-cover-course-numpy-pandas-intro.md.jpg"
 ---
 
 Just as death and taxes are inevitable, Numpy and Pandas hold an equally indispensable position for quantitative researchers—every quant will inevitably interact with these two libraries.

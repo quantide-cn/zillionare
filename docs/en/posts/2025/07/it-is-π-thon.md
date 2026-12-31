@@ -8,7 +8,7 @@ lang: en
 translation_of: posts/python/it-is-π-thon
 auto_translated: true
 source_sha: de3de7fbccfffd550e9e0b5ef9d5571068fe7e43
-cover: "https://gcore.jsdelivr.net/gh/zillionare/images@main/images/hot/meme/π-thon.png"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/meme/π-thon.png"
 ---
 
 The Python community has been buzzing with activity recently.
@@ -45,7 +45,7 @@ However, scikit-learn does not host overly complex models, so training remains f
 If you are a serious developer, you have likely used various linting tools and complained about the speed of Black, Flake8, isort, and others. The current trend involves rewriting all these tools in Rust, which is exactly what Ruff aims to achieve.
 
 <div style='width:75%;text-align:center;margin: 0 auto 1rem'>
-<img src='https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2025/07/Ruff_v_0_12_0_header.png'>
+<img src='https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2025/07/Ruff_v_0_12_0_header.png'>
 <span style='font-size:0.8em;display:inline-block;width:100%;text-align:center;color:grey'></span>
 </div>
 

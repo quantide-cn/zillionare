@@ -8,7 +8,7 @@ lang: en
 translation_of: posts/resources/free-paper-download
 auto_translated: true
 source_sha: 15a42dee9e3866132a0d7e1dbf75655718170e50
-cover: "https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2024/08/sci-hub.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/08/sci-hub.jpg"
 ---
 
 In the previous issue, we introduced the top journals frequently read by finance professionals. Some readers asked how to subscribe to these magazines.
@@ -25,7 +25,7 @@ Here, I introduce two websites for downloading papers for free.
 
 <!--First is [sci-hub](https://www.sci-hub.se/):-->
 
-![75%](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2024/08/sci-hub.jpg)
+![75%](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/08/sci-hub.jpg)
 
 **Sci-Hub** has already saved 25 million papers. Just the index, in a compressed package, reaches 478 MB.
 
@@ -40,4 +40,4 @@ The second website is [freefullpdf](https://www.freefullpdf.com/)
 
 **FreeFullPDF**. If you don’t have complete paper information but only fragments, try FreeFullPDF. Its search uses Google, providing a good search experience.
 
-![75%](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2024/08/freefullpdf.jpg)
+![75%](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/08/freefullpdf.jpg)

@@ -8,7 +8,7 @@ lang: en
 translation_of: posts/factor-strategy/time-will-tell
 auto_translated: true
 source_sha: 2c11686967f6a6778a036f9232077b88cb9d9b25
-cover: "https://gcore.jsdelivr.net/gh/zillionare/images@main/images/university/purdue-engfountain.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/university/purdue-engfountain.jpg"
 ---
 
 Cover image: Engineering Fountain at Purdue University. Purdue is located in Indiana, 100 miles from Chicago, ranked 89th globally by QS. Its motto, "Every giant leap starts with one small step," reminds us that no journey begins without a single step.

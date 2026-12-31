@@ -8,7 +8,7 @@ lang: en
 translation_of: posts/2026/11/is-sharpe-ratio-the-higher-the-better
 auto_translated: true
 source_sha: dc9c4db9b22a6fa5b24e368bcc3132f6acc7c337
-cover: "https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/11/20261118090937-is-sharpe-ratio-the-higher-the-better.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/11/20261118090937-is-sharpe-ratio-the-higher-the-better.jpg"
 ---
 
 In quant circles and fund due diligence, the Sharpe ratio enjoys something close to a free pass. Most people open a backtest report and go straight for that one number: above 1.5 is a pass, above 2.0 is excellent, and anything north of 3.0 makes them want to sell the house and pile in.
@@ -143,7 +143,7 @@ In the course's hands-on code, strategy evaluation has to start with aligning th
 
 The course also cites a Monte Carlo experiment covering 40 million random return series, answering a brutally practical question: **even if you buy a strategy with a genuinely high Sharpe ratio, how much can you still lose along the way?**
 
-![75%](https://cdn.jsdelivr.net/gh/zillionare/images@main/images/2023/08/lesson21-draws-as-function-of-sharpe.png)
+![75%](https://cdn.jsdelivr.net/gh/quantide-cn/images@main/images/2023/08/lesson21-draws-as-function-of-sharpe.png)
 
 The left panel shows "expected max drawdown" and "worst-case max drawdown" (measured in multiples of annualized volatility) across Sharpe levels; the right panel shows the actual path of the unluckiest equity curve at each Sharpe level.
 

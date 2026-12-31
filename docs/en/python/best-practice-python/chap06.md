@@ -112,11 +112,11 @@ A noteworthy difference between Tabnine and Copilot is its payment model. Tabnin
 Although AI-assisted programming features are very useful, there are still some scenarios where we need to rely on traditional tools, such as Pylance. Pylance is an extension produced by Microsoft. VS Code itself is only a general IDE framework. Support for specific languages (editing, syntax highlighting, syntax checking, debugging, etc.) is implemented by extensions and language servers for that language (for Python, there are two implementations: Jedi and Pylance). Therefore, Pylance is an extension that must be installed when developing Python projects in VS Code.
 
 It can prompt function signatures, documentation, and parameter type hints as the user types, as shown in the following figure:
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2023/01/20230112144603.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/01/20230112144603.png)
 
 In addition to the aforementioned code auto-completion, Pylance can also implement automatic import of dependencies. Furthermore, since it originated from a syntax static checker, it can also prompt and display errors in the code, which is precisely where artificial intelligence like Copilot is not yet very good at doing so far. Source-level error checking allows us to correct these errors early, which is exactly what many programmers using statically typed languages criticize about Python – now we know this is just an ignorant prejudice.
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/202104/20210413172416.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/202104/20210413172416.png)
 
 !!! Tips
     After installing Pylance, configuration is required. The configuration file is `pyrightconfig.json`, placed in the project root directory.
@@ -210,7 +210,7 @@ foo(10)
 ```
 The `foo` function requires a string input, but we incorrectly passed an integer when calling it. This will not cause an error at runtime, but Pylance will detect this error and give a warning. When we move the mouse over the error location, the following prompt will appear:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2023/01/20230114102202.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/01/20230114102202.png)
 
 Below, we briefly introduce some common usages of type hints:
 
@@ -365,7 +365,7 @@ else
     f4();
 ```
 The corresponding control flow graph can be drawn as:
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2023/01/20230115111237.png){height="30%"}
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/01/20230115111237.png){height="30%"}
 
 In the above control flow graph, there are 9 edges, 7 nodes, and 1 connection, so its complexity is 3.
 
@@ -470,8 +470,8 @@ Secondly, in addition to regular Python files and packages, mypy also searches f
 4. If a Python module named `foo.py` is found, it matches.
 
 <div style="width:70%;height:380px">
-<div style="width:100%; height: 360px; margin: 0 auto;background-image:url('https://gcore.jsdelivr.net/gh/zillionare/images@main/images/hot/mybook/book-with-flower.png');background-size:contain;background-repeat:no-repeat">
-<img src="https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2024/07/mybook-0914.png" style="position:relative; width: 20%;top:62%;left:35%"/>
+<div style="width:100%; height: 360px; margin: 0 auto;background-image:url('https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/mybook/book-with-flower.png');background-size:contain;background-repeat:no-repeat">
+<img src="https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/07/mybook-0914.png" style="position:relative; width: 20%;top:62%;left:35%"/>
 </div>
 <div style="margin-top: 10px;text-align:right;padding-right:10px;">
 <a style="border: 0px solid blue;" href="https://union-click.jd.com/jdc?e=618%7Cpc%7C&p=JF8BAQIJK1olXwMKVllVD0kUB18IHlwcXgYHVW4ZVxNJXF9RXh5UHw0cSgYYXBcIWDoXSQVJQwYHU1deCE4WHDZNRwYlOXleFilHbwl3CzdxcxxqDW9dMyEfaEcbM244G1oUXwMFU1hZC3snA2g4STXN67Da8e9B3OGY1uefK1olXQABVF9YCkMWCmgAHmsSXQ8yDQ0NWAhJXF84K1glWgYLQFgvSRkDBR04K1slXjYCVV5VC04VAGsKEkcVXQ8KVFhBCE0UA24NG1MWWwILVG5fCUoTCl84Kz5lDQVbDhslfANDdRQKXQJVLWUEDFY1fCUVAw8PYRxjVVF2AAo4eDZqWBg4Hms">Click this link to buy the official version of this book</a>
@@ -624,7 +624,7 @@ Generally, we prefer to specify ignoring a specific error rather than ignoring t
 
 There are many Formatter tools, but we have hardly examined other formatters, and we chose Black only because of its logo:
 <figure>
-    <img src="https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2023/01/20230116214626.png" width="250"/>
+    <img src="https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/01/20230116214626.png" width="250"/>
     <figcaption> The Uncompromising Code Formatter</figcaption>
 </figure>
 
@@ -665,7 +665,7 @@ After pre-commit is installed, it will create a `.git/hooks` directory in your p
 
 If you use the wizard to generate a project, the wizard has already installed pre-commit hooks for you. When you run the ``git commit`` command, you will see output like this:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/202104/20210413181638.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/202104/20210413181638.png)
 
 It can be seen that pre-commit hooks checked and fixed line breaks, called Black for formatting, and called Flake8 for error checking, reporting incorrect use of f-strings.
 
@@ -742,8 +742,8 @@ mypy’s configuration is a bit different. It did not use a remote repo but used
 The theme of this chapter is efficient coding. We first introduced code auto-completion tools, then discussed how to use syntax checking tools to discover and fix errors as early as possible, avoiding bringing these errors into testing or even production environments. In the solutions we introduced, syntax checking is carried out in real-time as you code, and a check is enforced once when submitting to the code repository. Later, you will see that when running tests, another check will be performed. Through such layered defense and checking, help your project avoid major errors.
 
 <div style="width:70%;height:380px">
-<div style="width:100%; height: 360px; margin: 0 auto;background-image:url('https://gcore.jsdelivr.net/gh/zillionare/images@main/images/hot/mybook/book-with-flower.png');background-size:contain;background-repeat:no-repeat">
-<img src="https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2024/07/mybook-0914.png" style="position:relative; width: 20%;top:62%;left:35%"/>
+<div style="width:100%; height: 360px; margin: 0 auto;background-image:url('https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/mybook/book-with-flower.png');background-size:contain;background-repeat:no-repeat">
+<img src="https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/07/mybook-0914.png" style="position:relative; width: 20%;top:62%;left:35%"/>
 </div>
 <div style="margin-top: 10px;text-align:right;padding-right:10px;">
 <a style="border: 0px solid blue;" href="https://union-click.jd.com/jdc?e=618%7Cpc%7C&p=JF8BAQIJK1olXwMKVllVD0kUB18IHlwcXgYHVW4ZVxNJXF9RXh5UHw0cSgYYXBcIWDoXSQVJQwYHU1deCE4WHDZNRwYlOXleFilHbwl3CzdxcxxqDW9dMyEfaEcbM244G1oUXwMFU1hZC3snA2g4STXN67Da8e9B3OGY1uefK1olXQABVF9YCkMWCmgAHmsSXQ8yDQ0NWAhJXF84K1glWgYLQFgvSRkDBR04K1slXjYCVV5VC04VAGsKEkcVXQ8KVFhBCE0UA24NG1MWWwILVG5fCUoTCl84Kz5lDQVbDhslfANDdRQKXQJVLWUEDFY1fCUVAw8PYRxjVVF2AAo4eDZqWBg4Hms">Click this link to buy the official version of this book</a>

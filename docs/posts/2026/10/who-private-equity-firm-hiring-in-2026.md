@@ -12,7 +12,7 @@ tags: "量化职场, 机器学习与LLM, 资讯, 回测与风控, 量化通识"
 
 Anthropic 首席产品官 Mike Krieger 更是直言不讳地表示，如今对应届生入职持“犹豫态度”，公司更倾向于直接招有 5 年以上经验的熟手。
 
-![](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/10/20261030164312481.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261030164312481.png)
 
 这记重锤迅速传导到了华尔街。很多准备冲刺量化行业的同学开始慌了：融资无数的 AI 大厂都不招人了，一向把人效比算到极致的量化对冲基金，会不会也顺势关上校招和实习的大门？
 
@@ -40,7 +40,7 @@ Anthropic 的做法是直接砍掉初级岗名额；而顶级量化机构因为�
 
 看到 AI 大幅提升实习生效率，很多人的第一反应是：以后写代码和推公式都归 AI 了，是不是技术底子弱一点也没关系？文科生表示已经跃跃欲试了。
 
-![AI能写代码和公式，文科生盯上量化实习后跃跃欲试的梗图，16:9](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/10/20261030175000-liberal-arts-quant-meme-16x9.jpg)
+![AI能写代码和公式，文科生盯上量化实习后跃跃欲试的梗图，16:9](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261030175000-liberal-arts-quant-meme-16x9.jpg)
 
 Two Sigma 人才招聘主管 Evan Anger（他此前也曾在 Citadel 负责量化招聘）在采访中直接堵死了这个幻想：公司绝不会把实习生名额让给一帮不懂技术的纯文科生。他的关注点是：“我们依然在寻找真正理解底层逻辑（under the hood）的人。如果你让 AI 造了一个东西，但你自己根本搞不懂它是怎么运转的，那可就糟透了。”
 

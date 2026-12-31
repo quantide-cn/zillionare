@@ -8,7 +8,7 @@ lang: en
 translation_of: posts/factor-strategy/is-the-Ashare-market-overvalued
 auto_translated: true
 source_sha: ee5a5a1bf0f3a48e7e6d2bba5616ca4f1a51ebb8
-cover: "https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2025/08/title.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2025/08/title.jpg"
 ---
 
 The market has been surging joyfully, but for the developers at Eastmoney, it might mean overtime. The rally is so strong that their programs are overflowing:
@@ -16,7 +16,7 @@ The market has been surging joyfully, but for the developers at Eastmoney, it mi
 <!-- more --->
 
 <div style='width:66%;text-align:center;margin: 0 auto 1rem'>
-<img src='https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2025/08/20250825205342.png'>
+<img src='https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2025/08/20250825205342.png'>
 <span style='font-size:0.8em;display:inline-block;width:100%;text-align:center;color:grey'></span>
 </div>
 
@@ -110,7 +110,7 @@ plt.show()
 
 <!-- BEGIN IPYNB STRIPOUT -->
 <div style='width:66%;text-align:center;margin: 0 auto 1rem'>
-<img src='https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2025/08/20250825204156.png'>
+<img src='https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2025/08/20250825204156.png'>
 <span style='font-size:0.8em;display:inline-block;width:100%;text-align:center;color:grey'></span>
 </div>
 <!-- END IPYNB STRIPOUT -->

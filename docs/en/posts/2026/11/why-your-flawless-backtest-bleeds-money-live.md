@@ -8,7 +8,7 @@ lang: en
 translation_of: posts/2026/11/why-your-flawless-backtest-bleeds-money-live
 auto_translated: true
 source_sha: 5a9cf3768370eb07f560424300ec1312a4a45a3c
-cover: "https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/11/20261116095318-why-your-flawless-backtest-bleeds-money-.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/11/20261116095318-why-your-flawless-backtest-bleeds-money-.jpg"
 ---
 
 Many quant beginners hit “Start Live Trading” clutching a backtest report that keeps them awake at night: 65% annualized return, a Sharpe ratio of 3.1, max drawdown below 9%, and an equity curve climbing at a near-perfect 45-degree angle.

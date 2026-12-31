@@ -8,7 +8,7 @@ lang: en
 translation_of: posts/tools/augment-daily-dose
 auto_translated: true
 source_sha: ad2ca0f911a5b591f0415be4262444e08334619e
-cover: "https://gcore.jsdelivr.net/gh/zillionare/images@main/images/hot/gallery/banner/IMG_20250510_112543.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/gallery/banner/IMG_20250510_112543.jpg"
 ---
 
 DuckDB is a young and charming database. Its backups can be as simple as copying a file—but only if no other process holds an exclusive lock. If your service uses DuckDB and is actively reading and writing to it, how do you back it up?

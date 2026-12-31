@@ -8,7 +8,7 @@ lang: en
 translation_of: posts/algo/tcn/ai股票分析
 auto_translated: true
 source_sha: 081c57f90c3e4a19b780c9a027a86d3eb33296e7
-cover: "https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/04/20260423182355505.png"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/04/20260423182355505.png"
 ---
 
 # A Robust Stock Intelligence System

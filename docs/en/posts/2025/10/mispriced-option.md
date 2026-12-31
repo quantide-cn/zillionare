@@ -8,7 +8,7 @@ lang: en
 translation_of: posts/factor-strategy/mispriced-option
 auto_translated: true
 source_sha: 0417e533ca8588648957c8517334fcab8d30040c
-cover: "https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/slidev/landscape/bakery/17.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/slidev/landscape/bakery/17.jpg"
 ---
 
 This article explains how to use **AI to find mispriced options** and how to trade them. It was published just yesterday and has already received more than 1.1k upvotes. It is well worth reading. The point is not the strategy itself, but how AI can make complex options trading more accessible. Pay attention to the prompts in the screenshots; translating them is not difficult.
@@ -34,7 +34,7 @@ The key point: **Black-Scholes assumes implied volatility should be constant acr
 
 **Our opportunity arises when fear or greed pushes that tendency to an extreme.** When market makers mark prices higher because everyone is panic-buying puts or buying calls for fear of missing out, you see an abnormally rich skew. That is exactly what we are looking for.
 
-![Actual volatility skew in SPY versus Black-Scholes. Notice that far OTM options are priced much higher than theory would predict.](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main//images/2025/10/20251017153712.png)
+![Actual volatility skew in SPY versus Black-Scholes. Notice that far OTM options are priced much higher than theory would predict.](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main//images/2025/10/20251017153712.png)
 
 
 ## How Do You Find Options with Significant Skew?
@@ -49,14 +49,14 @@ Not all skew is created equal. As I mentioned, most skew is completely normal an
 
 This compares the current skew with the stock's historical average. A z-score of -2.0 means the skew is two standard deviations away from normal, which is statistically rare and more likely to revert. In short: how mispriced is the current skew relative to its historical average?
 
-![Prompt](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main//images/2025/10/20251017155026.png)
+![Prompt](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main//images/2025/10/20251017155026.png)
 
 
 
-![Chart report](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main//images/2025/10/20251017155826.png)
+![Chart report](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main//images/2025/10/20251017155826.png)
 
 
-![Detailed analysis](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main//images/2025/10/20251017155934.png)
+![Detailed analysis](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main//images/2025/10/20251017155934.png)
 
 ### IV/RV Mismatch
 
@@ -67,12 +67,12 @@ Compare current IV with RV—realized volatility—that is, the move the market 
    
 When both conditions hold, you have an expensive option and a cheap option. That is your spread.
 
-![Prompt](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main//images/2025/10/20251017160140.png)
+![Prompt](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main//images/2025/10/20251017160140.png)
 
-![Chart report](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main//images/2025/10/20251017160215.png)
+![Chart report](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main//images/2025/10/20251017160215.png)
 
 
-![Detailed analysis](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main//images/2025/10/20251017160719.png)
+![Detailed analysis](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main//images/2025/10/20251017160719.png)
 
 ### Momentum Confirmation
 
@@ -80,9 +80,9 @@ This tells you the direction of the trade:
 1. Positive momentum + call skew → buy a call spread (buy ATM call, sell OTM call).
 2. Negative momentum + put skew → buy a put spread (buy ATM put, sell OTM put).
 
-![Prompt](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main//images/2025/10/20251017160831.png)
-![Chart report](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main//images/2025/10/20251017160917.png)
-![Detailed analysis](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main//images/2025/10/20251017160943.png)
+![Prompt](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main//images/2025/10/20251017160831.png)
+![Chart report](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main//images/2025/10/20251017160917.png)
+![Detailed analysis](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main//images/2025/10/20251017160943.png)
 
 ## The Trade: Vertical Spread
 
@@ -91,11 +91,11 @@ Once you have found significant skew, this is how you want to set up the trade. 
 1. Buy the ATM option (fairly priced, ~50 delta).
 2. Sell the OTM option (overpriced, ~10-25 delta).
 
-![Trade prompt](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main//images/2025/10/20251017161137.png)
+![Trade prompt](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main//images/2025/10/20251017161137.png)
 
-![Backtest](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main//images/2025/10/20251017161210.png)
+![Backtest](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main//images/2025/10/20251017161210.png)
 
-![Detailed analysis](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main//images/2025/10/20251017161335.png)
+![Detailed analysis](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main//images/2025/10/20251017161335.png)
 
 !!! attention
     These images are examples I saw in a Xynth chat. In this trade, the score was only 68/100, mainly because the ATM option was already overpriced, so the spread did not offer much profit potential. The concept remains the same, though. Feel free to adjust the variables in the prompt and widen your scan, running this scanner on more stocks every day or even every hour.

@@ -8,7 +8,7 @@ lang: en
 translation_of: posts/algo/picking-nickles-in-front-of-steamroller
 auto_translated: true
 source_sha: 7e5f12c31e3f0003f67ded819c89d600f0436e9a
-cover: "https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2025/09/photo-1642076572486-b4be9c5e5512.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2025/09/photo-1642076572486-b4be9c5e5512.jpg"
 ---
 
 In quantitative finance, a vivid metaphor precisely captures the essence of certain trading strategies: **"picking nickels in front of a steamroller."**

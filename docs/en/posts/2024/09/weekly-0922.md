@@ -252,16 +252,16 @@ This article is part of the Numpy and Pandas series for quantitative scenarios. 
 
 ## Course: Factor Investing and Machine Learning Strategies
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/hot/course/factor-ml/1.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/course/factor-ml/1.png)
 
 ---
 
 ## Clear Goals, Strong Sense of Achievement
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/hot/course/factor-ml/2.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/course/factor-ml/2.png)
 
 ---
 
 ## Why Choose QuanTide Courses?
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/hot/course/factor-ml/3.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/course/factor-ml/3.png)

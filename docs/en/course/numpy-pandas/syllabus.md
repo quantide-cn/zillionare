@@ -8,7 +8,7 @@ lang: en
 translation_of: articles/course/numpy-pandas/syllabus
 auto_translated: true
 source_sha: 402dc59355508251b64dc41b30d38582f630d9c2
-cover: "https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/10/20261009154236-cover-course-numpy-pandas-syllabus.md.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261009154236-cover-course-numpy-pandas-syllabus.md.jpg"
 ---
 
 <style>

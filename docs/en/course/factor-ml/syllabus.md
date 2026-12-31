@@ -8,7 +8,7 @@ lang: en
 translation_of: articles/course/factor-ml/syllabus
 auto_translated: true
 source_sha: 3b4e55e34c06cfa303ef72f207c8e1964f81e151
-cover: "https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/10/20261009154203-cover-course-factor-ml-syllabus.md.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261009154203-cover-course-factor-ml-syllabus.md.jpg"
 ---
 
 <style>

@@ -8,7 +8,7 @@ lang: en
 translation_of: posts/tools/prism-insight
 auto_translated: true
 source_sha: d15ad7578041875672eaccd4eaf2ee744fd8ff66
-cover: "https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/10/20261026005742-prism-insight.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/10/20261026005742-prism-insight.jpg"
 ---
 
 Large Language Models (LLMs) and Agents have entered the quantitative trading arena for nearly two years. How far have they actually come?

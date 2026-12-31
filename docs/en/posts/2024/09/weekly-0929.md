@@ -52,7 +52,7 @@ In China A-shares, common use cases include market-neutral and statistical-arbit
 
 Momentum and reversal are among the most important quantitative factors. There are many ways to characterize momentum, but the slope of a fitted line is arguably the most intuitive.
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2024/05/two-crossed-line.jpg?1)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/05/two-crossed-line.jpg?1)
 
 ---
 
@@ -194,7 +194,7 @@ print(S)
 
 This code computes the slope of the fitted line over the past 10 points starting from the 10th period, and plots tangent lines at turning points. These tangent lines are generated from the parameters of the fitted line.
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2024/05/xplussinx.jpg)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/05/xplussinx.jpg)
 
 ---
 
@@ -229,7 +229,7 @@ To speed this up, we need vectorization. But this time there is no magic API to 
 
 Consider a linear regression with `m` points. For each point, we have:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2024/05/linear-regression-group.jpg)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/05/linear-regression-group.jpg)
 
 If all points fall on the same line, the following matrix equation holds:
 
@@ -426,16 +426,16 @@ The key idea is to use `as_strided` to add dimensions to an array, then perform 
 
 ## Course Launch: Factor Investing and Machine Learning Strategies
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/hot/course/factor-ml/1.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/course/factor-ml/1.png)
 
 ---
 
 ## Clear Goals, Strong Sense of Achievement
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/hot/course/factor-ml/2.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/course/factor-ml/2.png)
 
 ---
 
 ## Why QuanTide's Course Is Worth It
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/hot/course/factor-ml/3.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/course/factor-ml/3.png)

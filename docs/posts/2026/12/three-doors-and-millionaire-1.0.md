@@ -20,7 +20,7 @@ Millionaire 的第三版，究竟与被我们自己废掉的前两版，有什�
 
 如果把过去三十多年普通人参与股市的历史浓缩一下，你会发现它本质上是一部不断破除壁垒的“平权简史”。挡在散户面前的，先后有三扇门。
 
-![](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/12/20261231152247649.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/12/20261231152247649.png)
 
 ### 第一扇门：行情之门
 
@@ -28,7 +28,7 @@ Millionaire 的第三版，究竟与被我们自己废掉的前两版，有什�
 
 大多数人看股价，靠的是第二天的隔夜报纸，或者一大早挤进证券营业部大厅，仰着脖子盯那块人头攒动的电子大屏。条件好一点的，腰间别一只股票 BP 机，收几条带延迟的报价。真正能看到实时盘口、享受专属委托跑道的，只有资金体量够大、能刷卡走进“大户室”的极少数人。
 
-![](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/12/20261231152410912.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/12/20261231152410912.png)
 
 一位早年入市、后来做成了颇有名气私募的前辈，讲过一个极具时代感的故事：早年他有一次去营业部做交易，出门前算着账还是盈利的；可等他一路赶到营业部，挤进大厅排队、填单、好不容易轮到自己报单成交时，行情早已翻脸，这笔交易直接变成了亏损。
 
@@ -68,7 +68,7 @@ A 股现在有五千多只股票，每天涌出海量公告、研报、资金流
 
 2011 年成立的 **Quantopian**，是全球第一个旗帜鲜明提出“**金融平民化（Democratize Finance）**”的组织。他们做了一件非常了不起的事：把原本深藏在华尔街对冲基金机房里的回测框架和因子分析工具开源了出来——Zipline、Alphalens、Pyfolio，这些名字至今仍是量化圈的启蒙教材。
 
-![](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/12/20261231153354040.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/12/20261231153354040.png)
 
 Quantopian 确实大幅拉低了基础设施的门槛，但它终究没能把门彻底推倒。原因很现实：Quantopian 给普通人的，只是**基础设施**——好比把一套顶级餐厅的后厨免费借给了你，但菜谱还是得你自己写，火候还是得你自己控。数据里的未来函数怎么查？A 股的 T+1 和涨跌停怎么处理？策略过拟合了怎么办？这道专业的门槛仍然在。
 

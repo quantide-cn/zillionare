@@ -76,7 +76,7 @@ For instance, many friends have read our article [How Deep Learning-Based Quanti
 ### Structural Characteristics
 The course typically begins with a mind map outlining the key knowledge points for the entire lesson, such as:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2023/07/lesson13-outline.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/07/lesson13-outline.png)
 
 ### Experimental Environment
 

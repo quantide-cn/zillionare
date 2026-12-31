@@ -28,7 +28,7 @@ source_sha: 0167ade9df62f9d3179f43f0084461975fecca7e
 
 !!! abstract "How do I purchase?"
     <div style="width:150px; position: relative;float:right">
-        <img src="https://gcore.jsdelivr.net/gh/zillionare/images@main/images/hot/quantfans.png" style="width: 120px; display:inline-block"/>
+        <img src="https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/quantfans.png" style="width: 120px; display:inline-block"/>
         <p style="text-align:center;width:120px"> Kuanfen </p>
     </div>
 
@@ -68,7 +68,7 @@ source_sha: 0167ade9df62f9d3179f43f0084461975fecca7e
 
 !!! tip "Can you introduce the instructor?"
     <div style="width:150px; position: relative;float:right">
-        <img src="https://gcore.jsdelivr.net/gh/zillionare/images@main/images/hot/me.png" style="width: 120px; display:inline-block"/>
+        <img src="https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/me.png" style="width: 120px; display:inline-block"/>
         <p style="text-align:center;width:120px"> Aaron </p>
     </div>
 

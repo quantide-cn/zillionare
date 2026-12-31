@@ -24,7 +24,7 @@ Later in this book, we will cover CI/CD, which requires container technology. At
 
 If these reasons still do not convince you, consider how senior developers choose their operating systems. The following figure is from a 2022 survey on StackOverflow[^stackoverflow]:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2023/03/20230304160004.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/03/20230304160004.png)
 
 The numbers to the right of each item indicate the percentage of respondents using that operating system. From the chart, if we combine Linux’s own usage with WSL usage (WSL is a type of Linux), the proportion of professional users reaches 54.23%, exceeding those who use Windows as their development platform (48.82%). Linux is now the number one operating system.
 
@@ -56,12 +56,12 @@ This will install WSL v1 on your machine. For slightly older systems, you need t
 
 1. First, enable the "Windows Subsystem for Linux" feature:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2020-05/20200503185200[1].png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2020-05/20200503185200[1].png)
 
 2. After setting, you need to restart your computer.
 3. Search for and install a Linux distribution from the Windows App Store. In this example, we use Ubuntu:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2020-05/20200503191417[1].png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2020-05/20200503191417[1].png)
 
 Now, typing Ubuntu in the search bar will open the Ubuntu shell. Since it is the first run, you will be prompted to enter a username and password. This completes the WSL installation. You can also start this system by typing the `wsl` command in the search box.
 
@@ -73,7 +73,7 @@ Our customization will achieve two functions: first, to make the WSL virtual mac
 
 We need to write three scripts: `start.vbs`, `control.bat`, and `commands.txt`, and add a scheduled task for automatic startup. When Windows starts, this scheduled task executes automatically, calling `start.vbs` to run `control.bat`, which in turn starts WSL (and its dependent Windows services) and executes the commands defined in `commands.txt` within the WSL environment—such as the services to be run in WSL, like the SSH server. The entire process is shown in the figure below:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2023/03/20230304153221.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/03/20230304153221.png)
 
 First, we define the background services to be run in WSL in the `commands.txt` file:
 
@@ -140,9 +140,9 @@ Set UAC = Nothing
 
 Finally, we add a new startup task to the Task Scheduler:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/202106/20210616215338.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/202106/20210616215338.png)
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/202106/20210616215237.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/202106/20210616215237.png)
 
 It should be noted that the Ubuntu subsystem installed via the Windows App Store should already have the ssh-server installed. What we are doing in the above operation is simply to make it start with WSL. However, if you find that your WSL does not have the ssh-server installed, you can install it yourself. After all, it is a Linux server, and you can install most Linux software on it.
 
@@ -150,7 +150,7 @@ By applying the above solution, you will have two operating systems running simu
 
 At the time of this book’s writing, WSL 2.0 already had a preview version supporting graphical interfaces, called [wslg](https://github.com/microsoft/wslg). This version will be merged into WSL and released as an official version with Windows. The following figure is an effect image of the wslg graphical interface:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/202108WSLg_IntegratedDesktop.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/202108WSLg_IntegratedDesktop.png)
 
 Although this is unrelated to the main theme of this book, it at least gives us another reason to use Linux. Even Microsoft is taking Linux seriously[^Linux]. Are you still going to use Windows for development?
 
@@ -160,11 +160,11 @@ WSL appeared later than Docker. If you purchased your machine earlier, your Wind
 
 You can download Docker from its official website[^docker]. After installation, you need to start it manually for the first run. You can search for "Docker" from the search box and then select "Docker Desktop" to start it, as shown in the figure below:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/202108docker-app-search.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/202108docker-app-search.png)
 
 When Docker starts, a notification icon will appear in the system tray:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/202108whale-icon-systray.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/202108whale-icon-systray.png)
 
 The third icon in the above figure, the whale icon, indicates that Docker is running. Clicking it will take you to the management interface. Some settings need to be made for the first run; you can refer to the official documentation.
 
@@ -214,11 +214,11 @@ VS Code is a platform supporting multi-language editing and development. It only
 
 After installing VS Code, a toolbar will appear on the sidebar as shown in the figure below:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/20210820210809145433.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/20210820210809145433.png)
 
 The icon circled corresponds to extension management. The rectangular box at the top can be used to search for a specific extension. After finding the corresponding extension and clicking it, you can see the extension’s detailed information in the right window, as shown in the figure below:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/20210820210809145930.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/20210820210809145930.png)
 
 On this detailed information page, an installation button is provided.
 
@@ -244,13 +244,13 @@ Jupyter is an extension that allows you to read and develop notebooks in VS Code
 
 After the Python extension is installed, you can proceed with Python development. Before development, you need to select a Python interpreter for the project. You can complete this by entering `Python: Select Interpreter` in the command palette or by clicking the selection icon in the status bar, as shown in the figure below:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/20210820210806163607.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/20210820210806163607.png)
 
 #### 3.2.2. Remote - SSH
 
 This is a very useful extension, one of Microsoft’s official extensions. It allows you to directly open folders on a remote machine in VS Code, edit, and debug runs. If you have used IDEs like PyCharm, you would know that although these IDEs also support remote development, they create files locally and must upload and sync to the remote machine before debugging and running. Frequent syncing not only reduces efficiency but also often results in failure to sync, causing behavior inconsistent with expectations and wasting time looking for issues. This is also an important feature where VS Code is superior to PyCharm.
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/20210820210809145039.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/20210820210809145039.png)
 
 After installing this extension, a remote connection icon will appear on the sidebar. Additionally, if currently connected to a remote machine, the status bar on the far left will display a summary of that connection.
 
@@ -266,18 +266,18 @@ To achieve the above functions, we need to continue installing extensions. First
 
 #### 3.2.3. GitLens
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2023/03/20230306194047.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/03/20230306194047.png)
 
 GitLens is a very powerful extension and is commonly used in team development. Its functions include:
 
    1. Quickly navigating through file modification history.
    2. Prompting blame information in code lines, as shown in the figure below:
     
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/202108hovers-current-line.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/202108hovers-current-line.png)
 
    3. Gutter change, as shown in the figure below:
       
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/20210820210809160826.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/20210820210809160826.png)
 
     Gutter change refers to the line on the right side of the line number indicator in the editing area in the above figure, which indicates that there are changes in the current area. When you click this line, a window will pop up displaying the change history of the current area, and you can roll back changes or submit changes. This function is actually Git’s interactive staging function, but its usability is not very good when used in the command line.
     
@@ -285,7 +285,7 @@ GitLens is a very powerful extension and is commonly used in team development. I
 
    4. GitLens provides a rich toolbar in the sidebar, as shown in the figure below:
 
-     ![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/202108views-layout-gitlens.png)
+     ![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/202108views-layout-gitlens.png)
 
 Through these toolbars, you no longer need to memorize too many Git commands, and the results of these commands are also displayed visually, which is much more efficient than the console interface. These toolbars provide commit views, repository views, branch views, file history views, tag views, etc.
 
@@ -297,11 +297,11 @@ Programmers who frequently use PyCharm will not forget its Git commit dialog. Un
 
 Here we recommend an extension called `git-commit-plugin`:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2023/03/20230306195918.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/03/20230306195918.png)
 
 This extension will classify commit messages and add emoji icons to each category, allowing us to identify categories more quickly:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/202109/20210926101451.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/202109/20210926101451.png)
 
 Correctly classifying code is a very important task. If we correctly classify every code submission, we can automatically generate release notes based on these historical submission information when releasing a new version. The generated release notes may need some slight modification, but they will absolutely avoid missing important changes.
 
@@ -328,13 +328,13 @@ PyCharm provides a very useful local file history feature. In VS Code, this feat
 
 Readers can install this extension:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2023/03/20230306195816.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2023/03/20230306195816.png)
 
 It should be noted that this extension will generate a folder named `.history` in the workspace to store local file history. This folder must be added to the `.gitignore` file, otherwise, you are very likely to submit this folder to the code repository. This is a lot of junk files!
 
 The following figure shows this extension’s tracking of code changes:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/202109/20210926114236.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/202109/20210926114236.png)
 
 #### 3.2.7. Code Assistance and Auto-Completion
 
@@ -355,7 +355,7 @@ For program development, since there are syntax rules to rely on, such prompts c
 
 Now, with the support of artificial intelligence, code assistance has evolved to an astonishing degree. In fact, this book was completed with the help of Github Copilot[^Github Copilot]. We can look at this example:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/202109/20210926150605.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/202109/20210926150605.png)
 
 Copilot automatically generates a grammatically correct sentence based on previous input (this sentence is displayed in gray in the above figure) and coordinates well with the context. Here, I do not want to use the words it prompts (mainly worried that readers do not want to read a machine-written book), but I must admit that unless writing poetry, we do not need to, like ancients, grind one word and break several mustaches. Articles do not need every sentence to be meticulously crafted; sometimes, we can completely use Copilot’s prompted words and sentences for transitions. More often, when writing articles, Copilot can play a role in opening up ideas, which is undoubtedly very beneficial.
 
@@ -366,8 +366,8 @@ There are still many extensions for VS Code. For example, our projects may use j
 In addition to extensions, VS Code has other customizations, such as themes. If you work in front of a computer for a long time, it is recommended that you install some so-called night mode themes. Among these themes, Dracula PyCharm Theme is a particularly interesting one. The theme’s name comes from Count Dracula, a character in Bram Stoker’s同名 novel of the same name—a bloodthirsty vampire who specifically targets young women. This novel was later adapted into movies multiple times. Considering that vampires only come out at night, using this name for a dark mode theme is quite appropriate.
 
 <div style="width:70%;height:380px">
-<div style="width:100%; height: 360px; margin: 0 auto;background-image:url('https://gcore.jsdelivr.net/gh/zillionare/images@main/images/hot/mybook/book-with-flower.png');background-size:contain;background-repeat:no-repeat">
-<img src="https://gcore.jsdelivr.net/gh/zillionare/images@main/images/2024/07/mybook-0914.png" style="position:relative; width: 20%;top:62%;left:35%"/>
+<div style="width:100%; height: 360px; margin: 0 auto;background-image:url('https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/hot/mybook/book-with-flower.png');background-size:contain;background-repeat:no-repeat">
+<img src="https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/2024/07/mybook-0914.png" style="position:relative; width: 20%;top:62%;left:35%"/>
 </div>
 <div style="margin-top: 10px;text-align:right;padding-right:10px;">
 <a style="border: 0px solid blue;" href="https://union-click.jd.com/jdc?e=618%7Cpc%7C&p=JF8BAQIJK1olXwMKVllVD0kUB18IHlwcXgYHVW4ZVxNJXF9RXh5UHw0cSgYYXBcIWDoXSQVJQwYHU1deCE4WHDZNRwYlOXleFilHbwl3CzdxcxxqDW9dMyEfaEcbM244G1oUXwMFU1hZC3snA2g4STXN67Da8e9B3OGY1uefK1olXQABVF9YCkMWCmgAHmsSXQ8yDQ0NWAhJXF84K1glWgYLQFgvSRkDBR04K1slXjYCVV5VC04VAGsKEkcVXQ8KVFhBCE0UA24NG1MWWwILVG5fCUoTCl84Kz5lDQVbDhslfANDdRQKXQJVLWUEDFY1fCUVAw8PYRxjVVF2AAo4eDZqWBg4Hms">Click this link to purchase the official version of this book</a>
@@ -387,7 +387,7 @@ This method is called exploratory programming: exploratory work is heavier than 
 
 Jupyter Notebook is a powerful tool for exploratory programming. It provides a web-based editor and runtime environment. User input is organized into cells, each of which can be a code cell or a text cell; code cells also allow output results, which can be text, charts, or images, as shown in the figure below:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/202109/20210926164037.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/202109/20210926164037.png)
 
 A running Notebook can be seen as a process. Variables and functions defined in the code cells of this Notebook have global scope, and each code cell can be executed separately. This mode has its extremely convenient aspects. You can run code in the Notebook at any time and switch between different code cells—whether exploring data characteristics or exploring the functionality of a new library becomes very easy.
 
@@ -397,7 +397,7 @@ Currently, Jupyter Notebook developers are pushing Jupyter Lab to replace Jupyte
 
 Spyder[^spyder] is an open-source programming environment specifically designed for scientists, data analysts, and engineers. It has a unique combination of advanced editing, analysis, debugging, and profiling functions of an integrated development environment with data exploration, interactive execution, deep inspection, and beautiful visualization functions of scientific libraries. We can easily see this from its interface:
 
-![](https://gcore.jsdelivr.net/gh/zillionare/images@main/images/202109/20210927163158.png)
+![](https://gcore.jsdelivr.net/gh/quantide-cn/images@main/images/202109/20210927163158.png)
 
 Spyder is included in the Anaconda distribution, so once Anaconda is installed, you can directly use Spyder to write Python code. Its official website also provides standalone installation packages for download.
 

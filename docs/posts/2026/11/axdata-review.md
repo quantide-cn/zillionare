@@ -4,7 +4,7 @@ title: "AxData：不止是另一个量化数据源"
 date: "2026-11-09"
 excerpt: "做 A 股量化总被数据卡脖子：频率限制、品种限制、时长限制，还有数据源突然关停。AxData 用多源插件化接入加本地 Parquet/DuckDB 分层存储，把核心数据留在本地，回测提速、告别限频，直取与入库双轨并行，开源可共建。"
 tags: "[数据与存储, Python量化编程, 产品与生态, 开发效率, 回测与风控, 量化通识]"
-cover: "https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/11/20261111101854-axdata-review.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/11/20261111101854-axdata-review.jpg"
 ---
 
 做 A 股量化，首先遇到的拦路虎就是从哪里获得数据。你可能已经尝试过 AkShare、Pytdx、Tushare、JQData、BaoStock、xtquant 等。一个无法回避的问题是：
@@ -25,7 +25,7 @@ AxData 正是朝着这个方向演进的量化数据解决方案。它还在积�
 可能是由于统一不同数据源方面的困难，AxData 只将极小一部分核心数据纳入本地存储，定时采集，使用时从本地读取；多数数据暂时还是走的从远端服务器直取的方式。所以，AxData 目前在数据方面实行的是双轨制。
 
 
-![AxData 数据链路](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/11/20261112131455-mermaid-axdata-review.jpg)
+![AxData 数据链路](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/11/20261112131455-mermaid-axdata-review.jpg)
 
 如上图所示，AxData 提供了极佳的工程秩序：
 

@@ -8,7 +8,7 @@ lang: en
 translation_of: posts/2026/11/what-is-rf
 auto_translated: true
 source_sha: bdb1e3da77917dde1a465cdd26eb8e466e358aa5
-cover: "https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/11/20261118093646-what-is-rf.jpg"
+cover: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/11/20261118093646-what-is-rf.jpg"
 ---
 
 We habitually treat government bond yields as the risk-free rate. So when the question arises — "is the risk-free rate really free of risk?" — it is natural to follow the literal reading and ask, "will the government default?" But stopping at default probability means we have not yet reached the most counterintuitive layer of finance: a government bond that carries a 100% guarantee of no default can still bankrupt an institution, and even a bond whose terms state in black and white that you will lose money at maturity is, in the language of finance, still a textbook risk-free asset.
@@ -66,7 +66,7 @@ assert abs(rf - 0.021) < 1e-3  # 2023年1年期国债收益率均值约为2.1%
 
 Plot that data and the temper of the whole curve becomes obvious at a glance. In 2023 the long end was a textbook bull market: the 10-year yield slid one-way from 2.82% at the start of the year to 2.56% at year-end, a cumulative decline of roughly 27bp, touching a 2023 low of 2.54% on August 21. The 30-year fell in tandem from 3.19% to 2.83%, about 37bp. The short end told a completely different story: the 1-year yield dropped to 1.73% on July 24, was shoved back up by quarter-end funding conditions and negotiable certificate of deposit rates, then spiked to 2.40% on December 6 — a full-year amplitude of nearly 66bp, far larger than the 10-year's entire annual decline. The result was a 10y–1y term spread that kept getting compressed and yanked back and forth: roughly 71bp at the start of the year, squeezed to just 48bp by year-end, and narrowing to as little as 26bp at its tightest. A long end in structural decline and a short end whipped around by funding conditions — that is the real-world footnote to every duration-mismatch discussion that follows.
 
-![ChinaBond government bond yield curve in 2023: key tenors, monthly curve families and a term-structure heatmap](https://gcore.jsdelivr.net/gh/zillionare/imgbed2@main/images/2026/11/20261118154000-cbond-yield-2023.png)
+![ChinaBond government bond yield curve in 2023: key tenors, monthly curve families and a term-structure heatmap](https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/11/20261118154000-cbond-yield-2023.png)
 
 Once you actually run this code, your understanding of the "risk-free rate" snaps from a textbook concept into something concrete, and at least two things become clear.
 
