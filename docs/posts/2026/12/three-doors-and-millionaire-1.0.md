@@ -4,6 +4,7 @@ date: "2027-01-01"
 title: "推倒第三扇门：Millionaire 1.0 与金融平民化"
 excerpt: "从 90 年代营业部大屏、PC 桌面到移动互联网，普通投资者走过了行情之门与时空之门，却被拦在了量化之门外。跳票一年、废掉两版后，我们用 AI 探索加确定性风洞重构了 Millionaire 1.0，试图推倒这最后一扇门。"
 tags: "[Millionaire, 量化交易, AI量化, 开源项目, 年终特稿]"
+img: "https://gcore.jsdelivr.net/gh/quantide-cn/imgbed2@main/images/2026/12/20261231152247649.png"
 ---
 
 2027年的第一天，我们想先向关注匡醍的老朋友们道个歉，再交一份迟到了一整年的作业。
