@@ -1,0 +1,1710 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>量化好声音</title>
+    <link>https://www.quantide.cn/podcast/</link>
+    <atom:link href="https://www.quantide.cn/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>zh-cn</language>
+    <description><![CDATA[量化好声音，每晚都要听！
+欢迎大家来到[匡醍·量化好声音]
+量化人的有声杂志
+主播:Flora和Aaron
+每周一到两期量化深度内容分享
+在路上 在厨房 在睡前
+抓住碎片化时间 保持链接 随时学习]]></description>
+    <itunes:author>匡醍量化</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://www.quantide.cn/podcast/media/channel-cover.jpg"/>
+    <item>
+      <title>跨年特稿｜跳票一年、废掉两版：推倒「交易第三扇门」与 Millionaire 1.0 开源幕后</title>
+      <link>https://www.quantide.cn/podcast/#ep-20261231-13dd99e8fa73</link>
+      <guid isPermaLink="false">quantide-podcast-20261231-13dd99e8fa73</guid>
+      <pubDate>Thu, 31 Dec 2026 11:50:39 GMT</pubDate>
+      <description><![CDATA[从「/01 开场：跨年夜交卷与一份“迟到一年”的道歉」谈起，经过「/05 拆开“不变”与“可变”：宽粉大白话拆解数据治理与架构降级」，最后回到「/09 尾声：3 分钟上手与 2027 跨年寄语」。
+
+本期声音｜宽粉、Aaron
+
+时间轴与内容摘录
+
+00:00  /01 开场：跨年夜交卷与一份“迟到一年”的道歉
+我先替社群里的老听众、老学员问一句啊：今年年初的时候，咱们就在节目里和课程群里预告过开源量化工作台 **Millionaire**，当时大家伙儿每天都在催更，结果从春天等到夏天，又从秋天等到跨年夜，整整跳票了快一年！
+
+03:11  /02 交易的三扇门：一部散户的“平权简史”
+咱们先从“交易的三扇门”聊起。听众里有很多 90 后、00 后，一进股市手里拿的就是智能手机，可能很难想象三十年前普通人炒股是什么光景。这第一扇门，到底是什么门？
+
+10:06  /03 Quantopian 的宿命：乌托邦的尽头是城堡？
+诶，聊到 Quantopian，咱们顺便给听众讲个特别有意思的花絮吧。我以前刚入行的时候，觉得 Quantopian 这个名字起得特别洋气、特别浪漫，但后来回头再细品，简直自带某种宿命感！
+
+14:18  /04 坦白局：跳票一年、废掉两版的真实幕后
+道理听起来特别顺理成章，但咱们自己其实也是交了一整年的学费，才真正想明白这件事。接下来进入今晚最真实的“坦白局”——咱们把今年跳票一年、废掉两版的幕后全抖出来，不藏着掖着。
+
+18:46  /05 拆开“不变”与“可变”：宽粉大白话拆解数据治理与架构降级
+你刚才和博文里都提到了一个词，叫**「数据治理」**——咱自己人说句实话，这个词听着有点太“装”了，一股大厂 PPT 里架构师忽悠老板的黑话味儿。听众朋友们可能一听就犯困，我替大家翻译成大白话行不行？
+
+24:42  /06 前两座风洞深潜：数据风洞与因子风洞怎么抓“作弊”？
+咱们今晚时间充裕，可千万别一口气把三座风洞念一遍名词就糊弄过去啊！听众朋友们肯定特别好奇：风洞听着像航空航天实验室里的大家伙，放到量化软件里，**数据风洞、因子风洞、策略风洞到底是怎么实现的？它们各自是怎么抓出 AI 的小九九的？
+
+36:07  /07 第三座风洞与“四重指纹”：策略风洞怎么守门？
+三座风洞全拆完，我真是听得一身汗，又觉得特别安心。不过 Aaron，我在看咱们明天要发的博文时，注意到你专门加了一句话，特别耐人寻味——你说，**“四重指纹追踪，我们用这个来替代版本管理”**。
+
+43:16  /08 临门一脚：仿真、Shadow-Run，以及合规下不能直连实盘怎么办？
+那很多听众肯定要问了：Aaron，我费劲把因子挖出来了、三座风洞全绿了、仿真和 Shadow-Run 也对上账了，眼看着策略真能赚钱，最后要下真金白银买股票的时候，不能直接实盘，**这怎么办呢？**
+
+48:28  /09 尾声：3 分钟上手与 2027 跨年寄语
+不知不觉，咱们聊了快一个小时，窗外都快进入 2027 年的倒计时了。听完今晚这一整场干货，肯定有不少听众朋友已经摩拳擦掌，想跨完年就装上试试。咱们最后说说，上手麻烦吗？需要提前买付费数据或者配很复杂的环境吗？]]></description>
+      <itunes:duration>52:02</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/20261231-13dd99e8fa73.m4a" length="37845074" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>巴菲特 - 他的成功无法复制</title>
+      <link>https://www.quantide.cn/podcast/#ep-20261216-e413416d5f30</link>
+      <guid isPermaLink="false">quantide-podcast-20261216-e413416d5f30</guid>
+      <pubDate>Wed, 16 Dec 2026 14:15:58 GMT</pubDate>
+      <description><![CDATA[从一张 A4 纸上的复利账单出发，拆解巴菲特的时代红利、伯克希尔机器与普通人真正可复用的投资原则。
+
+时间轴：
+00:00 一张 A4 纸
+01:35 长坡与机器
+07:23 事前的模糊
+11:09 两个人的部落
+17:15 一笔诚实的账
+21:35 本金与青春]]></description>
+      <itunes:duration>26:01</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/20261216-e413416d5f30.m4a" length="18937656" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>55 Agent 时代，量化该如何做？</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-6a214a43b30e1571aea09d42</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-6a214a43b30e1571aea09d42</guid>
+      <pubDate>Thu, 04 Jun 2026 14:00:00 GMT</pubDate>
+      <description><![CDATA[本期节目是和动态平衡播主李轶联合制作，欢迎在小宇宙上关注他们。本期话题：个人投资者是否可以借助量化工具来帮助我们更好的做投资。我们分别探讨了转型量化需要关注的问题，比如什么是量化，与主观投资之间的区别，如何入门量化，对比炒股，买基金，买理财的性价比如何， 以及 AI 给个人量化带来了哪些新的可能性。最重要的是打消了我一个很大的疑虑，个人量化和机构量化之间是否是零和博弈，个人有哪些优势？最后我们也聊了聊财富，AI 与人之间的关系。音频由李轶录制和剪辑，特此鸣谢！嘉宾&主持： 李轶 动态平衡主理人时间线：00:02:05 Aaron 简介： 警察，互联网从业者，互联网业者, 一成不变， 令人乏味， 主动选择，改变人生轨迹；00:05:43 李轶的投资理财经历，取得了一些结果，更多靠运气，从炒币的投机者到严肃的投资理财爱好者的转变；00:11:11 Aaron 的创业经历， 从自然语言处理到量化框架的决策过程；00:20:12 开源量化工具的商业化可能性探讨， 在 AI Coding 的能力大幅提升后， 面向个人的量化工具， 在重新获得可能性00:39:37 🌟 个人量化投资的性价比问题，生产资料成本， 时间成本，机会成本， 与自己炒股，买基金，买投顾相比怎么样？00:57:04 🌟 个人量化与机构量化的优劣势比较，量化本质是一种投机，个人在资金体量，成本，投入产出比等诸多方面较机构有明显的优势？01:09:59 🌟 人和工具之间隔了一层 Agent，量化工具不会被模型吃掉？量化追求的是输入输出的确定性以及结果的可复现性， AI 可以加速策略的研发但不会替换工具；01:21:27 人与 AI 之间的关系 ；01:25:54 🌟 机器没有权力成为财富的所有人。这可能不仅仅是一种伦理和法律要求，也是宇宙的法则；01:38:17 当你了解 AI 越多，你就会越了解你自己。01:43:02 李轶尝试让 AI 来自己对齐，并且蒸馏自己01:46:55 相比 AI 人类拥有终极的自由，可以选择如何训练自己的大脑01:53:39 🌟 当你被抛入了一个本来没有意义的世界，而你又躲不开死亡，如果你不想逃避，那么你一定想要认真活]]></description>
+      <itunes:duration>01:54:45</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-6a214a43b30e1571aea09d42.m4a" length="111456413" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>54 每个人都要有自己的 OpenClaw 战略</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-69f30e03038707a77196801e</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-69f30e03038707a77196801e</guid>
+      <pubDate>Thu, 30 Apr 2026 14:00:00 GMT</pubDate>
+      <description><![CDATA[小龙虾是今年最火的现象级现象。
+为什么要养虾？它会如何改变你我的生活？是该养虾（openclaw）还是养马（Hermes）？这两者之间最根本的差别是什么？
+Aaron（匡醍量化）最近把Openclaw 和 Hermes装了卸，卸了装，反复多次，总算玩出了一点心得。
+Openclaw 更像手动档，但一旦运行起来，它的多 Agent 并发模式，可以让你拥有一个真正的虚拟团队；Hermes 则简单易上手，很快让你进入舒适区。
+我们还发现，虚拟团队与真人团队其实没有什么不同。兵熊熊一个，将熊熊一窝。当我们使用很强的大模型来做项目经理时，活就拆得细、干得顺；当使用弱的大模型来做项目经理时，活就推不下去，总在绕圈子，出了问题相互推诿，找不到根本原因。
+我们还发现，虚拟团队也有自己的情绪！如果你对它们发火，他们就会陷入自保状态，所有的上下文都用在为自己辩解上，而忽略了真正该做的工作，这与人类团队何其相似！
+只有完全懂得 AI，才会真正懂得我们人类自己。-- Aaron]]></description>
+      <itunes:duration>43:17</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-69f30e03038707a77196801e.m4a" length="41883988" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>53 顶端优化模型优化A股做空受限下的因子空头问题</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-697e1cb12fc7f49d092a730a</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-697e1cb12fc7f49d092a730a</guid>
+      <pubDate>Sat, 31 Jan 2026 15:20:16 GMT</pubDate>
+      <description><![CDATA[A 股量化圈 「回测易、实盘难」 的问题有很多，「因子空头」就是其中一个。
+A 股个股做空受限，很多因子看似多空组合收益亮眼，实则收益全靠普通投资者无法兑现的空头端，能参与的多头端反而跑输基准，而传统 ICIR 配权还会错把这类因子当成优质标的。带权重 ICIR、空头剔除法等传统解法，又深陷参数敏感、易过拟合的困境。
+国盛证券 2019 年提出的顶端优化模型堪称破局关键 —— 灵感源自搜索引擎 “聚焦顶端” 的逻辑，只留前 30% 高收益正例、后 30% 低收益负例，剔除中间干扰，靠 TOPPUSH 算法自动学习最优因子权重。
+2010-2018 年回测验证，该模型实现 19.47% 年化收益、3.489 信息比，最大回撤仅 3.76%，顶端正例率 63.8%，既优化了因子空头难题，又摆脱参数依赖，成为量化多头策略的稳健增效方案！
+【在这里找到我们】
+wechat：quantfans_99（加「听友群」、咨询「量化课程」请加）
+微信公众号：Quantide量化风云
+小红书：Quantide
+知乎：匡醍量化
+bilibili：Quantide
+【不同半衰期下带权重的ICIR表现】]]></description>
+      <itunes:duration>08:52</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-697e1cb12fc7f49d092a730a.m4a" length="8618679" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>52 解读采访之衍复投资：量化不可能三角、策略容量评估与个人量化的优势</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-697229deef1cf272a7e5e1c5</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-697229deef1cf272a7e5e1c5</guid>
+      <pubDate>Thu, 22 Jan 2026 13:49:21 GMT</pubDate>
+      <description><![CDATA[“衍复” 之名，源于 “反复推衍、持续钻研” 的量化初心，正如 “research” 暗含的重复搜寻之意。
+这家由物理奥赛金牌得主、MIT 双学位学霸——高亢创立的量化机构，从 2019 年成立到跻身行业 “四大天王”，仅用一年多便晋身百亿私募，其发展速度与投研逻辑备受关注。
+本期播客，我们将通过拆解衍复的公开报道，探讨一下几点：
+1、“量化不可能三角”（规模、业绩、回撤）是什么？
+2、如何评估一个策略容量： 用日线 / 分钟线数据回测，结合滑点控制、成交量匹配算法；
+3、量化资金规模越大越好吗？个人量化的优势是什么？
+4、衍复的核心招聘标准：兴趣为先，能力为基，寻找能长期深耕量化研究的顶尖人才。
+【在这里找到我们】
+wechat：quantfans_99（加「听友群」、咨询「量化课程」请加）
+微信公众号：Quantide量化风云
+小红书：Quantide
+知乎：匡醍量化
+bilibili：Quantide]]></description>
+      <itunes:duration>14:57</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-697229deef1cf272a7e5e1c5.m4a" length="14522625" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>51 解读采访第二期之进化论：做有逻辑的量化投资</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-6968e536109824f9e1a9613f</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-6968e536109824f9e1a9613f</guid>
+      <pubDate>Thu, 15 Jan 2026 13:04:53 GMT</pubDate>
+      <description><![CDATA[本期我们聚焦进化论资产创始人王一平的深度访谈，解锁 “有逻辑的量化投资” 核心密码！
+非名校出身却凭 10 万本金 50 倍增值创业，从主观投资成功转型量化的他，为何坚决 “手写因子”、拒绝过度依赖机器学习？
+逻辑类因子如何在 2024 年小微盘股大跌中精准控回撤？
+主观转量化的 1 年读 200+论文、本土化改造 Alpha101 因子的实战路径，又能给从业者带来哪些启发？
+我们还将用通俗语言拆解「端到端」与「非端到端」模型差异，分享旧因子挖新价值的实操方法，无论你是量化新手还是行业老兵，都能在这场干货满满的解读中收获策略迭代灵感！
+【在这里找到我们】
+wechat：quantfans_99（加「听友群」、咨询「量化课程」请加）
+微信公众号：Quantide量化风云
+小红书：Quantide
+知乎：匡醍量化
+bilibili：Quantide]]></description>
+      <itunes:duration>10:32</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-6968e536109824f9e1a9613f.m4a" length="10229649" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>50 解读私募创始人公开采访实录之洛书投资-谢冬</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-6961ac62e235ea65bc0b89ef</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-6961ac62e235ea65bc0b89ef</guid>
+      <pubDate>Sat, 10 Jan 2026 01:44:01 GMT</pubDate>
+      <description><![CDATA[本期聚焦百亿老牌量化私募洛书投资，深度剖析创始人谢冬的投研逻辑与管理理念。
+我们以《量化长跑者 十年拓荒路》专访为蓝本，从洛书「先验性因子锚定经济学规律」的核心策略出发，对比其与同业「历史重演」统计套利的本质差异；
+结合理论型驱动与数据驱动型阿尔法模型的底层框架，辅以贝叶斯统计视角的深度解读，清晰拆解「波动率等权」的精细化风控体系与组合加权模型的实操逻辑。
+跟随行业领军者的思路，穿透量化投资的底层密码，领略百亿私募稳健长跑的核心心法。
+【在这里找到我们】
+wechat：quantfans_99（加「听友群」、咨询「量化课程」请加）
+微信公众号：Quantide量化风云
+小红书：Quantide
+知乎：匡醍量化
+bilibili：Quantide]]></description>
+      <itunes:duration>16:32</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-6961ac62e235ea65bc0b89ef.m4a" length="16045728" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>49 叮！🔔 2025年量化人的年度总结报告虽迟但到～</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-69555d062db086f8971af10f</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-69555d062db086f8971af10f</guid>
+      <pubDate>Wed, 31 Dec 2025 18:11:21 GMT</pubDate>
+      <description><![CDATA[感恩我的各位原始股东25年的支持！！！
+2025 年最后一天，《量化好声音》首份年度复盘重磅来袭！
+从「年度最赚钱量化策略」、「年度最赚钱量化私募」、「年度量化高光事件」、「年度最揪心时刻」以及「年度最爱用工具」这五条线来回顾2025 年的量化故事：
+1、中证 2000 指增以 56.72% 年化收益登顶，量化多头、红利低波策略多点开花；
+2、灵均投资从合规低谷逆袭成收益冠军，新 “四大天王” 重塑机构格局；
+3、私募规模破 22 万亿，10 万 + 平台内容见证量化全民化浪潮，幻方 DeepSeek 大模型让行业技术破圈；
+4、12月速度特权监管风暴引发行业揪心博弈，AI 则从 “加分项” 变身量化必备利器；
+5、年度爱用工具当属 AI 与 python ！！
+26年想更上一层楼，那就多按一层楼层～
+爱你老己，我们26年见！！
+【在这里找到我们】
+wechat：quantfans_99（加「听友群」、咨询「量化课程」请加）
+微信公众号：Quantide量化风云
+小红书：Quantide
+知乎：匡醍量化
+bilibili：Quantide]]></description>
+      <itunes:duration>17:03</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-69555d062db086f8971af10f.m4a" length="16551188" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>48 量子计算能否重构量化金融未来？</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-694e7f3d2db086f8971de2b9</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-694e7f3d2db086f8971de2b9</guid>
+      <pubDate>Fri, 26 Dec 2025 12:32:37 GMT</pubDate>
+      <description><![CDATA[量子计算是否能在极端行情发生时做出及时的响应？
+本期内容以 2010 年“闪电崩盘”事件为切入点，探讨极端市场环境下传统经典计算面临的“维度灾难”与算力瓶颈。在由高频算法主导的现代金融市场中，面对资产间非线性关联与海量风险因子的爆发式增长，机构亟需在毫秒级时间窗口内完成从风险敞口评估到动态对冲策略构建的复杂运算，而这正是量子计算介入的核心契机。
+我们将简要解析：
+1、量子比特的叠加态与并行性如何为大规模数据处理提供指数级算力支持
+2、当前 NISQ（含噪中型量子）时代的混合架构必然性。
+3、量子技术在债券交易、衍生品定价及风险管理三大领域的应用潜力
+4、针对量子计算高昂的硬件成本问题，分析了 QaaS（量子即服务）模式如何通过算力共享与云端部署，推动技术从实验室走向商业化落地
+【在这里找到我们】
+wechat：quantfans_99（加「听友群」、咨询「量化课程」请加）
+微信公众号：Quantide量化风云
+小红书：Quantide
+知乎：匡醍量化
+bilibili：Quantide]]></description>
+      <itunes:duration>09:04</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-694e7f3d2db086f8971de2b9.m4a" length="8799652" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>47 沐曦股份大肉签竟惨遭弃购？XGBoost教你怎么打新才更有胜算</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-6942be6652d4707aaa1b6673</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-6942be6652d4707aaa1b6673</guid>
+      <pubDate>Wed, 17 Dec 2025 14:40:37 GMT</pubDate>
+      <description><![CDATA[面对动辄几十万盈利的“打新”机会，选择放弃的人是“傻瓜”还是“智者”？
+本期内容我们将一起剖析，新股弃购背后关于资金门槛、破发恐惧与规则风险的理性考量。更重要的是，当“打新”这条路过于拥挤，我们还有另一条通往财富的路径：一个曾将新股涨停板预测误差控制在0.5个板以内的XGBoost机器学习策略，教你如何在二级市场科学“掘金”。
+【在这里找到我们】
+wechat：quantfans_99（加「听友群」、咨询「量化课程」请加）
+微信公众号：Quantide量化风云
+知乎：匡醍量化
+小红书：Quantide
+bilibili：Quantide]]></description>
+      <itunes:duration>10:10</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-6942be6652d4707aaa1b6673.m4a" length="9878538" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>46 时间之神 Kronos：金融 K 线终于有了 “专属语言”</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-693bb2052a383da167b3e144</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-693bb2052a383da167b3e144</guid>
+      <pubDate>Fri, 12 Dec 2025 14:00:00 GMT</pubDate>
+      <description><![CDATA[我们见证了GPT如何通过“阅读”万卷书，成为了无所不知的语言大师。但如果，AI开始“阅读”金融市场这本最复杂、最混乱的“天书”，会发生什么？
+长期以来，从经典模型到机器学习，AI在金融市场的表现始终不尽如人意，它们如同只会认字母、不会读单词的孩童，在充满噪音和诡计的K线世界里反复迷失。
+本期内容，我们将深度剖析一款名为 Kronos 的开创性模型。它首次将K线数据真正作为一种“语言”来对待，通过独创的“分词”技术，让AI学会了理解K线的形态、读懂量价的配合、甚至领悟市场情绪的起伏。
+- 它为何能克服传统模型的缺陷？
+- “零样本”预测的惊人能力从何而来？
+- 它究竟是下一个Alpha利器，还是又一个“学术玩具”？
+让我们一起揭开Kronos的神秘面纱，探寻它为量化交易所带来的范式级革命与全新思考。
+【在这里找到我们】
+wechat：quantfans_99（加「听友群」、咨询「量化课程」请加）
+微信公众号：Quantide量化风云
+小红书：Quantide
+知乎：匡醍量化
+bilibili：Quantide]]></description>
+      <itunes:duration>10:43</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-693bb2052a383da167b3e144.m4a" length="10409571" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>45 我之为我，有路可寻：量化传奇Max Dama的非典型进阶之路</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-692ef7274ef12f9fe98c5575</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-692ef7274ef12f9fe98c5575</guid>
+      <pubDate>Tue, 02 Dec 2025 14:29:40 GMT</pubDate>
+      <description><![CDATA[量化传奇人物 Max Dama 的非典型逆袭之路：他出身佛罗里达偏僻地区，曾是沉迷冲浪的 “佛系” 少年，借哥哥光环进入优质寄宿学校后觉醒，结缘 AI 与交易。
+伯克利时期疯狂求学拿下四学位，创立交易俱乐部、撰写60页量化 “红宝书” PDF；求职屡遭碰壁后，终在高频交易巨头 Headlands Technologies 立足，分享其 “垂直整合”“极度透明” 的公司文化及 HFT 核心见解。
+Max Dama的故事打破传统量化 “天才模板”，传递极致投入与无私分享的内核，给行业从业者及迷茫者以启发。
+本期播客重点：
+1）Max眼中的高频交易HFT是什么？
+2）为什么Max认为大语言模型（LLM）对 HFT 没啥用？
+3）Max Dama撰写的脑筋急转弯集锦【请扫码添加听友群获取】
+4）Max撰写【60页PDF】请扫码添加听友群获取
+【在这里找到我们】
+wechat：quantfans_99（加「听友群」、咨询「量化课程」请加）
+微信公众号：Quantide量化风云
+小红书：Quantide
+知乎：匡醍量化
+bilibili：Quantide]]></description>
+      <itunes:duration>15:27</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-692ef7274ef12f9fe98c5575.m4a" length="14994682" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>44 从 0 到 1 搞懂：为什么要送股、分红？前复权和后复权的区别是什么？</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-6925c9c1f8a9e1d162672dc9</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-6925c9c1f8a9e1d162672dc9</guid>
+      <pubDate>Tue, 25 Nov 2025 15:33:53 GMT</pubDate>
+      <description><![CDATA[“10送10派10”后，你的股票市值会翻倍吗？
+本期播客我们将探讨：
+1）为何公司要派股派息？
+2）除权除息如何扭曲K线图？
+3）量化回测中的“复权”概念是什么？
+4）前复权与后复权有何区别？
+5）加减法复权与比例法复权有何区别？
+【在这里找到我们】
+wechat：quantfans_99（加「听友群」、咨询「量化课程」请加）
+微信公众号：Quantide量化风云
+小红书：Quantide
+知乎：匡醍量化
+bilibili：Quantide]]></description>
+      <itunes:duration>11:24</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-6925c9c1f8a9e1d162672dc9.m4a" length="11064465" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>43 量化两大门派：P-Quant 和 Q-Quant有啥区别？</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-691b44bccbba038b42027e7a</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-691b44bccbba038b42027e7a</guid>
+      <pubDate>Mon, 17 Nov 2025 17:24:25 GMT</pubDate>
+      <description><![CDATA[量化两大 “门派”——P-Quant 与 Q-Quant，恰似武侠小说中的 “剑宗与气宗”，围绕 “真实概率测度” 与 “风险中性测度” 展开核心较量！
+衍生品定价、FICC、风控等，正是 Q-Quant 的主场；而我们常聊的多因子选股、高频交易、超额收益 α，则是 P-Quant 的战场。
+P-Quant 扎根买方（对冲基金、私募），信奉 “市场无效”，靠历史数据刻画真实概率，从海量信息中预测资产走势，捕捉被低估的赚钱机会；Q-Quant 立足卖方（投行、券商），坚守 “无套利” 底线，用几何布朗运动、鞅理论等硬核数学模型，给衍生品算出唯一公允价，既支撑产品创新，又守护市场交易秩序。
+【在这里找到我们】
+wechat：quantfans_99（加「听友群」、咨询「量化课程」请加）
+微信公众号：Quantide量化风云
+小红书：Quantide
+知乎：匡醍量化
+bilibili：Quantide]]></description>
+      <itunes:duration>09:11</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-691b44bccbba038b42027e7a.m4a" length="8920266" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>42 首板低开策略：一个年化48%的量化交易策略深度解析</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-690deb02af4fc00da7a24ec9</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-690deb02af4fc00da7a24ec9</guid>
+      <pubDate>Fri, 07 Nov 2025 12:51:12 GMT</pubDate>
+      <description><![CDATA[本文聚焦与 “打板” 逆向的量化交易策略 —— 首板低开策略，深度拆解其核心逻辑与实战价值。该策略以 “首板涨停 + 60 日相对低位 + 次日低开 3-4%” 为核心筛选条件，搭配开盘买入、日内分时段止盈清仓的短线规则，2019 年底至 2025 年 10 月回测实现 826.68% 总收益、48.61% 年化收益，最大回撤仅 27.05%。
+其核心优势在于近乎零相关的贝塔值（0.06）与高达 0.447 的阿尔法值，实现独立于大盘的超额收益，相较沪深 300 近 10 年 3.97% 的年化，超额收益达 11 倍。策略在 “投资不可能三角” 中主动放弃高频率，换取 59.9% 的胜率与 2.18 的高盈亏比，信号稀缺与市场周期依赖（适配熊市 / 震荡市、牛市易空仓）是其核心边界。
+内容还解析了策略参数设计逻辑、实盘滑点风险，以及作者拒绝因子排序避免过拟合的量化思维。
+我们开设了《量化24课》、《因子分析与机器学习策略》、《量化人的Numpy与Pandas》，为量化交易者提供兼具理论深度与实操价值的参考，欢迎大家咨询👏👏
+【在这里找到我们】
+wechat：quantfans_99（加「听友群」、咨询「量化课程」请加）
+微信公众号：Quantide量化风云
+小红书：Quantide
+知乎：匡醍量化
+bilibili：Quantide]]></description>
+      <itunes:duration>11:43</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-690deb02af4fc00da7a24ec9.m4a" length="11372028" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>41 量化人的母语：Python为何能以97.12% 的占比成为量化领域绝对主流？</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-6905d4c948dbe0eb56e652cc</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-6905d4c948dbe0eb56e652cc</guid>
+      <pubDate>Sat, 01 Nov 2025 14:00:00 GMT</pubDate>
+      <description><![CDATA[97.12% 量化人都在用 Python！
+但让这门 “量化母语” 真正落地的，是 NumPy 与 Pandas 这对 “黄金搭档”—— 它们在数据分析领域的渗透率超过64%！不仅如此，他们还是 alphalens、vnpy 等主流工具的底层核心。NumPy 靠高效计算撑起海量数据运算，Pandas 用标签、时间序列功能让金融数据处理变简单，两者缺一不可。
+想避开空洞语法，直接掌握量化实战技巧？《量化人的 NumPy 和 Pandas》这门课程扎根真实场景，拆解源码、规避踩坑，现在仅需「99元」就能打通 “技术 + 业务” 壁垒，新手入门、职场提效都适配，快速拿捏量化必备核心技能！
+【在这里找到我们】
+wechat：quantfans_99（加「听友群」、咨询「量化课程」请加）
+微信公众号：Quantide量化风云
+小红书：Quantide
+知乎：匡醍量化
+bilibili：Quantide
+【本期播客涉及的英文名词】
+量化相关：alphalens、backtrader、tushare、akshare
+数据类型：Panel Data（面板数据）、Series（一维数据）、 DataFrame（二维表格数据）
+Pandas函数：DatetimeIndex、rank（）、.qcut()、drop_duplicates（）、fillna（）
+Wes McKinney 撰写：《Python for Data Analysis》]]></description>
+      <itunes:duration>09:45</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-6905d4c948dbe0eb56e652cc.m4a" length="9473758" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>40 为什么简单交易策略，反而跑赢了复杂 AI 模型？</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-68fcf6af083a71a4eb3a1396</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-68fcf6af083a71a4eb3a1396</guid>
+      <pubDate>Sat, 25 Oct 2025 16:23:25 GMT</pubDate>
+      <description><![CDATA[本期内容围绕 Reddit 量化板块（r/quant）热议话题展开：实盘场景中，逻辑简洁、参数精简的交易策略为何常比复杂 AI/ML 模型展现更强的收益稳健性？
+万能的网友纷纷献策，讨论围绕一下几点展开：
+其一，复杂模型易受 “偏差 - 方差权衡” 影响，在高噪声市场数据中过度拟合历史随机波动，陷入 “数据窥探” 陷阱，导致回测与实盘表现严重背离；
+其二，复杂策略高换手率引发的滑点、手续费等隐性成本，往往侵蚀全部理论收益，甚至造成实盘亏损；
+其三，高频交易（HFT）场景下，简单策略的低计算延迟适配 “速度制胜” 的核心需求，复杂模型的运算耗时易错失套利窗口。
+【在这里找到我们】
+wechat：quantfans_99（加「听友群」、咨询「量化课程」请加）
+微信公众号：Quantide量化风云
+小红书：Quantide
+知乎：匡醍量化
+bilibili：Quantide]]></description>
+      <itunes:duration>09:24</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-68fcf6af083a71a4eb3a1396.m4a" length="9128632" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>39 ESG评分：溢价还是折价？资本革命还是营销骗局？</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-68f63353456ffec65eaeac4c</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-68f63353456ffec65eaeac4c</guid>
+      <pubDate>Mon, 20 Oct 2025 14:03:48 GMT</pubDate>
+      <description><![CDATA[ESG，是驱动未来的资本革命，还是“漂绿”的营销骗局？当MSCI、标普、华证、万得等机构对同一家公司给出不同“分数”，投资者该信谁？本期节目将带你深入ESG评级的“黑箱”，以A股公司“水井坊”为镜，剖析国内外评级体系的真实逻辑。我们还将揭示A股市场的“ESG折价”现象——为何ESG低分公司反而回报更高？这背后隐藏着怎样的投资机遇？
+【在这里找到我们】
+wechat：quantfans_99（加「听友群」、咨询「量化课程」请加）
+微信公众号：Quantide量化风云
+小红书：Quantide
+知乎：匡醍量化
+bilibili：Quantide]]></description>
+      <itunes:duration>15:37</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-68f63353456ffec65eaeac4c.m4a" length="15166027" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>38 「技能五子棋」爆梗撞量化！飞沙走石 = 高频交易？7大神操作拆解</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-68eb8891525f51df38ed283c</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-68eb8891525f51df38ed283c</guid>
+      <pubDate>Sun, 12 Oct 2025 10:55:39 GMT</pubDate>
+      <description><![CDATA[刷爆全网的 “技能五子棋” 竟能解读量化交易？从 “飞沙走石” 掀掉对手棋子，到 “力拔山兮” 直接掀棋盘，这些看似无厘头的神操作，实则藏着与量化策略的奇妙对应 —— 高频交易的 “闪电套利” 像极了 “飞沙走石”，“订单簿诱骗” 是量化版 “调虎离山”，10 亿大单拆分靠的是 “庖丁解牛” 的精准。本期播客用技能五子棋的脑洞视角，拆解攻击、执行、生存三类技能对应的量化逻辑，让量化知识也能玩着学！
+【在这里找到我们】
+WeChat：quantfans_99（进「听友群」「课程咨询」请加）
+微信公众号：Quantide 量化风云
+小红书：Quantide
+bilibili：Quantide
+知乎：匡醍量化]]></description>
+      <itunes:duration>11:23</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-68eb8891525f51df38ed283c.m4a" length="11056559" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>37 投资不可能三角：alpha衰减、胜率、赔率与频率</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-68e3ed4d8bf86095c5004257</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-68e3ed4d8bf86095c5004257</guid>
+      <pubDate>Mon, 06 Oct 2025 16:26:25 GMT</pubDate>
+      <description><![CDATA[为什么在投资中，我们似乎永远无法找到一个“全都要”的完美策略？是我们的方法不对，还是某种底层规律限制了我们？
+本期播客，我们将深入探讨交易策略背后的“物理定律”——由 高胜率、高赔率、高频率 构成的“不可能三角”。
+我们将通过三位广为人知的投资人：沃伦·巴菲特、乔治·索罗斯和詹姆斯·西蒙斯，为您剖析他们分别代表的三条截然不同的投资道路。他们是如何在这个“不可能三角”中做出取舍，从而分别走向了“高胜率+高赔率”、“高赔率”和“高胜率”的卓越之路？
+理解他们的选择，将帮助你更清晰地定位自己的投资哲学。、
+【期望公式】
+期望收益 = 胜率 * 平均盈利 - (1 - 胜率) * 平均亏损
+【在这里找到我们】
+wechat：quantfan_100（加「听友群」、咨询「量化课程」请加）
+微信公众号：Quantide量化风云
+小红书：Quantide
+知乎：匡醍量化
+bilibili：Quantide]]></description>
+      <itunes:duration>15:02</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-68e3ed4d8bf86095c5004257.m4a" length="14596188" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>36 量化黑话：什么是因子、因子值、因子暴露、因子组合、因子收益？</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-68d0214da56ca3e0c48e06bc</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-68d0214da56ca3e0c48e06bc</guid>
+      <pubDate>Sun, 21 Sep 2025 16:27:06 GMT</pubDate>
+      <description><![CDATA[想在成千上万只股票里挑出能持续上涨的 “好苗子”，却总纠结 “选业绩好的？还是估值低的？”本期内容就用通俗视角，拆解量化投资的核心黑话 ——“因子”，帮你跳出选股迷茫。​
+因子不是随便的 “选股技巧”，而是股票收益的 “营养成分表”：能精准拆解一只股票的长期表现，且必须闯过五关才能被认可 —— 经得起几十年牛熊的 “持续性”、跨美股 A 股的 “普适性”、换市盈率 / 市净率定义仍有效的 “稳健性”、算上交易成本还能赚钱的 “可投资性”，以及有经济学逻辑的可解释性。
+但找到因子只是第一步：直接用 PE 选低估值股，会不小心重仓银行股（天然 PE 低）；用高 ROE 选好公司，又会偏向大盘股 —— 这就是因子被 “行业、市值” 污染了。于是有了市值中性化和行业中性化的方法。​
+最后，通过 “排序分组+ 多空组合”，就能画出因子收益率曲线，看清这个因子到底能不能赚钱，帮你彻底吃透量化黑话，掌握专业选股的底层逻辑。
+【在这里找到我们】
+WeChat：quantfan_100（添加进听友群）
+微信公众号：Quantide 量化风云
+小红书：Quantide
+bilibili：Quantide]]></description>
+      <itunes:duration>13:06</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-68d0214da56ca3e0c48e06bc.m4a" length="12728787" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>35 造轮子还是用轮子？AlphaSuite告诉你如何搭建一个AI量化框架</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-68cadad02c82c9dccae85b2a</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-68cadad02c82c9dccae85b2a</guid>
+      <pubDate>Wed, 17 Sep 2025 16:25:41 GMT</pubDate>
+      <description><![CDATA[面对层出不穷的AI工具，你是否感到迷茫？本期节目，我们以新兴的开源框架AlphaSuite为蓝本，不仅讨论“要不要造轮子”的战略问题，更聚焦于“如何造好轮子”的战术细节。我们将一步步拆解一个优秀的AI量化框架应该具备哪些要素，以及如何通过这个构建过程，将你的交易直觉和隐性知识，沉淀为一套能持续进化、创造价值的系统。
+【CANSLIM模型】
+C:Current Quarterly Earnings per Share (当前季度每股收益)
+A:Annual Earnings Growth (年度收益增长)
+N:New Products, New Management, New Highs (新产品、新管理层、股价新高)
+S:Supply and Demand (供给与需求)
+L:Leader or Laggard? (行业领袖还是落后者)
+I:Institutional Sponsorship (机构持股)
+M:Market Direction (市场方向)
+【在这里找到我们】
+wechat：quantfan_100（扫码加听友群）
+微信公众号：Quantide量化风云
+小红书：Quantide
+bilibili：Quantide]]></description>
+      <itunes:duration>20:23</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-68cadad02c82c9dccae85b2a.m4a" length="19796120" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>34 捕风捉影！本福特定律教你识别机构痕迹</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-68c58570a56ca3e0c43c8380</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-68c58570a56ca3e0c43c8380</guid>
+      <pubDate>Sat, 13 Sep 2025 14:55:42 GMT</pubDate>
+      <description><![CDATA[为什么商品价、GDP、河流长度里，以 1 开头的数字占比超 30%？答案藏在本福特法则里 —— 这个 “数字规律” 不仅能查财报造假，还能盯 A 股机构！方正证券研报用它验证：万科 A 分钟成交量贴合法则，机构交易却留下偏差；据此设计的 X 指标，能划分 “机构痕迹股”，还发现聪明钱因子在这类股里年化收益达 29.2%。从数学原理到量化策略，教你用规律看穿市场小动作。
+【本期节目你将了解】
+1、本福特定律及其在量化中的运用
+2、为什么换手率的变化率、聪明钱 Q 因子、净利润同比增长率这三个指标能成为选股因子
+【研报题目】
+1、方正证券：《本福特的启示：从分钟成交量看机构痕迹》
+2、方正证券：《跟踪聪明钱：从分钟行情数据到选股》
+【在这里找到我们】
+wechat：quantfan_100
+微信公众号：Quantide量化风云
+小红书：Quantide
+bilibili：Quantide]]></description>
+      <itunes:duration>20:41</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-68c58570a56ca3e0c43c8380.m4a" length="20078826" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>33 甲骨文暴涨40%！埃里森登顶全球首富：47年老牌科技公司如何实现逆袭？</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-68c2e04a2c82c9dccae67cdd</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-68c2e04a2c82c9dccae67cdd</guid>
+      <pubDate>Thu, 11 Sep 2025 14:59:25 GMT</pubDate>
+      <description><![CDATA[甲骨文财报后单日暴涨 40%，创 1992 年以来最大涨幅，创始人埃里森身家激增 980 亿超马斯克成全球首富。这家 46 岁的 “老数据库公司”，早已靠与 OpenAI 的合作、云计算转型蜕变为 AI 基建巨头。更关键的是，它还是量化交易的 “隐形支柱”—— 华尔街顶级基金靠其数据库存海量数据、扛实时算力，从摩根大通到文艺复兴都离不开它。AI 淘金热里，甲骨文为何成了 “卖铲人”？量化与科技的交叉视角，带你看懂这场逆袭
+【在这里找到我们】
+wechat：quantfan_100
+微信公众号：Quantide量化风云
+小红书：Quantide
+bilibili：Quantide]]></description>
+      <itunes:duration>14:01</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-68c2e04a2c82c9dccae67cdd.m4a" length="13604074" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>32 告别 MACD 假信号！参数优化 + AI 技术，解锁MACD新可能</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-68bfd1d02c82c9dcca78f95b</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-68bfd1d02c82c9dcca78f95b</guid>
+      <pubDate>Tue, 09 Sep 2025 14:00:00 GMT</pubDate>
+      <description><![CDATA[作为金融市场的经典工具，MACD 自 1970 年代诞生以来，一直是交易者判断趋势、捕捉机会的核心指标。但随着量化交易时代到来，传统 MACD 的固定参数、信号滞后、震荡市假信号等问题逐渐凸显 —— 如何让这个 “老工具” 适配新市场？
+本期播客从基础拆解 MACD：详解 DIF 线、信号线、直方图的构成与计算逻辑，手把手教你用交叉策略（金叉 / 死叉）、背离策略（顶背离 / 底背离）、直方图策略捕捉行情；更聚焦量化时代的升级方案：用遗传算法优化参数，借前向优化避免过拟合，再通过机器学习过滤假信号、强化学习实现自主决策，让 MACD 从 “被动信号工具” 进化为 “AI 驱动策略”。
+无论你是刚入门的交易者，还是想突破策略瓶颈的量化爱好者，都能在这里 get MACD 的全新打开方式。
+此外，“量化好声音” 听友群已开放，添加「宽粉」联系方式入群，一起解锁量化投资的奥秘！
+【在这里找到我们】
+wechat：quantfan_100
+微信公众号：Quantide量化风云
+小红书：Quantide
+bilibili：Quantide
+【理财有风险，投资需谨慎。一下内容仅作分享，不构成任何投资建议】
+##一个中心、两个基本点、四项基本原则
+1. 一个中心：0 轴是 “多空分水岭”
+MACD 的所有信号，都要围绕 0 轴来判断 —— 这是最核心的原则。
+当 DIF 和 DEA 都在 0 轴上方时，属于 “多头市场”，赚钱的概率大。这时候就算出现死叉，也可能只是短期调整，后续还可能再形成金叉；
+当 DIF 和 DEA 都在 0 轴下方时，属于 “空头市场”，赔钱的概率大。这时候就算出现金叉，也可能只是反弹，后续还可能再形成死叉。
+所以，新手朋友用 MACD，先看 0 轴位置 —— 尽量在多头市场里操作，避开空头市场，这能大大提高胜率。
+2. 两个基本点：顶背离逃顶，底背离抄底
+这是 MACD 最经典的用法，也是实战中最可靠的信号：
+底背离：股价创新低，但 MACD 柱不创新低（绿柱比上次短），或者 DIF 线不创新低。这说明股价虽然在跌，但下跌力度在减弱，是 “见底信号”。
+顶背离：股价创新高，但 MACD 柱不创新高（红柱比上次短），或者 DIF 线不创新高。这说明股价虽然在涨，但上涨力度在减弱，是 “见顶信号”。
+背离信号在优质公司上更有效，而垃圾公司出现顶背离，可能就是 “永久顶部”，再也涨不回去。
+3. 四项基本原则：买点、卖点、风险点、止损点
+买点：分一级买点和次级买点。一级买点是 “底背离后的二次金叉”—— 第一次金叉可能是 “假信号”，二次金叉更可靠；次级买点是 “快慢线上穿 0 轴后，在 0 轴获得支撑的二次金叉”—— 比如 DIF 和 DEA 上穿 0 轴后，回调到 0 轴附近又金叉，这说明多头市场得到确认。
+卖点：对应买点，一级卖点是 “顶背离后的二次死叉”，次级卖点是 “跌破 0 轴支撑后的反抽 0 轴”—— 比如 DIF 和 DEA 跌破 0 轴后，反弹到 0 轴附近又死叉，这说明空头市场得到确认。
+风险点：不是 “非卖不可”，但要 “保持警惕” 的点。最常见的是 “快慢线上穿 0 轴时不放量”——0 轴是多空分水岭，上穿时需要成交量配合，才能消化前期套牢盘。如果不放量，很可能受阻回落。
+止损点：“君子不立危墙之下”，当买入后不及预期，MACD 跌破 0 轴进入空头市场时，必须止损。比如买入后，DIF 和 DEA 从 0 轴上方跌到 0 轴下方，说明趋势反转，这时候不管亏多少，都要及时卖出，避免更大损失。]]></description>
+      <itunes:duration>15:29</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-68bfd1d02c82c9dcca78f95b.m4a" length="15031890" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>31 从像素到 K 线：当 CNN 遇上 Transformer，AI 如何重构金融分析逻辑？</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-68babaef5faf3686593020b6</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-68babaef5faf3686593020b6</guid>
+      <pubDate>Fri, 05 Sep 2025 14:30:00 GMT</pubDate>
+      <description><![CDATA[金融市场海量高维度、非线性量价数据中蕴藏投资机会，传统分析方法却力不从心，而 CNN 与 Transformer 结合的模型成为破解数据密码的关键。
+文中先追溯 CNN 的发展，从 1962 年 Hubel 和 Wiesel 的猫脑视觉研究奠定基础，到 1980 年福岛邦彦提出神经认知机，1989 年 LeCun 等人创建 LeNet-5，再到 21 世纪后借 GPU 和大规模数据集迎来爆发，AlexNet、VGG 等架构不断突破。还解析其卷积层、池化层核心结构，以及在金融领域的应用，如股票预测、时间序列识别等。
+接着介绍 Transformer，2017 年 Vaswani 等人提出该模型，以自注意力机制突破 RNN 局限，在 NLP 领域掀起革命，后跨界金融，在市场预测、高频交易等方面发挥作用。
+随后重点阐述东北证券研报提出的 CTTS 模型，因 CNN 擅提局部特征、Transformer 长于抓长期依赖，二者结合可兼顾短期波动与长期趋势。该模型含卷积层、Transformer 编码器层、MLP 层，实战中用 2019 年标普 500 指数成分股日内数据测试，预测准确率高于 ARIMA 等基准策略，高置信度预测表现更优。
+最后提及 AI 金融模型未来探索方向，同时警示模型失效、数据质量、过度拟合等风险，为理解 AI 在金融领域的应用提供全面视角。
+【在这里找到我们】
+wechat：quantfan_100（咨询请加）
+微信公众号：Quantide 量化风云
+哔哩哔哩：Quantide
+小红书：Quantide]]></description>
+      <itunes:duration>18:44</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-68babaef5faf3686593020b6.m4a" length="18188422" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>30 量化求职不迷茫：简历通过率提升500%后，我如何拿到了新锐私募的实习offer？</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-68b863975faf368659e26e41</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-68b863975faf368659e26e41</guid>
+      <pubDate>Wed, 03 Sep 2025 15:53:32 GMT</pubDate>
+      <description><![CDATA[量化岗位竞争激烈，你是否也陷入 “非 985/211 不敢投”“简历石沉大海”“没实习经验 = 找不到实习” 的焦虑循环？
+本期播客邀请到嘉宾Yika —— 从投递 400 + 份量化简历全无果，到经调整后通过率暴涨 500%，最终拿下 20 亿规模私募 offer 的 “逆袭者”。他带着物理 + 金融 + 计算机的复合背景，却曾因身体状况、学历焦虑陷入迷茫，3 个月内从 “量化小白” 到入职私募，踩过的坑、用过的招，全部分享给你。
+我们会拆解 “简历通过率翻倍的核心逻辑”，聊 “零经验如何靠项目 / 课程补短板”，听他讲述 “从躺平到主动破局” 的量化转行路，更有针对 “未毕业 / 待毕业 / 已工作” 人群的定制化建议。无论你是想转量化的学生，还是在求职中碰壁的求职者，都能从他的经历里找到可复用的方法，告别求职迷茫！
+【在这里找到我们】
+wechat：quantfan_100
+微信公众号：Quantide 量化风云
+bilibili：Quantide
+小红书：Quantide]]></description>
+      <itunes:duration>37:32</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-68b863975faf368659e26e41.m4a" length="36423438" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>29 量化风暴眼：市场中性策略的十年危机与进化指南</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-68b5b85e97178f08eec62754</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-68b5b85e97178f08eec62754</guid>
+      <pubDate>Mon, 01 Sep 2025 16:05:23 GMT</pubDate>
+      <description><![CDATA[本期节目以2024年头部机构幻方量化宣布退出市场中性策略为切入点，深度复盘A股该策略的十年浮沉。我们将沿着时间线，从2014年的“风格错配”，到2015年的“股灾双杀”，再到2024年“完美风暴”下的流动性、基差、拥挤度三重共振，为您系统剖析数次关键危机。
+这不仅是一次历史回顾，更是一场关于风险、模型与认知的深度拆解。我们将揭示，量化行业如何在一次次“压力测试”后，完成了从对冲工具、模型内核到风控框架的系统性进化。这不仅是一部策略的进化史，也为投资者理解该策略的风险本质与未来走向，提供了生存指南与深刻洞见。
+【在这里找到我们】
+wechat：quantfan_100
+公众号：Quantide 量化风云
+bilibili：Quantide
+小红书：Quantide]]></description>
+      <itunes:duration>18:50</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-68b5b85e97178f08eec62754.m4a" length="18280512" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>28 当世界都在过七夕，单身汪的“黑天鹅-反脆弱”却在今夜觉醒</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-68b1ed0c97178f08ee55e4da</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-68b1ed0c97178f08ee55e4da</guid>
+      <pubDate>Fri, 29 Aug 2025 18:12:13 GMT</pubDate>
+      <description><![CDATA[这是一个发生在七夕夜的故事，但与浪漫无关。当满城都沉浸在玫瑰与巧克力的甜腻中，我，一个平平无奇的“单身星球居民”，走进电影院，看了一场关于高科技犯罪的电影《捕风追影》。
+我本以为这只是一场普通的消遣，却没想到，影片中那瞬间蒸发的巨额财富、突如其来的暴力冲突，像一颗子弹，精准地击中了我内心深处对于“不确定性”的恐惧。我们努力构建的生活，是否也会像电影情节一样，被一只看不见的“黑天鹅”瞬间颠覆？
+这个疑问，将我引向了思想家塔勒布的智慧世界。在本期播客中，我将从这场一个人的电影开始，与你深入浅出地聊透“黑天鹅”与“反脆弱”这两个足以改变你思维模式的核心概念。你将听到，为什么我们都是“感恩节的火鸡”，以及如何运用神奇的“杠铃策略”，将自己的人生打造成一个能从混乱与压力中获益的“反脆弱”系统。
+【在这⾥找到我们】
+公众号：Quantide 量化⻛云
+⼩红书：Quantide
+哔哩哔哩：Quantide
+wechat：quantfan_100]]></description>
+      <itunes:duration>14:58</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-68b1ed0c97178f08ee55e4da.m4a" length="21730272" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>27 A股狂飙！指数高估or低估？4000点有可能吗？</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-68af0e3f5faf368659b66a20</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-68af0e3f5faf368659b66a20</guid>
+      <pubDate>Wed, 27 Aug 2025 14:05:20 GMT</pubDate>
+      <description><![CDATA[上证指数飙至 3883.56 点创 10 年新高，深证成指、创业板指涨幅超 2%，成交破 3 万亿元，连东方财富的上证 PE 百分位数都因热度溢出显示 NA，乐观情绪拉满。
+去年 9 月我们用 PE 分位数预判 A 股低估，月底果然大涨；如今再用同款方法测 PE，结果又如何呢？
+巴菲特指标计算数值为 88%，超 60%-80% 合理区间，那么问题来了：这能说明A股高估了吗？当前 A 股是真高估，还是虚火？上证到底能不能摸到 4000 点？
+【在这⾥找到我们】
+公众号：Quantide 量化⻛云
+⼩红书：Quantide
+哔哩哔哩：Quantide
+wechat：quantfan_100]]></description>
+      <itunes:duration>12:17</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-68af0e3f5faf368659b66a20.m4a" length="17837763" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>26 A 股那些 “挂了⼜撤” 的单：藏在 30% 撤单⾥的流动性奥秘</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-68ac75a742cc2798e75bef0f</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-68ac75a742cc2798e75bef0f</guid>
+      <pubDate>Mon, 25 Aug 2025 14:47:12 GMT</pubDate>
+      <description><![CDATA[你是否曾因盘⼝ “转瞬即逝的⼤买单” ⽽在⾼位接盘？在 A 股每⽇万亿成交背后，30% 主动撤回的委托订单，正成为机构博弈的 “隐形战场”。本期我们以开源证券 2024 年 1 ⽉的研报《市场微观结构研究系列（22）：订单流系列，撤单⾏为规律初探》为核⼼，教你识别 “虚假挂单” 陷阱，掌握从撤单这类 “隐性数据” 中挖掘超额收益的关键逻辑，揭开 A 股 30% 撤单的流动性奥秘拆解三⼤关键谜题：为何⼩市值股票每 10 单近 5 单会撤，微盘股却呈现反常识撤单规律？尾盘 3 分钟废单占⽐骤升⾄ 25%，背后藏着怎样的 “赌徒博弈”？“三⼩将_TRI”“毒流动性_TOX” 两⼤因⼦如何捕捉撤单信号，实现 43.4% 的多空收益？
+【在这里找到我们】
+微信：quantfan_100
+微信公众号：Quantide 量化风云
+小红书：Quantide
+bilibili：Quantide]]></description>
+      <itunes:duration>15:25</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-68ac75a742cc2798e75bef0f.m4a" length="22379676" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>25 量化简史：从量化投资的前世今⽣中，看中国量化如何破局⽣⻓</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-68a87ac9293471fed4fa061b</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-68a87ac9293471fed4fa061b</guid>
+      <pubDate>Fri, 22 Aug 2025 14:15:44 GMT</pubDate>
+      <description><![CDATA[2009 年，当巴克莱旗下的BGI 被⻉莱德收购的消息从旧⾦⼭传到华尔街时，谁也没预料到，这场看似只是跨国⾦融巨头间的资本交易，会给远在太平洋彼岸的中国资本市场，带来⼀场 “量化启蒙” 的春⾬？
+中国量化发展史历经四阶段演进：
+1.0 时代（2002-2010）公募摸索起步，受制于交易制度难展拳脚；
+2.0 时代（2010-2015）随融资融券、股指期货落地，α 策略、量化对冲等模式爆发，公募与私募形成差异化路径；
+中间虽经 2014 年 α ⿊天鹅、2015 年股灾、⼯具受限等考验，却也筛选出具备因⼦挖掘能⼒与⻛险控制体系的头部机构。
+如今进⼊ 4.0 时代，AI 技术重构投研体系，⼤数据与衍⽣品⼯具扩容，量化在公募占⽐不⾜ 5% 的现状下，正迎来策略精细化与规模突破的新窗⼝。
+【在这⾥找到我们】
+公众号：Quantide 量化⻛云
+⼩红书：Quantide
+哔哩哔哩：Quantide
+wechat：quantfan_100]]></description>
+      <itunes:duration>16:34</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-68a87ac9293471fed4fa061b.m4a" length="16089660" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>24 如何利用alpha评估基⾦经理的赚钱能力</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-68a5eb8d42cc2798e7950c89</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-68a5eb8d42cc2798e7950c89</guid>
+      <pubDate>Wed, 20 Aug 2025 15:46:42 GMT</pubDate>
+      <description><![CDATA[想搞懂基⾦经理的 Alpha 收益从何⽽来？关键要理清 MPT、CAPM 与 Alpha/Beta 策略的逻辑关系！
+本期播客结合清华⼤学五道⼝⾦融学院18年的基⾦研究报告，先拆解系统⻛险与⾮系统⻛险的核⼼差异，再串联 MPT （现代资产组合理论）的⻛险分散逻辑、CAPM （资本资产定价模型）的收益定价机制，最终落地到 Alpha 主动策略与 Beta 被动策略的实战应⽤，帮你搞懂专业机构如何⽤这套逻辑评估基⾦经理能⼒，⽆论专业⼈⼠还是投资⼩⽩，都能掌握基⾦投资的底层逻辑。
+【本期播客重点笔记】
+一、投资风险分类
+（一）系统风险（可补偿风险）
+定义：市场共性风险，无法通过分散消除
+典型案例：大盘暴跌、经济周期波动、政策重大调整、利率汇率变动
+核心特点：所有市场参与者均需承担，与市场整体绑定
+（二）非系统风险（不可补偿风险）
+定义：单个资产 / 行业独有风险，可通过分散消除
+典型案例：公司业绩爆雷、个股黑天鹅事件、行业政策局部调整、基金经理变更
+核心特点：仅影响特定标的，与市场整体无直接关联
+二、风险与收益的核心逻辑：风险可补偿性
+（一）风险可补偿性（对应系统风险）
+核心规则：承担的风险需获得对应收益补偿，仅系统风险符合该规则
+收益形式：Beta 收益（市场对系统风险的固有补偿）
+理论支撑：CAPM（资本资产定价模型）
+（二）风险不可补偿性（对应非系统风险）
+核心规则：风险可通过分散化消除，故无额外收益补偿
+理论支撑：MPT（现代投资组合理论）
+实践逻辑：非系统风险可通过资产配置对冲，承担后无法获得超额收益
+三、核心理论：MPT 与 CAPM 的协同作用
+（一）MPT（现代投资组合理论）
+核心目标：通过分散持仓消除非系统风险
+实现逻辑：利用 “资产收益相关性”，搭配不同关联度的资产（如股票 + 债券、消费 + 科技）
+最终结果：非系统风险大幅降低，剩余无法消除的风险为 “系统风险”
+局限性：仅解决 “非系统风险消除”，未回答 “系统风险的收益补偿” 问题
+（二）CAPM（资本资产定价模型）
+核心目标：量化系统风险与收益补偿的对应关系
+核心工具：Beta（衡量资产对系统风险的暴露程度）
+Beta=1：资产收益波动与大盘一致
+Beta>1：资产波动大于大盘（如成长股）
+Beta<1：资产波动小于大盘（如防御性蓝筹）
+收益拆分：将投资收益分为 “Beta 收益” 与 “Alpha 收益”
+作用：填补 MPT 空白，明确 “承担系统风险应得的收益补偿”
+四、投资收益分类（基于 CAPM）
+（一）Beta 收益
+收益性质：系统风险补偿收益（市场基础收益）
+收益来源：承担市场系统风险，与市场整体表现强相关
+获取逻辑：无需主动投资能力，通过跟踪市场（如指数基金）即可获取
+特点：收益稳定性依赖市场，波动与系统风险同步
+（二）Alpha 收益
+收益性质：超额收益（主动投资能力收益）
+收益来源：通过选股、择时、行业配置等主动策略获得
+计算逻辑：实际收益 - CAPM 计算的 “期望收益（含 Beta 收益）”
+特点：与市场无关，反映投资经理的主动管理能力（正 Alpha 为超额收益，负 Alpha 为收益不及预期）
+【在这⾥找到我们】
+公众号：Quantide 量化⻛云
+⼩红书：Quantide
+哔哩哔哩：Quantide
+wechat：quantfan_100（课程咨询请加）]]></description>
+      <itunes:duration>14:23</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-68a5eb8d42cc2798e7950c89.m4a" length="13963971" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>23 普通人也能用的超强RSRS择时指标</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-68a33099293471fed43ff606</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-68a33099293471fed43ff606</guid>
+      <pubDate>Mon, 18 Aug 2025 13:55:17 GMT</pubDate>
+      <description><![CDATA[你用布林带、均线判断支撑阻力时，是不是总遇 “假突破”？买入就回调、卖出就反弹，震荡市频繁交易还亏成本？这都是传统指标 “盯固定阈值” 的滞后性在坑人！
+本期播客拆解光大证券 2017 年推出的 RSRS 指标（阻力支撑相对强度），它偏偏不纠结支撑阻力具体点位，专抓 “相对强度变化”—— 靠每日最高价（当日阻力）、最低价（当日支撑）量化市场预期，再用线性回归算 β 值、标准分优化信号，让判断跨牛熊都精准。
+看数据就懂有多能打：沪深 300 回测 12 年，RSRS 标准分策略总收益 1337%（同期指数仅 350%），震荡市也能稳涨；虽曾在 2008 年熊市误判，但加 20 日均线过滤后，最大回撤直接砍半，在上证 50、中证 500 上照样有效。
+【在这里找到我们】
+微信公众号：Quantide 量化风云
+小红书：Quantide
+bilibili：Quantide
+wechat：quantfan_100]]></description>
+      <itunes:duration>18:40</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-68a33099293471fed43ff606.m4a" length="18126678" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>22 《跟着亿万学金融》第三期：量化⾯试三连败——拼不出的盒⼦，藏着 3 个淘汰密码</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-689f571142cc2798e7c714df</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-689f571142cc2798e7c714df</guid>
+      <pubDate>Fri, 15 Aug 2025 15:52:10 GMT</pubDate>
+      <description><![CDATA[为何能开发模仿顶尖交易者交易特性模型的⾯试者被直接淘汰？⾃认 “天才” 却态度傲慢的候选⼈为何成职场⼤忌？背景亮眼的 NASA 科学家⼜因何栽在 “诚实度” 上？本期播客围绕《亿万》第三季中三场量化交易员⾯试展开，拆解剧情背后的⾏业逻辑与招聘真相。⽆论你是想⼊⾏量化的应届⽣，还是关注⾦融科技的从业者，都能从这场 “⾯试复盘” 中，读懂量化圈对 “突破认知、抗压协作、坚守底线” 的硬核要求，以及 “⼯具不会取代⼈，⽽是让⼈进化” 的⾏业真相。
+【在这里找到我们】
+wechat：quantfan_100
+小红书：Quantide
+bilibili：Quantide
+微信公众号：Quantide 量化风云]]></description>
+      <itunes:duration>21:41</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-689f571142cc2798e7c714df.m4a" length="21054465" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>21 量化交易入门：从认知到实操的完整指南</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-689cbd72759c1ff652ca8b38</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-689cbd72759c1ff652ca8b38</guid>
+      <pubDate>Wed, 13 Aug 2025 16:40:45 GMT</pubDate>
+      <description><![CDATA[想了解量化交易却不知从何入手？本期播客专为好奇者解答：量化不只是 “用算法炒股”，而是用数学模型和程序制定策略的系统交易。我们对比主观交易与量化交易的核心区别 —— 看决策依赖系统还是人为判断；拆解量化的 “生命线”：数据有多重要？从哪里获取？如何保证数据质量？
+接着解析主流策略类型：趋势跟随、均值回复等理论驱动型策略的逻辑与实操；详解策略构建四步走：提炼逻辑、定义信号、完善规则、设定参数；介绍量化框架的核心组件，以及零代码工具如何帮新手入门。
+最后分享普通人的入门路径：从 Python 和统计学基础，到进阶机器学习；揭秘量化行业的高门槛与 “反常识” 真相。听完这期，你将对量化有清晰框架认知，甚至能迈出写第一行策略代码的第一步。
+【在这里找到我们】
+公众号：Quantide量化风云
+小红书：Quantide
+bilibili：Quantide
+wechat：quantfan_100(咨询请加)
+【Quantide Research Platform介绍】
+你读过很多研报和论文，最终却感觉一无所获:因为作者没有披露代码和数据，你也无法知道文章的观点是对是错。
+在匡醍（Quantide），我们只发布可运行的文章!为此我们构建了一个研究平台，购买了商用数据，并且将文章以notebook格式发布到这个平台上。这些notebook都可以运行，而且无论运行多少次，谁来运行，结论都将保持一致。只有这样的文章，才是可复现的文章，才值得你花时间去读。
+如果只能在我们平台复现还不够，您必须能把它『搬』回家，在您本地也可以运行。
+所以，在这个平台，我们只使用这些数据:
+1.2005年到2023年底的日线数据。您可以通过 tushare普通账号下载。
+2.其它高级数据:在平台里，我们提供了一个 Tushare高级账号供您使用。如果您要在本地使用同样的数据，只需要一年花500元订阅Tushare即可。相信这个成本是可以承担的。（详情请加wechat了解）
+【我们的课程】
+我们目前有三门课程，分别是《量化24课》、《因子分析与机器学习策略》、《量化人的Numpy和Pandas》
+《量化24课》面向打算进入量化领域的学生、程序员和正在从事主观交易的机构投资者和个人投资者，涵盖了量化交易全流程（数据获取、策略初识、量化分析方法和技术、高级数据可视化、回测和回测框架、实盘接口等），学完本课后，您将会对量化交易有全面和系统的了解。
+《因子分析与机器学习策略》属于后续学习课程，面向专业的量化交易员或打算向这个方向转岗求职或决心以专业、严谨的态度探索量化研究饿学习者。如果你已经有了一定的量化经验，目前主要关注策略研发，就可以直接报因子课。
+《量化人的Numpy和Pandas》紧扣量化场景来介绍 Numpy 和 Pandas 是这门课的一大特点。我们通过分析重要的、流行度较高的量化库源码，找出其中使用 numpy 和 pandas 的地方，再进行归类的提炼，并结合一些量化社区中常问的相关问题来进行课程编排，确保既系统讲解这两个重要的库，又保证学员在学习后，能立即将学习到的方法与技巧运用到工作中，迅速提高自己的生产力。]]></description>
+      <itunes:duration>19:54</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-689cbd72759c1ff652ca8b38.m4a" length="19321815" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>20 LLT低延迟趋势线：破解短线择时的技术密码</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-6899ff1a20a2906a4d0713f4</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-6899ff1a20a2906a4d0713f4</guid>
+      <pubDate>Mon, 11 Aug 2025 14:34:20 GMT</pubDate>
+      <description><![CDATA[在股票交易中，如何精准把握趋势、减少滞后性一直是投资者的难题。传统移动平均线（MA）虽常用，却陷入 “平滑性与延迟性” 的矛盾。而低延迟趋势线（LLT）的出现，为短线择时提供了新思路。本播客将深入解读 LLT 的构造原理，对比其与 MA、EMA （指数移动平均线）的核心差异，分析它在指数和 ETF 交易中的实战效果，揭示其 “低延迟、高稳定性” 的优势。无论你是技术分析爱好者还是资深交易者，都能从中找到提升择时效率的关键方法，读懂趋势跟踪的底层逻辑。
+【在这里找到我们】
+微信公众号：Quantide 量化风云
+小红书：Quantide
+bilibili：Quantide、宽粉
+wechat：quantfan_100]]></description>
+      <itunes:duration>15:52</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-6899ff1a20a2906a4d0713f4.m4a" length="15401002" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>19 股改对量化数据处理有啥影响？回测时间是否越长越好？</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-6893352c638b015879433bb6</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-6893352c638b015879433bb6</guid>
+      <pubDate>Wed, 06 Aug 2025 15:00:00 GMT</pubDate>
+      <description><![CDATA[股权分置改革曾重塑中国股市的根基，却给量化交易埋下 “数据陷阱”—— 老数据里的流通股、市值算法，放到全流通时代还能用吗？有人说回测就得拉满十年数据才靠谱，可股改前后的市场早不是一回事，该追求越长越全的历史数据，还是警惕制度变革造成的 “数据断层”？
+【在这里找到我们】
+公众号：Quantide 量化风云
+小红书：Quantide
+哔哩哔哩：Quantide
+wechat：quantfan_100（咨询请加）]]></description>
+      <itunes:duration>14:31</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-6893352c638b015879433bb6.m4a" length="14088321" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>18 A股魔咒与日历效应：法定砸盘日等说法真是玄学吗？</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-689096b88e06fe8de7444eda</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-689096b88e06fe8de7444eda</guid>
+      <pubDate>Mon, 04 Aug 2025 11:35:47 GMT</pubDate>
+      <description><![CDATA[本期聚焦 A 股那些神秘的 “魔咒” 与背后的市场逻辑！419 魔咒为何让股民闻之色变？招商证券策略会为何成了市场 “风向标”？“法定砸盘日” 又藏着哪些资金流动的秘密？
+从 4 月 19 日的暴跌规律，到招商策略会的 “反向预言”，再到节假日、季度末的市场异动，这些被股民津津乐道的现象，究竟是玄学还是有迹可循？节目深入拆解背后的业绩披露、资金面松紧、投资者心理等驱动因素，更延伸解读日历效应这一市场异象 —— 从 “五穷六绝七翻身” 到全年走势规律，结合国海证券研报，探讨如何理性看待这些现象，甚至转化为投资参考。
+拒绝迷信，剖析本质！想知道如何从魔咒中洞察市场逻辑？快来收听本期内容，更有研报策略、量化工具等超值会员福利等你解锁！
+【在这里找到我们】
+公众号：Quantide 量化风云
+小红书：Quantide
+哔哩哔哩：Quantide
+wechat：quantfan_100（咨询请加）]]></description>
+      <itunes:duration>11:54</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-689096b88e06fe8de7444eda.m4a" length="11549230" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>17《跟着亿万学金融》第二期：「做多」转「做空」，Axe 如何识破收购骗局？</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-688cc851edf3fa32d5a6efe1</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-688cc851edf3fa32d5a6efe1</guid>
+      <pubDate>Fri, 01 Aug 2025 14:20:21 GMT</pubDate>
+      <description><![CDATA[本期《跟着亿万学金融》聚焦《亿万》第一季第一集短短 2 分钟的关键剧情，拆解一场从 “做多” 到 “做空” 的惊人反转。基金经理 Danzig 发现电阳 41 美元收购鲁姆瑟姆的消息，股价仅 35 美元，预判两周内涨 17%，计划买入 200 万股成为主力资金做多。然而，当 “Axe 听到斯科特・卡兹维兹将任新董事长” 这一信息后，局势骤变。
+Axe 凭借对卡兹维兹的了解 —— 其控股电阳、暗持鲁姆瑟姆 19.3% 股份，结合周四午餐时间美林证券的隐秘大宗交易，识破收购实为 “诱多出货” 的骗局：卡兹维兹正借收购消息掩护，通过大宗交易悄悄撤离。最终，Axe 果断转向做空，精准预判股价跌至 32 美元，狂赚 1800 万。
+我们将深入解析 “大宗交易” 等金融概念，拆解 Axe 从信息碎片中看透本质的推理逻辑，揭示金融市场中 “表象利好” 与 “资本真相” 的博弈。跟着剧情学分析，你也能 get 大佬级市场洞察力！
+【在这里找到我们】
+公众号：Quantide 量化风云
+小红书：Quantide
+哔哩哔哩：Quantide
+wechat:quantfan_100
+【视频台词】
+波比 有个好机会 我们准备下手
+Bobby, we are ready to roll on something sweet.
+我想你一定有兴趣参一脚
+I think you‘ll want to piggyback.
+什么情况
+What do you got?
+鲁姆瑟姆能源被电阳收购
+Lumetherm Power getting bought by Electric Sun.
+价格为41美元 股票交易价格为35美元
+Price is $41. Stock’s trading at $35.
+我们预期交易完成后的两周内
+We‘re looking at a 17% bump
+股价将上涨17%
+in two weeks when the deal closes.
+按年计算 就是442美元
+Annualized, that‘s $442...
+据我估算
+I‘d love to size up.
+买两百万股就能成为主力资金
+Maybe you buy 2 million shares for the main fund.
+- 听起来没什么问题 -很好
+- Sounds about right. - Great.
+盛传斯科特·卡兹维兹是新任董事长
+Scott Kazawitz‘s name is being floated as the new chairman.
+卡兹维兹
+Kazawitz.
+这是新信息
+That‘s a new piece of information.
+你花钱聘我不就是为这个
+Well, that‘s what you pay me for.
+谁说这次交易快结束了
+Who said this deal is gonna close?
+本今天早上说的
+Ben said it would this morning.
+我吗 大家都这么说
+Me? Everyone‘s saying it.
+这谁
+Who is this?
+我新请的分析师
+My new analyst.
+我们会雇用你 你一定是个天才
+Well, if we hired you, you must be a genius.
+耶鲁毕业
+Yale?
+斯坦福 然后去了沃顿商学院
+Stanford. Then Wharton.
+好 斯坦福-沃顿高材生
+Okay, Stanford-Wharton.
+卡兹维兹控股电阳
+Electric Sun is controlled by Kazawitz.
+他也持有19.3%的鲁姆瑟姆股份
+He also owns 19.3% of Lumetherm
+因为他和南方风能利害攸关才偷偷拿到的
+backdoored through his stake in Southern Wind.
+你知道上周四美林的那笔大宗交易吗
+You see that block trade last Thursday come out of Merrill?
+美国证券公司
+知道 那是富塞视
+Yeah. That was Fortress
+想在并购前把资金短缺的部分套现
+cashing out their shorts before the merger.
+不是吗
+Wasn‘t it?
+交易是在12:52进行的 那是午餐时间
+Trade was at 12:52, when everyone was at lunch,
+也就意味着他们不想被他人知道
+which tells me they wanted it to be missed.
+可你们注意到了 有点本事
+You guys caught it, which is something, I guess.
+但你们看待这个事情的方向不对
+But you‘re looking at it backward.
+电阳出的价是为了暂时支持鲁姆瑟姆
+Electric Sun‘s offer was just a ploy
+而耍的花招
+to temporarily prop up Lumetherm.
+典型的科兹维兹式背弃输家手段 他很无情
+Typical Kazawitz play to bail on a loser. He‘s an animal.
+那笔大宗交易让科兹维兹摆脱南方风能
+The block trade was Kazawitz getting out of Southern Wind,
+摆脱鲁姆瑟姆
+getting out of Lumetherm.
+他操控全局 现已置身事外
+He rode the story, now he‘s out,
+这意味着你得出来
+which means you need to be out.
+实际上 要卖空
+In fact, short.
+股价将跌至32美元 谈判破裂后还会变
+It‘ll slide to $32 and change after word breaks.
+这一手真漂亮 阿克斯
+That‘s a good catch, Axe.
+我的胆固醇够高了
+My cholesterol‘s high enough.
+别说这些腻歪我 丹泽 学聪明点
+Don‘t butter my ass, Danzig. Just get smarter.
+你对手头上的信息解读得不错
+Your read was good with the information you had.
+你还是新人 会明白的
+You‘re new. You‘ll figure it out.
+否则就给我走人
+Or you‘ll be gone.
+老天爷啊
+Jesus Christ.
+对啊 他念的是霍夫斯特拉大学]]></description>
+      <itunes:duration>16:24</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-688cc851edf3fa32d5a6efe1.m4a" length="15924492" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>16 一年翻倍？小市值因子为什么在A股表现如此显著？</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-6889bd618e06fe8de76ade3c</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-6889bd618e06fe8de76ade3c</guid>
+      <pubDate>Wed, 30 Jul 2025 15:00:00 GMT</pubDate>
+      <description><![CDATA[近一年小市值股票组合年化收益飙至 90.62%，近乎翻倍！这惊人表现背后，小市值因子有何魔力？​
+本期播客带你探秘：从学术发现到 A 股跌宕史，小市值因子时强时弱有何规律？注册制、退市制等制度如何为其 “添柴”？又该如何把握它的有效时机？聚宽数据佐证，案例生动解析，严谨又有趣，带你看透小市值因子在 A 股的 “狂飙” 密码！
+【在这里找到我们】
+公众号：Quantide 量化风云
+小红书：Quantide
+哔哩哔哩：Quantide]]></description>
+      <itunes:duration>15:29</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-6889bd618e06fe8de76ade3c.m4a" length="15039728" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>15 财务附注里的投资密码 —— 藏在财报细节里的 Alpha 机会</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-688756f08e06fe8de71a48d3</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-688756f08e06fe8de71a48d3</guid>
+      <pubDate>Mon, 28 Jul 2025 15:00:00 GMT</pubDate>
+      <description><![CDATA[在投资中，细节往往决定成败，正如电影《F1: 狂飙飞车》凭借对车库、维修区等细节的极致还原，成就了真实刺激的观感。研报中提到的财务附注，就像财报里的 “隐藏细节”，虽常被忽视，却藏着影响投资判断的关键信息。
+研报中，兴业证券团队通过构建包含 678 个指标的数据库，从财务附注中挖掘出静态因子与动态因子两类核心选股指标。静态因子聚焦 “某一时点的结构占比”，如货币资金中境外资金占比、固定资产中机器设备占比等，反映企业当前财务结构的合理性；动态因子则关注 “结构占比的变动趋势”，如存货中产成品占比的同比变化、应收账款坏账占比的上升幅度等，捕捉企业财务状况的潜在变化。
+二者结合形成的 “财务附注结构质量因子”，在 2015-2024 年回测中展现出 3.3% 的年化超额收益，且与其他因子相关性低，具备独特参考价值。此外，研报还提到 “发布效应”：企业是否披露某些指标本身就是信号，例如披露坏账准备的公司，后续更可能出现负向超额收益。对于普通投资者，关注财务附注中的细分结构、特殊指标及披露行为，可挖掘被忽略的投资机会。如需研报原文或更多量化资料，可关注相关平台获取详细内容。
+【在这里找到我们】
+公众号：Quantide 量化风云
+小红书：Quantide
+哔哩哔哩：Quantide]]></description>
+      <itunes:duration>13:46</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-688756f08e06fe8de71a48d3.m4a" length="13369023" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>14 《跟着亿万学金融》第一期：华尔街对冲基金、多空博弈与真实大佬原型</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-68838fe0a9dec925002c962b</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-68838fe0a9dec925002c962b</guid>
+      <pubDate>Fri, 25 Jul 2025 14:14:28 GMT</pubDate>
+      <description><![CDATA[追剧涨知识 —— 《跟着亿万学金融》第一期来啦！这部被金融圈称为 “职场纪录片” 的《亿万》，藏着华尔街最真实的刀光剑影。
+本期我们深扒第一季核心冲突：对冲基金大佬鲍比与 “华尔街警察” 查克的顶级猫鼠游戏，揭秘鲍比为何是三位真实金融巨鳄（Steve Cohen、Carl Icahn、Bill Ackman）的合体
+从内幕交易风波到激进逼宫操作，剧情竟与现实大佬神同步！
+不管你是量化达人还是金融小白，都能 get 硬核知识：对冲基金和私募有啥区别？做多、做空、轧空到底怎么玩？
+做市商为啥是市场 “隐形中间商”？我们用剧情讲透术语，用原型故事还原金融圈生存法则。
+追剧涨知识，轻松听懂华尔街的赚钱套路与风险陷阱，快来订阅收听吧！
+【在这里找到我们】
+公众号：Quantide 量化风云
+小红书：Quantide
+哔哩哔哩：Quantide]]></description>
+      <itunes:duration>20:03</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-68838fe0a9dec925002c962b.m4a" length="19462950" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>13 Quantstats-Reloaded：原作者失联8个月，我们接手维护后，他突然回来了</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-6880d488a9dec92500ccb7bf</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-6880d488a9dec92500ccb7bf</guid>
+      <pubDate>Wed, 23 Jul 2025 12:26:39 GMT</pubDate>
+      <description><![CDATA[想知道股票、基金策略好不好？QuantStats 这款量化圈 “策略体检仪” 能一键算出夏普比率、最大回撤等核心指标。但它曾因作者停更 8 个月陷入停滞，Python 3.12 及以上版本兼容崩坏、bug 堆积。我们推出 QuantStats-reloaded 救场后，原作者突然回归连发 5 版！本期播客揭秘这款工具如何帮你评估投资策略，聊聊开源维护的故事，无论你是量化玩家还是普通投资者，都能听懂量化分析的门道～
+【在这里找到我们】
+公众号：Quantide 量化风云
+小红书：Quantide
+哔哩哔哩：Quantide
+wechat：quantfans_99]]></description>
+      <itunes:duration>15:17</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-6880d488a9dec92500ccb7bf.m4a" length="14833165" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>12 量化数据全景：从财报到另类数据的淘金术</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-687e39c3a9dec925006e70bf</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-687e39c3a9dec925006e70bf</guid>
+      <pubDate>Mon, 21 Jul 2025 13:09:59 GMT</pubDate>
+      <description><![CDATA[想搞懂量化投资的 “数据密码”？这期播客带你一网打尽！从财报里的基本面数据（PE、PB 因子），到技术派看重的 OHLCV 数据、RSI 等指标；从反映行业差异的行业因子、影响全局的宏观经济数据，到高频交易依赖的行情数据，再到藏着情绪密码的另类数据（社交媒体、卫星图像等），全类型数据拆解 + 实战案例（如小米股价波动背后的舆论影响），帮你看透数据如何驱动量化策略。更有实用工具包指路，让你从数据小白进阶为量化达人～]]></description>
+      <itunes:duration>12:10</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-687e39c3a9dec925006e70bf.m4a" length="11809469" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>11 从澳洲留学到量化圈：三位ANU校友的量化金融之路</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-6878a4e0a12f9ff06a9c4599</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-6878a4e0a12f9ff06a9c4599</guid>
+      <pubDate>Thu, 17 Jul 2025 13:00:00 GMT</pubDate>
+      <description><![CDATA[在这期特别的播客中，我们迎来了三位神秘嘉宾——他们都曾在澳洲留学，且巧合地都是澳大利亚国立大学的校友。从头部券商的量化研究员Freddy，到牛津大学的物理学者Yi，再到仍在ANU求学的小胡，三人虽然背景各异，却都在量化金融的道路上找到了属于自己的方向。
+节目中，我们深入探讨了澳洲独特的学术环境——从"宽进严出"的教育理念到翻转课堂的创新模式，从500人的大课堂到最后仅剩10人的高等概率论课程。三位嘉宾分享了他们的量化启蒙故事：有人因母亲的前瞻眼光而接触《宽客人生》，有人在悉尼海港边思考金融世界的奥秘，有人从管理学背景跨界转向深度学习。
+我们还聊到了量化从业者必备的技能组合——Python编程、数学基础、统计学应用，以及如何在AI时代保持学习的敬畏之心。从费曼的量子力学名言到Black-Scholes模型的现实局限，从CQF的高昂学费到开源工具Quantstats的实用价值，节目为听众提供了丰富的学习资源和职业规划建议。
+最后，我们展望了AI在量化领域的应用前景，探讨了大模型与传统机器学习的差异，以及它们如何重塑量化投资的未来格局。这是一期干货满满的澳洲专场，无论你是量化新手还是行业老兵，都能从中获得启发。]]></description>
+      <itunes:duration>54:11</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-6878a4e0a12f9ff06a9c4599.m4a" length="52589619" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>10 让这束光照进股市：整数关口的物理密码</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-68761c6060f8f77d40a0ff62</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-68761c6060f8f77d40a0ff62</guid>
+      <pubDate>Tue, 15 Jul 2025 13:30:00 GMT</pubDate>
+      <description><![CDATA[一个看似荒诞的问题正在颠覆我们对市场的认知：为什么物理学的光折射定律能够预测股价走势？这一切要从1932年的一个发现说起——研究人员注意到3.99美元在消费者心中远比4.00美元便宜，这种"左数效应"至今仍在影响着我们的决策。
+但真正的悬念在股市中上演。当这种心理偏差遇上证券交易，就产生了神秘的"整数关口压力"。A股的3000点为何成为万年不破的魔咒？为什么交易者总是偏爱整数价格？答案比你想象的更加复杂。
+最令人匪夷所思的是，布加勒斯特经济研究院的学者Mihail Dumitru Sacala竟然将股价突破比作光线穿越不同介质！他用入射角、折射率、临界角等物理概念构建了一套预测模型：当股价"入射角"过大时会发生"全反射"——也就是我们常见的假突破；而当角度合适时，股价会"折射"进入新的价格区间。
+这套看似天马行空的理论背后，隐藏着量化投资的终极秘密：跨学科思维。芝加哥大学的研究显示，仅仅利用左数效应进行定价优化，Lyft每年就能增加1.6亿美元利润。当物理学遇上心理学，当光学定律遇上市场规律，下一个alpha或许就藏在这些意想不到的交叉点中...]]></description>
+      <itunes:duration>14:29</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-68761c6060f8f77d40a0ff62.m4a" length="14059321" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>09 经济周期解密：藏在数据里的齿轮</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-6874f72d93fd2d72b8244264</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-6874f72d93fd2d72b8244264</guid>
+      <pubDate>Mon, 14 Jul 2025 12:28:48 GMT</pubDate>
+      <description><![CDATA[经济周期真的有规律可循吗？华泰证券金工团队用硬核数据告诉你答案！从 42 个月的基钦周期，到 100 个月的朱格拉周期，再到 200 个月的库兹涅茨周期，这些藏在经济数据里的 “隐形齿轮”，如何驱动资产价格轮动？
+报告通过频谱分析、小波变换等量化工具，验证了全球金融经济系统存在稳定周期，就像大自然的四季更迭。更有趣的是，A 股短期牛熊由基钦周期主导，板块轮动暗藏 “消费→成长→价值→周期” 的密码。
+想知道如何用 “宏观 + 中观 + 微观” 框架捕捉周期机会？来听这场严谨又烧脑的周期探秘，让数据告诉你：跟着周期节奏投资，原来这么有章法！]]></description>
+      <itunes:duration>14:27</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-6874f72d93fd2d72b8244264.m4a" length="14027025" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>08 机构散户交易识别：算法指纹与动量反转</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-687109c260f8f77d4008da69</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-687109c260f8f77d4008da69</guid>
+      <pubDate>Fri, 11 Jul 2025 12:57:36 GMT</pubDate>
+      <description><![CDATA[一场没有硝烟的金融侦探战正在上演！当股价剧烈波动时，到底是谁在幕后操盘？国泰君安祭出"傅里叶变换"这一信号处理神器，从海量高频数据中捕捉机构算法交易的独特"指纹"——那些规律性的高频峰值，就像DNA一样暴露了机构的真实身份。与此同时，东吴证券另辟蹊径，按交易金额将市场参与者分为四大阵营，惊人发现：散户与机构的占比竟能完全颠覆传统动量因子的表现！
+更令人震惊的是，当机构大单密集出现时，股价往往面临反转危机；而散户主导的市场，动量效应却异常强劲。这种"反常识"的发现，让传统的"强者恒强"理论在A股市场彻底失效。基于这一突破，东吴证券构建的新动量因子年化收益高达23.23%，月度胜率超72%，远超传统因子表现。
+但这场"交易者身份识别"的军备竞赛才刚刚开始。当算法越来越聪明，当机构开始伪装成散户，当市场结构不断演化，这些"指纹识别"技术还能奏效多久？在这场永不停歇的博弈中，谁将笑到最后？答案可能比你想象的更加复杂和惊人...]]></description>
+      <itunes:duration>12:40</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-687109c260f8f77d4008da69.m4a" length="12304541" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>07 量化新变局：高频变高危</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-686fbbae60f8f77d40dd3022</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-686fbbae60f8f77d40dd3022</guid>
+      <pubDate>Thu, 10 Jul 2025 13:10:32 GMT</pubDate>
+      <description><![CDATA[每秒300笔交易就是高频？这条红线让高频量化巨头们慌了神！从纳秒级军备竞赛到"减速带"反击，从7000万美金罚单到印度市场被禁，高频交易这个"市场坏孩子"终于要被关进笼子了？但真相可能没那么简单——当速度不再是王道，量化巨头们的下一步棋会怎么走？散户真的能从中受益，还是会面临更隐蔽的"收割"？]]></description>
+      <itunes:duration>11:15</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-686fbbae60f8f77d40dd3022.m4a" length="10931017" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>06 UBL因子：工具之困与意外发现</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-686e5f7c93fd2d72b85ae75c</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-686e5f7c93fd2d72b85ae75c</guid>
+      <pubDate>Wed, 09 Jul 2025 12:34:09 GMT</pubDate>
+      <description><![CDATA[本期播客揭示了量化研究中的两大戏剧性冲突。首先是工具之困：当Aaron尝试用Alphalens验证UBL因子时遭遇挫折，因为这个行业标准工具无法处理月度因子数据。面对这一障碍，他开发了Moonshot库，专门解决月度因子回测问题。
+更引人深思的是认知之困：复现结果显示威廉下影线因子与传统经验相悖——下影线均值越小，后市上涨概率反而越高。这一反直觉发现挑战了"长下影线代表买气强"的传统观点，揭示了主观记忆与统计规律之间的鸿沟。
+UBL因子不仅成功复现了研报结论，实际表现甚至超越原研报。这背后隐藏着量化研究的深层思考：我们的交易直觉可能只记住了少数印象深刻的案例，而忽略了大量平凡却统计显著的数据点。
+这期播客不仅展示了从理论到实践的完整链条，更揭示了量化投资的核心魅力：用数据和逻辑验证直觉，发现隐藏在市场噪音中的真正规律。]]></description>
+      <itunes:duration>12:43</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-686e5f7c93fd2d72b85ae75c.m4a" length="12343301" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>05 水晶球实验揭秘：为什么量化交易比主观投资更能控制风险</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-686d1e3a60f8f77d407d8bf6</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-686d1e3a60f8f77d407d8bf6</guid>
+      <pubDate>Tue, 08 Jul 2025 13:34:35 GMT</pubDate>
+      <description><![CDATA[想象一下，如果你能提前24小时知道明天的财经新闻，你会成为投资之神吗？维克托·哈加尼的"水晶球实验"给出了令人震惊的答案：100多个受过金融训练的年轻人，即使拥有"预知未来"的优势，仍有一半人赔钱，六分之一直接爆仓！这个残酷的现实揭示了主观投资的致命缺陷。
+更令人深思的是，量化交易看似能解决这个问题，但为何又有"回测买地球，实盘亏成狗"的魔咒？当Aaron分享自己两次"乌龙指"的惨痛经历时，我们发现人性的弱点如何在关键时刻背叛理性。而Jane Street这样的量化巨头，竟然因为资金容量限制而被迫冒险操纵市场，这背后隐藏着怎样的行业困境？小资金投资者是否真的拥有意想不到的优势？]]></description>
+      <itunes:duration>10:12</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-686d1e3a60f8f77d407d8bf6.m4a" length="9912344" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>『量化好声音4』房间里的大象：Alpha衰减下的量化巨头困局</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-686bab6c60f8f77d40494958</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-686bab6c60f8f77d40494958</guid>
+      <pubDate>Mon, 07 Jul 2025 11:15:11 GMT</pubDate>
+      <description><![CDATA[今天我们要聊一个非常有意思的话题——简街这家量化交易巨头最近在印度市场被指控操纵指数的事件。
+Jane Street被印度监管部门处罚，引发热议。Jane Street到底是靠什么策略在印度市场上赚得盆满钵满，又为何引来监管处罚？坐拥全球最优秀的人才，不卷算法，甘愿冒市场操纵的风险，背后的缘由何在？]]></description>
+      <itunes:duration>10:48</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-686bab6c60f8f77d40494958.m4a" length="10495186" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>「量化好声音03」Github爆火8.9K星！TradingAgents让AI组团炒股，年化收益提升30%</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-6867511d60f8f77d40c790ce</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-6867511d60f8f77d40c790ce</guid>
+      <pubDate>Fri, 04 Jul 2025 03:58:12 GMT</pubDate>
+      <description><![CDATA[量化好声音，睡前听一听！
+hello大家好！
+欢迎收听今天的量化好声音
+我是Flora
+我是Aaron
+今天我们要来聊一聊一个非常有趣的话题
+如何用大语言模型 来做一个
+多智能体的金融交易框架
+今天我们要介绍一个全网热搜的框架
+叫TradingAgents
+是不是听起来有点兴奋？
+这听起来就很硬核啊
+Trading Agents
+会交易的代理？
+对, Trading Agents
+最近一个月，它很火啊
+在github上新增了7k的赞
+对，我看了一下github的历史
+这个库是今年2月创建的
+但最近一个月势头很猛啊
+看上去是不是实现了什么技术上的突破？
+也可能是因为它现在完全开源了
+这也就解释了为什么最近这么火了
+Aaron，在介绍这个框架之前
+是不是先给大家介绍下
+之前大语言模型在量化交易方面的进展？
+好的
+在这个模型出来之前
+其实市场上已经有一些大模型做量化交易的例子了
+比如bloombergGPT, XuanYuan 2.0
+PIXIU, FinGPT等等
+这里面像bloombergGPT
+XuanYuan 2.0, PIXIU
+它们主要是金融语料相关的一些NLP任务
+比如数据结构化处理、情绪分析、金融知识问答等等
+不涉及到量化模型和交易
+所以，你还没有介绍的FinGPT
+应该是一个量化交易模型了？
+对 FinGPT可视为与交易相关的模型
+它基于情绪分析自动生成交易信号
+信号体现为买卖时点
+这个实际上就是听消息炒股了
+我们前几天还做了一期节目
+介绍了the crystal ball trading challenge
+根据Victor Haghani等人的实证研究
+看起来听消息炒股是不太聪明的样子啊
+根据那个实验
+就算你提前一天知道了消息
+然后自己分析进行操作
+最后还是反而会赔得更多
+关键原因在于
+我们根据自己的认知来进行分析
+常常会有很多误区，非常主观
+我们自己得到的结论
+就算是对的
+也不见得就是世界的共识
+所以，光知道消息不行
+还得看看社交媒体上其它人的观点
+而且还要从正反两方面看
+听到这里，我感觉好像明白什么了
+Aaron
+你今天要介绍的trading agents
+是不是正好针对这些方面做了改进？
+被你预判到了！
+今天我们要介绍的这个框架啊
+它其实是模拟了一个高水平的、真实的交易团队的这种协作
+然后它里面有很多的
+用大语言模型驱动的这种智能体
+也就是Agent
+每个智能体都有自己特定的角色
+比如说
+有做基本面分析的,有做情绪分析的
+有做这种风险评估的 还有专门做交易的
+它们会 通过这种 类似于辩论 来交换信息
+最终结合历史数据来做出一个交易决策
+作为一个技术派，我比较好奇
+这些Agent里
+应该也有做技术分析的吧？
+就是看K线图指标那些
+确实如此
+还有看消息炒股的
+它有专门的分析新闻和社交媒体的Agent
+这个虚拟团队
+会有像真实团队一样的组织架构吗？
+它就是一个真实的团队
+这个团队里
+有我们刚刚说的这些Agent
+相当于最前端的分析师
+他们搜集资料、清洗数据
+包括生成一些技术指标
+在真实的团队中，分析师处在前线
+他们搜集市场情报
+然后交给团队的专家
+也就是研究团队
+正是如此
+trading agents也模拟了这样一个团队
+而且最有意思的是
+它把研究团队分为两派
+一派是乐观派，总认为现在是牛市
+另一派则是悲观派
+总把现在当成熊市
+确实有点东西
+我知道，在真实的团队中
+这两派其实很难共存
+即使一个团队中有这样两派
+也很难进行理性的讨论
+常常是相互看不起
+尽管理想状态是兼听则明
+实际上是一拍两散
+所以
+这确实是人工智能带来的颠覆性机会
+那我们继续介绍它的架构
+这两派会分别出具买方证据和卖方证据
+把这些证据交给交易员
+你这里说的交易员
+应该还是系统中的Agent
+而不是真实的交易员吧
+对 没错没错没错
+交易员会结合这两种意见
+形成自己的交易建议
+然后再交给风控团队
+不用说，这仍然是一些Agent
+对，就是另外一些Agents
+在最后面就是基金经理的角色了
+所以，整个系统就是由一些
+分工很细、很明确的Agent组成的
+看起来
+如果我们自己在本地搭建出这样一个系统
+不仅可以节省成本，更重要的是
+能获得更全面、综合、深入的思考
+以及人类无法想像的思维速度！
+听上去确实是很赞的样子
+那它的效果怎么样 有做过回测吗？
+有的
+这个框架实际上是Uc berkeley
+MIT等几个大学的中国学者提出来的
+他们进行了比较深入的研究
+在apple
+google和Amazon等标的上进行了回测
+结论是年化收益会大幅提升近30%左右
+而最大回撤非常惊人
+在amazone上回撤最大，也只有2.11%
+这些数据确实是非常优秀了！
+大家可以去github上面玩一玩
+自己动手试一试
+大模型做金融的
+我们见过的也不少了
+那你认为这个模型有什么优势之处？
+之前的很多模型吧 它要么就是
+只是专注在一个单一的任务上面 像做个分析呀 或者搜搜数据什么的
+要么就是说 它没有去很好的模拟
+真实的交易团队里面的这种复杂的互动
+对，交易不是一个人说了算
+需要团队协作
+所以这是这个项目最大的优势是它模拟了一个真实的交易团队
+各个角色之间既分工、又协作
+还会相互争吵
+所以这有点像之前比较流行的GPT里面
+让多个分析师之间对话讨论
+反复讨论、思辨
+最后接近最正确的答案？
+对，很有点真理越辩越明的意思
+恩
+这也让我想到一个问题
+毕竟我们知道，大模型是生成模型
+它会自己加戏，会有幻觉，会编故事
+那这样的话，各个Agent之间的讨论
+还能做到基于事实
+基于逻辑推理
+确保严谨吗？
+确实！
+如果让AI之间
+用我们说话的这种自然语言沟通
+效率其实不高
+而且信息传着传着 就容易跑偏
+就像我们小时候玩那个
+传话游戏 最后意思可能全拧了
+哈哈 对传话游戏那个比喻很形象
+那这个TradingAgents是怎么解决这些问题的?
+它是设计了一种结构化的通讯协议
+这个是非常重要的
+因为传统的这种基于自然语言的通讯
+它很容易出现问题
+比如它会遗忘一些信息
+或者说它会扭曲一些信息 特别是在这种复杂任务的情况下
+那在trading agents中
+智能体之间的交流 主要是
+通过这种结构化的文档和图表
+比如说 分析师团队他们会输出一个分析报告
+然后这个报告里面会有一些
+非常明确的这种指标和他的建议
+交易员会根据这个分析报告
+再输出一个决策的信号
+同样也是有他的理由和证据
+它们只有在辩论的时候 才会使用自然语言对话
+所以整个这个通讯是非常高效的
+也避免了这种信息的丢失
+所以既利用大语言模型的优势
+又利用结构化数据来限制它的缺点
+所以它的改进从原理上就是不证自明的了
+好的！
+今天我们聊了这个Tradingagents
+那么这一切对我们听众朋友来说
+可能意味着什么呢
+这里可能有一个值得我们再次思考的问题
+当人工智能不再仅仅是一个个独立的分析工具
+而是能够像人类团队一样
+进行协作辩论 权衡利弊的时候
+未来我们人类要怎么和这些
+越来越聪明的AI同事一起工作
+尤其是在金融这种高风险高回报
+决策压力巨大的行业里
+这种变化长远来看
+会怎么改变我们对于专业知识
+团队价值 甚至是角色过程的理解呢？
+这个问题可能值得我们个量化人都想一想
+以上就是这期播客的全部内容了 非常感谢大家的收听 这里也提醒大家别忘了订阅我们的量化好声音
+对的
+如果你想了解更多的量化资讯或者想要学习量化
+欢迎大家订阅Quantide Research platform
+这在里
+我们提供了百余篇优质的文章和研报策略复现
+并配有相关资料和可运行代码的notebook文件
+此外
+我们还开设有 量化24课和因子分析与机器学习策略 这两门课程
+分别针对量化新手和专业的量化策略开发交易员
+欢迎大家报名！
+好的 那咱们下期再见啦
+拜拜]]></description>
+      <itunes:duration>09:54</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-6867511d60f8f77d40c790ce.m4a" length="8098697" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>「量化好声音」02 我如何赢得了Citadel比赛？</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-6865153b60f8f77d407db365</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-6865153b60f8f77d407db365</guid>
+      <pubDate>Wed, 02 Jul 2025 12:08:14 GMT</pubDate>
+      <description><![CDATA[量化好声音
+睡前听一听
+欢迎大家
+我是Flora
+我是Aaron
+常常有粉丝来问啊
+我很想入行量化
+但是简历过不了关
+怎么办呢
+Aaron你也招过一些量化研究员了
+你能不能给大家支个招
+说说你作为面试官
+愿意招什么样的人呢
+好的
+这方面可以分享的招数啊比较多
+那今天呢
+先给大家讲一招
+就是打比赛
+打比赛什么样的比赛
+能够具体讲一讲吗
+可以
+那其实量化界有很多个重要的比赛
+比如简街
+千禧年他们都有比赛
+那今天我们给大家介绍的呢
+是Citadel的Datathon
+Citadel我知道
+就是城堡投资嘛
+它的创始人是肯尼斯·格里芬
+这可是个传奇人物
+大学起他就开始投资
+到今年年初呢
+他们管理了650亿美元的资产
+这是世界上最赚钱的对冲基金之一了
+所以他们组织的比赛
+含金量可想而知
+那赢得了这个比赛
+基本上就拿到了顶级私募的门票
+确实如此
+那Citadel的Datathon
+到底是个什么样的比赛
+我们应该怎么报名呢
+Citadel Datathon
+它是一个数据科学竞赛
+那这个名字呢
+来自于马拉松的一个仿造词儿
+类似的仿造词儿呢
+还有hackathon等等
+我知道的
+hackathon是面向极限编程的一种挑战
+所以说从名字上听起来
+这个比赛就挺够劲儿的
+对这个比赛
+在量化和数据科学圈子里啊
+关注度其实还挺高的
+那今天呢
+我们整合了一些资料
+像是官方介绍
+还有论坛上的一些讨论
+甚至呢还有
+一位冠军的经验分享
+对所以我们今天的目标啊
+就是要详细介绍这个比赛
+以及怎么报名参加
+又如何能成功的脱颖而出
+好那咱们就直接切入主题啊
+我们先来说说报名的事儿
+好的我这边查了一些资料
+Citadel一年常常会举行好几次的Datathon
+分布在全球各个地区
+先是在各个地区举行分赛
+最后这些分赛的获胜者
+甚至有可能被邀请到美国总部
+去参加最后的决赛
+那今年怎么样
+现在报名还来得及不
+到目前为止
+今年还只是在2月份
+举办了一次欧洲女性的Datathon
+其他地区的Datathon目前还没有安排
+一般来说啊
+全年会有好几次的Datathon
+所以
+距离国内选手可以参加的亚洲Datathon
+很可能是越来越近了
+大家可以随时准备着
+那如果我想要参加今年的Datathon
+我从哪里可以得到报名的通知信息
+一般来说
+我们随时关注Citadel官网主页就好了
+在Citadel官网主页
+有一个叫做careers的栏目
+找到其中的programs & events
+再到undergraduates菜单下面
+就可以找到Datathon活动了
+听起来要找到这个活动页面并不难
+不过呢你等会会把公众号上面啊
+会提供一个链接信息对吧
+是的
+那对报名者会有哪些要求
+对国内的选手来说啊
+要求是在读本科、满18周岁
+并且学业表现良好
+预计呢在26年12月到28年6月期间毕业
+就可以参加这个比赛了
+那如果你是博士生
+就要参加博士数据马拉松这
+个没有毕业时间的要求
+只要学业良好就可以了
+这里的学业表现良好是什么意思
+要求必须是985吗
+这是个好问题
+Datathon并没有对国内参赛者的学校
+做出要求
+不过啊从过往的数据来看
+985学校的学生参赛呀
+确实是会有一些主场优势的
+这个怎么理解
+比赛不是在线上进行的吗
+是的从国内之前的比赛经验来看啊
+先是线上申请报名
+这个报名
+可能会跟前程无忧
+这样的招聘网站合作
+申请者在线提交简历和参加评估
+然后啊官方会从中选择一部分选手
+邀请他们参加线下的比赛
+那线下比赛的举办地点呢
+就会是像在北大清华
+复旦和华科这样的学校了
+而且这些学校还会通过自己的渠道
+发布赛程通知
+那这么说起来
+985学校和北京上海武汉等一线城市
+确实会享受到一些主场的优势
+对的甚至如果学校在外地
+会不会主办方在邀请参赛上
+考虑会务安排难度而减少名额
+那这个我们就不得而知了
+对
+所以啊
+如果你没有进入Datathon的比赛的
+这样一个机会
+怎么办那么其实对普通人来讲呢
+还有很多去进入量化这一行的机会
+那这部分呢
+我们就在后面的节目中再来介绍
+一句话啊
+只要有创新的思维办法
+总比困难多
+好的刚刚
+Aaron你提到了在线提交简历的事儿
+以及在线评估的事情
+这方面你也给大家介绍一下吧
+好那这个评估需要一个小时内完成
+题目呢大概
+是15道选择和填空题
+那目前有一些真题泄露出来吗
+有内容比较多
+那这些内容呢
+我们就放在播客对应的资料当中了
+题目呢大概是两类
+一类呢是报名环节的在线评估真题
+我们提供了一个2024年的真题
+供大家参考
+另外一类呢
+是比赛环节的试题
+这部分的题目啊
+我们有10套左右
+都有答案
+哦那这些题目的难度怎么样呢
+可不可以透露一些大致有哪些方向呢
+题目整体上看不算难
+以数理统计、机器学习和Python编程为主
+听上去
+这好像都是我们匡醍课程覆盖的内容
+啊哈哈
+现在这是广告时间了
+对那试题呢
+我们放在Quantide research platform
+这个平台上了
+大家可以在订阅之后进行查看
+假设我们过了评估阶段
+那么要如何准备正式的比赛呢
+一方面
+可以从我们收集到的历年的试题当中
+去进行挖掘
+比如呢
+这些题他要求使用什么样的技术
+数据又会以什么样的格式来提供
+因为比赛他是有时间要求的
+如果呢我们对数据集的格式不熟悉
+在数据预处理阶段
+我们就会花很多时间
+那显然就会在进度上显著落后于他人
+这点呢
+在我们后面的分享中还会看到
+非常有道理
+其实这些我们从过往的真题中
+应该都能够看出来
+有哪些是必须掌握的基本功
+除了这些之外
+有没有真正参加过比赛的人
+可以分享一下经验呢
+还真有那这里呢
+我们采访了David Veitch
+他赢得了2021年的博士数据马拉松冠军
+他是多伦多大学的统计学博士
+现在担任美国银行的固收交易员
+他是啊 2021年的PHD Datathon
+作为博士呢
+他是一般要求是独立参赛啊
+而不是组队
+了解了那这里
+你可能要给大家再介绍一下
+组队的事儿
+对博士阶段的比赛
+一般是独立参赛
+其他阶段的Datathon
+官方要求呢
+还是组队参赛
+组队呢可以自己组织
+也可以由官方指派
+当然了如果是自己组队的话
+可能合作上会更默契
+也会从而就更有优势
+那比赛时间是多久
+最后提交的成果又是什么样的呢
+以David参加的比赛为例啊
+那一年呢
+比赛是时间是一周
+最后要求提交一份15页左右的报告
+参赛的题目是利用气候相关数据
+来发现和分析
+与全球变暖成因及影响相关的模式
+听起来这个是属于生态学的范畴了呀
+那大家可能会关心
+如果说我们碰到这样的题目
+它是属于自己之前没有接触过的领域
+那怎么办呢
+对通常来说
+试题都会超过你博士阶段的研究范围
+而且呢时间只有一周
+所以你必须充分利用自己啊
+已有的技能
+那对David Veitch来讲
+他对时间序列分析非常熟悉
+所以在比赛当中啊
+一开始就打定主意
+要利用平稳时间序列分析
+来分析和研究数据
+以期呢找到一个结论
+同时呢
+他也啊对R语言是掌握得非常熟练
+那么这对他清洗数据
+以及啊得出最终的结论
+以及结论的可视化
+都起到了关键的作用
+对那从David的介绍
+来看在这个过程当中
+懂得如何搜索
+特别是找到那些补充数据集
+也是非常重要的
+那比如说
+David在进行了几天的研究之后啊
+发现他的模型需要一个雨水数据集
+这个可是主办方没有提供的
+好在他很快通过谷歌搜索
+找到了一个雨水数据集
+并且呢
+还附赠了一个更好的温度数据集
+与组织方提供的数据集相比啊
+多出了一类非常重要的数据
+就是最高温度
+所以David他在面对问题的时候
+非常灵活
+办法也很多
+对的但是在处理这两个数据集时
+其实David还是遇到了很多问题的
+这些数据
+是以他没有见过的格式存储的
+好在最后
+他在网上找到了
+如何去解析这种格式的文章
+所以这就看出来
+我们平时多练习的重要性了
+在解决工程问题上
+你花时间多了
+那么在最重要的分析构建模型上面
+花的时间必然就会少
+是的这些是hard skill方面的技巧
+那最后呢
+David还分享了一个没有证据
+但是他自己认为是非常重要的观点
+就是你不能假设评委什么都懂
+或者他有足够的时间来研究你的报告
+他的原话是这样的
+我知道评委的注意力有限
+因此啊他对可视化是非常重视的
+所以David的经验总结起来
+首先呢你要熟悉一门编程语言
+尤其是跟统计相关的库
+是的从David的例子来看是这样子的
+时间序列分析呢
+是他的专长
+对我们熟悉Python的听众来说呢
+可能需要掌握一下
+Scipy和statsmodels这两个库
+另外在这种级别的比赛中
+可能也需要掌握机器学习库
+比如Sklearn
+另外他也提到
+我知道评委的注意力有限
+这也是很有意思的一句话
+那实际上
+我觉得这是一个非常重要的经验
+因为不止在这样一个大赛当中有评委
+在工作当中
+我们的领导和用户
+他们都是评委
+而他们呢
+都有一个共同点
+就是注意力有限
+如何把我们的工作更好的呈现出来
+这也很重要
+还有一点就是平常我们也需要多关注
+在什么地方你可以找到有用的数据结
+那尽管我们可以临时去搜索
+但毕竟呢
+比赛它是有时间限制的
+如果有自己一些熟悉的站点
+这样就不容易跑空
+对的我记得
+我们在因子挖掘与机器学习策略
+这门课中
+也讲到了去哪里找数据对吧
+对毕竟机器学习最重要的部分之一
+就是数据
+data song比赛的奖项是怎么设置的呢
+一般各个地区赛他都会有一到三等奖
+不过名额不多
+最后的决赛呢
+一般只授予一个小组
+不过只要你进了决赛
+那即使拿不到奖金和证书
+各种现场照片
+新闻报道也不会少
+那这些都是可以记入自己的简历的
+对找工作非常有帮助
+好的那关于Datathon
+我们应该介绍的很全面了
+如果听众朋友们
+要想获取评估阶段和比赛阶段的真题
+这个资料啊
+我们对会员都是开放的
+那你要不要介绍一下
+会员都有哪些福利
+这个会员啊
+指的是Quantide Research platform
+我们在公众号发的一些文章
+许多都配有Notebook
+这些notebook
+都是在这个平台上
+可以查看和运行的
+对关于Datathon的真题
+我们也会陆续放进来
+好的以上就是本期的所有内容啦
+我们下期再见！再见！]]></description>
+      <itunes:duration>12:15</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-6865153b60f8f77d407db365.m4a" length="10042907" type="audio/mp4"/>
+    </item>
+    <item>
+      <title>「量化好声音」01 强化学习能否自我演化出交易智慧？</title>
+      <link>https://www.quantide.cn/podcast/#ep-xyz-6864e5be60f8f77d4073c848</link>
+      <guid isPermaLink="false">quantide-podcast-xyz-6864e5be60f8f77d4073c848</guid>
+      <pubDate>Wed, 02 Jul 2025 08:05:13 GMT</pubDate>
+      <description><![CDATA[「量化好声音」01 强化学习能否自我演化出交易智慧？]]></description>
+      <itunes:duration>10:50</itunes:duration>
+      <enclosure url="https://www.quantide.cn/podcast/media/xyz-6864e5be60f8f77d4073c848.m4a" length="8867171" type="audio/mp4"/>
+    </item>
+  </channel>
+</rss>
